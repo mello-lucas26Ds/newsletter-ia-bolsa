@@ -2,58 +2,44 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-11-28",
-    "total_noticias": 4,
-    "gerado_em": "2026-11-28T11:18:48.202553"
+    "total_noticias": 3,
+    "gerado_em": "2026-11-28T17:57:35.797381"
   },
   "noticias": [
     {
-      "titulo": "Digital Realty Trust, Inc. (DLR) Stock Price, News, Quote & History - Yahoo Finance",
-      "url": "https://ca.finance.yahoo.com/quote/DLR",
-      "fonte": "ca.finance.yahoo.com",
-      "data": "2026-11-24",
-      "resumo": "Digital Realty Trust, Inc.  brings companies and data together by delivering the full spectrum of data center, colocation and interconnection solutions.  Platform DIGITAL, the company's global data center platform, provides customers with a secure data meeting place and a proven Pervasive Datacenter Architecture (PDx) solution methodology for powering innovation, from cloud and digital transformation to emerging technologies like artificial intelligence (AI), and efficiently managing Data Gravity challenges.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "The First AI Stock I Plan to Buy in 2027",
-      "url": "https://finance.yahoo.com/technology/ai/articles/first-ai-stock-plan-buy-052002364.html",
+      "titulo": "What Does Zscaler (ZS) Joining A $43.9 Billion Deal Mean For Investors?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/does-zscaler-zs-joining-43-130941963.html",
       "fonte": "finance.yahoo.com",
-      "data": "2026-11-28",
-      "resumo": "A negative answer to any one of these questions could significantly lower Nvidia's valuation.  But at 17 times earnings, most of the uncertainty is arguably already priced in.  Nvidia -- the world's biggest and highest-quality chip producer that operates in a multi-year, perhaps even a multi-decade growth window -- now trades at less than 10 times forward earnings.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "The $2 trillion chip rally is getting wiped out — here's what history says comes next",
-      "url": "https://finance.yahoo.com/markets/article/the-2-trillion-chip-rally-is-getting-wiped-out--heres-what-history-says-comes-next-145306996.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-25",
-      "resumo": "# The $2 trillion chip rally is getting wiped out — here's what history says comes next\n\nThe biggest one-day rescue in stock market history is coming undone.  Jensen Huang returned to Nvidia, and Wall Street's AI doubts are back with a vengeance. \n\nMonday was supposed to be the start of the comeback.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "TSMC: Starting To Look Like A Buy Again (Rating Upgrade) (NYSE:TSM) | Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972639-tsmc-starting-to-look-like-a-buy-again-upgrade",
-      "fonte": "seekingalpha.com",
       "data": "2026-11-27",
-      "resumo": "TSMC North America headquarters in San Jose, California, USA\n\nTSMC North America headquarters in San Jose, California, USA\n\nJHVEPhoto/iStock Editorial via Getty Images\n\nTaiwan Semiconductor Manufacturing Company Limited, aka TSMC (TSM), is arguably the strongest semiconductor (computer chip) company on the planet.  It enjoys a 75% share of the pure-play semiconductor.",
+      "resumo": "Simply Wall St. \n\n# What Does Zscaler (ZS) Joining A $43. 9 Billion Deal Mean For Investors.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Jim Cramer: Nvidia stock has more upside with Jensen Huang",
+      "url": "https://www.cnbc.com/2026/11/23/jim-cramer-nvidia-jensen-huang-ceo-return.html",
+      "fonte": "cnbc.com",
+      "data": "2026-11-23",
+      "resumo": "Cramer argued that Huang's reinstatement removes a major source of uncertainty for investors, strengthening the case for a higher valuation.  The chipmaker delivered blockbuster quarterly results last week, raising its revenue growth outlook to 75%, but the results did little to stem the sell-off as investors remained concerned about its leadership. \n\n\"If it weren't for the Jensen overhang, and the insistence that Jensen could never come back,.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "IT NOW IBOV (BOVV.SA) Latest Stock News & Headlines - Yahoo Finance",
+      "url": "https://ca.finance.yahoo.com/quote/BOVV.SA/news",
+      "fonte": "ca.finance.yahoo.com",
+      "data": "2026-11-28",
+      "resumo": "Oops, something went wrong\n\n### Canada markets closed\n\n# IT NOW IBOV (BOVV. SA)\n\n### Related News\n\nStocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day\n\n### Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day\n\nJensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal\n\n### Jensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal\n\nJensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound\n\n### Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound\n\nStock Market Week Ahead: Follow Throughs And Footholds\n\n### Stock Market Week Ahead: Follow Throughs And Footholds\n\nWhere does last week’s selloff stand in history, and what’s driven bigger ones.  [.",
       "sentimento": "neutral",
       "tags": [
         "AI",
