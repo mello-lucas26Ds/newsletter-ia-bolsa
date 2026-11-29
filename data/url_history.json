@@ -1,80 +1,4 @@
 {
-  "https://finance.yahoo.com/technology/ai/articles/dan-ives-just-delivered-great-183902589.html": {
-    "hash": "f6b605d318cd5b01fe59879f47ad0915",
-    "visto_em": "2026-11-21"
-  },
-  "https://www.cnbc.com/2026/11/19/palo-alto-networks-earnings-applied-compute.html": {
-    "hash": "57fa71a619e6616406b17360858957f4",
-    "visto_em": "2026-11-21"
-  },
-  "https://www.wsj.com/finance/stocks/nasdaq-turns-red-for-the-year-46ad8118": {
-    "hash": "9f6783e9511c98690f51a7388f595ad3",
-    "visto_em": "2026-11-21"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/wall-street-had-big-week-183500620.html": {
-    "hash": "5db28b51e3a1ff35ace57ca022c5e683",
-    "visto_em": "2026-11-21"
-  },
-  "https://finance.yahoo.com/quote/TSM": {
-    "hash": "2de12f2fd6560dece7964d21aa98c8e9",
-    "visto_em": "2026-11-21"
-  },
-  "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html": {
-    "hash": "df6368028c219d91b8ca74560c67b0ba",
-    "visto_em": "2026-11-21"
-  },
-  "https://www.wsj.com/business/earnings/alibaba-earnings-rebound-sharply-as-ai-profitability-improves-70fd90d5": {
-    "hash": "5ac2f1376ffd78df4bda523e9eb4c877",
-    "visto_em": "2026-11-21"
-  },
-  "https://www.businessinsider.com/anthropic-ipo-ai-trade-takeaways-wall-street-investors-stock-market-2026-11": {
-    "hash": "bbf07c0483b3db8e6fd61dc67c758ce1",
-    "visto_em": "2026-11-21"
-  },
-  "https://finance.yahoo.com/markets/article/chips-are-crashing-like-its-2008-as-the-nasdaq-100-nears-a-bear-market-192805534.html": {
-    "hash": "0cd034a31eee4215351093c433055344",
-    "visto_em": "2026-11-21"
-  },
-  "https://www.businessinsider.com/tech-sell-off-ai-bubble-ending-stock-market-outlook-2026-11": {
-    "hash": "681e5629f6362a36af09d2cfccbcdca8",
-    "visto_em": "2026-11-21"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/tsmc-sinks-20-week-nvidia-100729822.html": {
-    "hash": "eac6c251841b9c91fe1dbd10bf6b9f23",
-    "visto_em": "2026-11-21"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/nasdaq-plunges-5-day-anthropic-211724232.html": {
-    "hash": "af0e59aa79f9245984864d3e87a9525c",
-    "visto_em": "2026-11-21"
-  },
-  "https://finance.yahoo.com/quote/AI": {
-    "hash": "a04181bfff82b6ef23c6c8bce31caac2",
-    "visto_em": "2026-11-21"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/datasite-ontra-partner-maximize-deal-140000744.html": {
-    "hash": "c54bf68601b480837895a674b3d87c31",
-    "visto_em": "2026-11-21"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/dell-stock-plunges-10-ai-180702531.html": {
-    "hash": "2aa2ae29d5f66188d55a88fb35f1fc4e",
-    "visto_em": "2026-11-21"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/ais-honeymoon-ended-wall-street-004604807.html": {
-    "hash": "3a6192af17620167523728f186e2a7ac",
-    "visto_em": "2026-11-21"
-  },
-  "https://www.wsj.com/tech/ai/nestle-teams-up-with-microsoft-boston-dynamics-on-ai-in-factories-and-products-05bfb028": {
-    "hash": "859d150a403279977468b3cc37d8d586",
-    "visto_em": "2026-11-21"
-  },
-  "https://finance.yahoo.com/quote/NVDA": {
-    "hash": "5dcc7cc76b84e1ad2f76be6857d293a9",
-    "visto_em": "2026-11-21"
-  },
-  "https://www.marketwatch.com/story/why-micron-intel-and-other-ai-stocks-are-getting-a-lift-on-thursday-cf6f59f8": {
-    "hash": "3016663c32830c10a5af75f15927d7ec",
-    "visto_em": "2026-11-21"
-  },
   "https://www.benzinga.com/m-a/26/11/63514517/crowdstrike-acquire-zscaler-cybersecurity": {
     "hash": "53b319af49e505c28dd1f22c6f5ed3df",
     "visto_em": "2026-11-22"
@@ -514,5 +438,45 @@
   "https://ca.finance.yahoo.com/quote/BOVV.SA/news": {
     "hash": "2bb1e0601742923ea517409898b7e5f3",
     "visto_em": "2026-11-28"
+  },
+  "https://finance.yahoo.com/quote/AI": {
+    "hash": "26b006cc9735c437047cb6d3f7fda50a",
+    "visto_em": "2026-11-29"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/end-ai-bubble-heres-why-212302847.html": {
+    "hash": "8f6ae320196ee0cdc584b064dd95551a",
+    "visto_em": "2026-11-29"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/jensen-back-10-ai-stocks-172943500.html": {
+    "hash": "04c0f38ca9ef121a1d4761b7de9084e4",
+    "visto_em": "2026-11-29"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/2-stocks-buy-ai-chip-182002233.html": {
+    "hash": "d4785b9272391eb6ae67e9d37ca891bc",
+    "visto_em": "2026-11-29"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/tech-stock-sell-off-deepens-143951708.html": {
+    "hash": "398361ae8f750c601fb2ad37b25dce15",
+    "visto_em": "2026-11-29"
+  },
+  "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html": {
+    "hash": "c3cf9cf5177463b085f693ac899ed4d9",
+    "visto_em": "2026-11-29"
+  },
+  "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html": {
+    "hash": "09cb2a79a46e66da79a63111e7661818",
+    "visto_em": "2026-11-29"
+  },
+  "https://www.investing.com/news/stock-market-news/is-todays-black-friday-tech-rebound-a-real-rallyor-a-dead-cat-bounce-5053485": {
+    "hash": "fb87864baefb4f1f90cb86012ee55e03",
+    "visto_em": "2026-11-29"
+  },
+  "https://www.cnbc.com/2026/11/27/walmart-costco-valuations-ai-stocks.html": {
+    "hash": "977b7c56e602255ad7d5c1f07d3f8816",
+    "visto_em": "2026-11-29"
+  },
+  "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-in-holidaythinned-trade-tech-rebound-in-focus-5052775": {
+    "hash": "9de6e05583865f46fe6df281b81fb781",
+    "visto_em": "2026-11-29"
   }
 }
