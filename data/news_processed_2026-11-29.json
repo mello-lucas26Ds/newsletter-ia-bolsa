@@ -3,29 +3,43 @@
     "versao": "1.0",
     "data": "2026-11-29",
     "total_noticias": 10,
-    "gerado_em": "2026-11-29T11:27:19.427383"
+    "gerado_em": "2026-11-29T18:32:08.992738"
   },
   "noticias": [
     {
-      "titulo": "C3.ai, Inc. (AI) Stock Price, News, Quote & History - Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/AI",
+      "titulo": "TSMC gains $158 billion in value in one day as Jensen Huang returns as Nvidia CEO",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-gains-158-billion-value-070556999.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-11-24",
+      "resumo": "\"This looks like a powerful relief rally, amplified by short covering and the sharp selloff that preceded it,\" Charu Chanana, chief investment strategist at Saxo Bank, says.  \"The initial rebound could extend over the next few trading sessions, particularly in semiconductor-heavy markets such as Taiwan and South Korea, where earnings visibility has improved following \\[Jensen] Huang's return. \"\n\nYet the relief from Huang's return will likely peter out as broader concerns about the AI ecosystem persist.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "COMP | NASDAQ Composite Index Overview | MarketWatch",
+      "url": "https://www.marketwatch.com/investing/index/comp",
+      "fonte": "marketwatch.com",
+      "data": "2026-11-27",
+      "resumo": "### Stocks head back toward session highs as end of shortened session nears\n\nThe market shook off some early waffling and was heading toward fresh daily highs with about an hour left in the shortened Black Friday session. \n\n### Nvidia's stock turns red, to take some shine off the tech rally\n\nThe rally in technology stocks has lost some steam, as Nvidia's stock, which has been at the center of the weakness this month, as well as the big bounce this week, has turned lower. \n\n### Stocks open with big, broad gains as the market's bounce moves beyond technology\n\nStocks opened broadly and sharply higher as the bounce in the recently beaten-down technology sector spread, with all sectors on track to post weekly gains.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Cathie Wood bought Nvidia at $227 and sold as it hit $125 — right before its best day since 2003. Avoid the same mistake",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-bought-nvidia-227-123000771.html",
       "fonte": "finance.yahoo.com",
       "data": "2026-11-29",
-      "resumo": "#### Financials chart\n\n##### Yearly\n\n| Date | Revenue | Earnings | Profit margin |\n ---  --- |\n| 2023 | 266,795,000 | -268,839,000 | -100. 77% |\n| 2024 | 310,582,000 | -279,696,000 | -90. 06% |\n| 2025 | 389,056,000 | -288,702,000 | -74.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Is This the End of the AI Bubble? Here's Why I'm Not Worried, and How I'm Investing Now.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/end-ai-bubble-heres-why-212302847.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-28",
-      "resumo": "Investors are running away from artificial intelligence (AI) stocks, even after the successful IPO of Anthropic(NASDAQ:ANT).  There are big concerns that the AI boom has gone too far, that AI companies are borrowing too much money, and that they are unlikely to recoup an adequate return on the hundreds of billions of dollars they've spent on AI infrastructure and data centers.  Investors are getting more pessimistic about the future earnings potential of tech stocks, and they're driving share prices down to fit those lower expectations.",
+      "resumo": "Plus, for a limited time, you can get up to $1,000 in stock when you fund a new account. \n\nRead More: Vanguard reveals what's coming for U. S.",
       "sentimento": "bearish",
       "tags": [
         "AI",
@@ -35,11 +49,25 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound",
-      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-back-10-ai-stocks-172943500.html",
+      "titulo": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/NVDA",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-11-29",
+      "resumo": "#### Financials chart\n\n##### Yearly\n\n| Date | Revenue | Earnings | Profit margin |\n ---  --- |\n| 2023 | 26,974,000,000 | 4,368,000,000 | 16. 19% |\n| 2024 | 60,922,000,000 | 29,760,000,000 | 48. 85% |\n| 2025 | 130,497,000,000 | 72,880,000,000 | 55.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rally-puts-ai-131048143.html",
       "fonte": "finance.yahoo.com",
       "data": "2026-11-28",
-      "resumo": "# Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound\n\nJensen Huang's return turned November 23 into a relief rally for the AI trade.  The chipmaker he co-founded announced his reinstatement as chief executive, president, and director, reversing its leadership upheaval.  Its shares finished 31.",
+      "resumo": "Simply Wall St. \n\n# Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists\n\nLeadership drama around Nvidia has collided with White House power, and the result has lit a fresh spark under the AI semiconductor story.  A 30% jump in Nvidia's share price after Jensen Huang's reinstatement has put this corner of the market back on every watchlist.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -49,11 +77,25 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/2-stocks-buy-ai-chip-182002233.html",
-      "fonte": "finance.yahoo.com",
+      "titulo": "Subscribe to read",
+      "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+      "fonte": "ft.com",
+      "data": "2026-11-29",
+      "resumo": "# \"AI disruption prompts US law firms to delay private equity deals\"\n\nSubscribe to unlock this article\n\n## Try unlimited access\n\nOnly R$10 for 4 weeks\n\nThen R$375 per month.  Complete digital access to quality FT journalism on any device.  Cancel anytime during your trial.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Copper is flashing an AI warning sign, but China's supply crunch may be telling a different story - Business Insider",
+      "url": "https://www.businessinsider.com/copper-prices-metal-ai-data-centers-china2026-11",
+      "fonte": "businessinsider.com",
       "data": "2026-11-28",
-      "resumo": "In the third quarter of its fiscal year 2026, which ended Aug.  2, Broadcom's revenue increased by 86% year over year to $29. 6 billion.",
+      "resumo": "Copper has been pulled down recently alongside the wider AI trade.  A key component in data center construction, the metal drew considerable attention from the bullish tech investors pouring money into AI stocks while the bull rally continued through the first half of this year. \n\nWhile copper prices surged, benefitting copper-linked stocks, some investors have expressed worries about a shortage that could compromise the AI buildout.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -63,12 +105,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Tech stock sell-off deepens as AI fears outweigh Huang’s Nvidia return",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tech-stock-sell-off-deepens-143951708.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-25",
-      "resumo": "# Tech stock sell-off deepens as AI fears outweigh Huang’s Nvidia return\n\nA US stock sell-off deepened Wednesday, as ongoing investor anxiety about the sustainability of the AI boom collided with fresh concerns about new tariffs from President Donald Trump and interest-rate hikes. \n\nThe tech-focused Nasdaq Composite dropped 3. 8%, whereas the S&P 500 and Dow fell 2.",
-      "sentimento": "bearish",
+      "titulo": "What sell-off? A top bank says stocks will surge 23% by the end of next year. - Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-outlook-sp500-target-ai-productivity-2026-11",
+      "fonte": "businessinsider.com",
+      "data": "2026-11-27",
+      "resumo": "It's been a rocky stretch for markets, but investors should stay upbeat heading into 2027. \n\nDespite fears of a deepening AI sell-off derailing the bull market after a series of brutal routs, Deutsche Bank has very bullish target for year-end 2027. \n\nIn its outlook for the coming year, the bank predicts that while the market could be in for some additional near-term pain, the S&P 500 will reach 9,000 by the end of 2027, a surge of 23% from Friday's close.",
+      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
@@ -77,11 +119,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs? - CNBC",
-      "url": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html",
+      "titulo": "AI data center boom strains construction labor across the U.S. - CNBC",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
       "fonte": "cnbc.com",
-      "data": "2026-11-27",
-      "resumo": "Neoclouds have seen stocks plummet in recent months as investors question the sustainability of the AI boom.  Chip stocks like Arm and AMD have both fallen in the past month. \n\nHuang's surprise return saw Nvidia stock surge 31%, with other AI stocks also gaining.",
+      "data": "2026-11-28",
+      "resumo": "In this article\n\nPresident Donald Trump said last week that American companies will face a \"tremendous tax\" for building data centers outside of the U. S. \n\n\"We have a lot of places that want them badly, and they're great places.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -91,53 +133,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy - CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
+      "titulo": "The AI trade is faltering. Analysts like these stocks that don't depend on the technology - CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
       "fonte": "cnbc.com",
-      "data": "2026-11-27",
-      "resumo": "only one company,\" Jim said Monday on \" Mad Money . \" \"But the truth is that Jensen is the linchpin that holds the AI solar system together, and Nvidia is the biggest beneficiary. \" Jim argued that Huang's return warrants a higher valuation for Nvidia.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Is today’s Black Friday tech rebound a real rally—or a dead cat bounce? - Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/is-todays-black-friday-tech-rebound-a-real-rallyor-a-dead-cat-bounce-5053485",
-      "fonte": "investing.com",
-      "data": "2026-11-27",
-      "resumo": "\"Investors shouldn’t think that AI is going back to where it was before Oct, the sector seems permanently changed, and a slew of headwinds is likely to place a firm lid on pick-and-shovel stocks,\" he wrote. \n\nNVIDIA\n\nIncluded in our AI-picked strategies\n\n·\n\nReview strategies\n\n148. 00\n\n▼-1.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Walmart is crushing SpaceX. Only one is a bargain - CNBC",
-      "url": "https://www.cnbc.com/2026/11/27/walmart-costco-valuations-ai-stocks.html",
-      "fonte": "cnbc.com",
-      "data": "2026-11-27",
-      "resumo": "orbital data centers, a wireless network, and hundreds of rocket launches per year (not to mention a potential Tesla merger).  WMT COST YTD mountain Walmart and Costco, YTD But low multiples are scattered across the tech universe.  Dell Technologies and Hewlett Packard Enterprise , for instance, trade at 7-9 times 2027 EPS estimates.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Wall street futures surge toward best week in months on Nvidia lifeline - Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-in-holidaythinned-trade-tech-rebound-in-focus-5052775",
-      "fonte": "investing.com",
-      "data": "2026-11-27",
-      "resumo": "Investors have been picking up beaten-down shares after weeks of selling driven by concerns over elevated artificial intelligence valuations, mounting infrastructure spending and the ability of technology companies to generate sufficient returns on their investments.  The return of Nvidia founder Jensen Huang as chief executive has also helped revive sentiment towards the AI trade. \n\nHowever, the recovery comes against a difficult November backdrop.",
+      "data": "2026-11-29",
+      "resumo": "The artificial intelligence trade is faltering, so analysts have singled out several stocks with little-to-no reliance on the emerging technology that might help investors ride out the volatility in markets.  Despite a sharp bounce this week, the major averages are headed for steep monthly losses.  The S & P 500 is down more than 4% in November, while the Dow Jones Industrial Average and Nasdaq Composite have slid 2.",
       "sentimento": "neutral",
       "tags": [
         "AI",

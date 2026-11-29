@@ -1,12 +1,65 @@
 # Newsletter IA Bolsa — 2026-11-29
 
-**Gerado em:** 29/11/2026 11:27
+**Gerado em:** 29/11/2026 18:32
 **Total:** 10 noticias
 **Fonte dos dados:** Tavily API + Groq AI
 
 ---
 
-## 1. C3.ai, Inc. (AI) Stock Price, News, Quote & History - Yahoo Finance
+## 1. TSMC gains $158 billion in value in one day as Jensen Huang returns as Nvidia CEO
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+"This looks like a powerful relief rally, amplified by short covering and the sharp selloff that preceded it," Charu Chanana, chief investment strategist at Saxo Bank, says.  "The initial rebound could extend over the next few trading sessions, particularly in semiconductor-heavy markets such as Taiwan and South Korea, where earnings visibility has improved following \[Jensen] Huang's return. "
+
+Yet the relief from Huang's return will likely peter out as broader concerns about the AI ecosystem persist.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/tsmc-gains-158-billion-value-070556999.html)
+
+---
+
+## 2. COMP | NASDAQ Composite Index Overview | MarketWatch
+
+**Fonte:** marketwatch.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+### Stocks head back toward session highs as end of shortened session nears
+
+The market shook off some early waffling and was heading toward fresh daily highs with about an hour left in the shortened Black Friday session. 
+
+### Nvidia's stock turns red, to take some shine off the tech rally
+
+The rally in technology stocks has lost some steam, as Nvidia's stock, which has been at the center of the weakness this month, as well as the big bounce this week, has turned lower. 
+
+### Stocks open with big, broad gains as the market's bounce moves beyond technology
+
+Stocks opened broadly and sharply higher as the bounce in the recently beaten-down technology sector spread, with all sectors on track to post weekly gains.
+
+[Ler noticia completa](https://www.marketwatch.com/investing/index/comp)
+
+---
+
+## 3. Cathie Wood bought Nvidia at $227 and sold as it hit $125 — right before its best day since 2003. Avoid the same mistake
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🔴 BEARISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Plus, for a limited time, you can get up to $1,000 in stock when you fund a new account. 
+
+Read More: Vanguard reveals what's coming for U. S.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/cathie-wood-bought-nvidia-227-123000771.html)
+
+---
+
+## 4. NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo Finance
 
 **Fonte:** finance.yahoo.com  
 **Sentimento:** 🟢 BULLISH  
@@ -19,149 +72,110 @@
 
 | Date | Revenue | Earnings | Profit margin |
  ---  --- |
-| 2023 | 266,795,000 | -268,839,000 | -100. 77% |
-| 2024 | 310,582,000 | -279,696,000 | -90. 06% |
-| 2025 | 389,056,000 | -288,702,000 | -74.
+| 2023 | 26,974,000,000 | 4,368,000,000 | 16. 19% |
+| 2024 | 60,922,000,000 | 29,760,000,000 | 48. 85% |
+| 2025 | 130,497,000,000 | 72,880,000,000 | 55.
 
-[Ler noticia completa](https://finance.yahoo.com/quote/AI)
-
----
-
-## 2. Is This the End of the AI Bubble? Here's Why I'm Not Worried, and How I'm Investing Now.
-
-**Fonte:** finance.yahoo.com  
-**Sentimento:** 🔴 BEARISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-Investors are running away from artificial intelligence (AI) stocks, even after the successful IPO of Anthropic(NASDAQ:ANT).  There are big concerns that the AI boom has gone too far, that AI companies are borrowing too much money, and that they are unlikely to recoup an adequate return on the hundreds of billions of dollars they've spent on AI infrastructure and data centers.  Investors are getting more pessimistic about the future earnings potential of tech stocks, and they're driving share prices down to fit those lower expectations.
-
-[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/end-ai-bubble-heres-why-212302847.html)
+[Ler noticia completa](https://finance.yahoo.com/quote/NVDA)
 
 ---
 
-## 3. Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound
+## 5. Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists
 
 **Fonte:** finance.yahoo.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound
+Simply Wall St. 
 
-Jensen Huang's return turned November 23 into a relief rally for the AI trade.  The chipmaker he co-founded announced his reinstatement as chief executive, president, and director, reversing its leadership upheaval.  Its shares finished 31.
+# Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists
 
-[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/jensen-back-10-ai-stocks-172943500.html)
+Leadership drama around Nvidia has collided with White House power, and the result has lit a fresh spark under the AI semiconductor story.  A 30% jump in Nvidia's share price after Jensen Huang's reinstatement has put this corner of the market back on every watchlist.
 
----
-
-## 4. 2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years
-
-**Fonte:** finance.yahoo.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-In the third quarter of its fiscal year 2026, which ended Aug.  2, Broadcom's revenue increased by 86% year over year to $29. 6 billion.
-
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/2-stocks-buy-ai-chip-182002233.html)
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rally-puts-ai-131048143.html)
 
 ---
 
-## 5. Tech stock sell-off deepens as AI fears outweigh Huang’s Nvidia return
+## 6. Subscribe to read
 
-**Fonte:** finance.yahoo.com  
-**Sentimento:** 🔴 BEARISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-# Tech stock sell-off deepens as AI fears outweigh Huang’s Nvidia return
-
-A US stock sell-off deepened Wednesday, as ongoing investor anxiety about the sustainability of the AI boom collided with fresh concerns about new tariffs from President Donald Trump and interest-rate hikes. 
-
-The tech-focused Nasdaq Composite dropped 3. 8%, whereas the S&P 500 and Dow fell 2.
-
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/tech-stock-sell-off-deepens-143951708.html)
-
----
-
-## 6. The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs? - CNBC
-
-**Fonte:** cnbc.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-Neoclouds have seen stocks plummet in recent months as investors question the sustainability of the AI boom.  Chip stocks like Arm and AMD have both fallen in the past month. 
-
-Huang's surprise return saw Nvidia stock surge 31%, with other AI stocks also gaining.
-
-[Ler noticia completa](https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html)
-
----
-
-## 7. Jensen Huang's return did little to ease AI jitters. We used the weakness to buy - CNBC
-
-**Fonte:** cnbc.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-only one company," Jim said Monday on " Mad Money . " "But the truth is that Jensen is the linchpin that holds the AI solar system together, and Nvidia is the biggest beneficiary. " Jim argued that Huang's return warrants a higher valuation for Nvidia.
-
-[Ler noticia completa](https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html)
-
----
-
-## 8. Is today’s Black Friday tech rebound a real rally—or a dead cat bounce? - Investing.com
-
-**Fonte:** investing.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-"Investors shouldn’t think that AI is going back to where it was before Oct, the sector seems permanently changed, and a slew of headwinds is likely to place a firm lid on pick-and-shovel stocks," he wrote. 
-
-NVIDIA
-
-Included in our AI-picked strategies
-
-·
-
-Review strategies
-
-148. 00
-
-▼-1.
-
-[Ler noticia completa](https://www.investing.com/news/stock-market-news/is-todays-black-friday-tech-rebound-a-real-rallyor-a-dead-cat-bounce-5053485)
-
----
-
-## 9. Walmart is crushing SpaceX. Only one is a bargain - CNBC
-
-**Fonte:** cnbc.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-orbital data centers, a wireless network, and hundreds of rocket launches per year (not to mention a potential Tesla merger).  WMT COST YTD mountain Walmart and Costco, YTD But low multiples are scattered across the tech universe.  Dell Technologies and Hewlett Packard Enterprise , for instance, trade at 7-9 times 2027 EPS estimates.
-
-[Ler noticia completa](https://www.cnbc.com/2026/11/27/walmart-costco-valuations-ai-stocks.html)
-
----
-
-## 10. Wall street futures surge toward best week in months on Nvidia lifeline - Investing.com
-
-**Fonte:** investing.com  
+**Fonte:** ft.com  
 **Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-Investors have been picking up beaten-down shares after weeks of selling driven by concerns over elevated artificial intelligence valuations, mounting infrastructure spending and the ability of technology companies to generate sufficient returns on their investments.  The return of Nvidia founder Jensen Huang as chief executive has also helped revive sentiment towards the AI trade. 
+# "AI disruption prompts US law firms to delay private equity deals"
 
-However, the recovery comes against a difficult November backdrop.
+Subscribe to unlock this article
 
-[Ler noticia completa](https://www.investing.com/news/stock-market-news/us-stock-futures-rise-in-holidaythinned-trade-tech-rebound-in-focus-5052775)
+## Try unlimited access
+
+Only R$10 for 4 weeks
+
+Then R$375 per month.  Complete digital access to quality FT journalism on any device.  Cancel anytime during your trial.
+
+[Ler noticia completa](https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1)
+
+---
+
+## 7. Copper is flashing an AI warning sign, but China's supply crunch may be telling a different story - Business Insider
+
+**Fonte:** businessinsider.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Copper has been pulled down recently alongside the wider AI trade.  A key component in data center construction, the metal drew considerable attention from the bullish tech investors pouring money into AI stocks while the bull rally continued through the first half of this year. 
+
+While copper prices surged, benefitting copper-linked stocks, some investors have expressed worries about a shortage that could compromise the AI buildout.
+
+[Ler noticia completa](https://www.businessinsider.com/copper-prices-metal-ai-data-centers-china2026-11)
+
+---
+
+## 8. What sell-off? A top bank says stocks will surge 23% by the end of next year. - Business Insider
+
+**Fonte:** businessinsider.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+It's been a rocky stretch for markets, but investors should stay upbeat heading into 2027. 
+
+Despite fears of a deepening AI sell-off derailing the bull market after a series of brutal routs, Deutsche Bank has very bullish target for year-end 2027. 
+
+In its outlook for the coming year, the bank predicts that while the market could be in for some additional near-term pain, the S&P 500 will reach 9,000 by the end of 2027, a surge of 23% from Friday's close.
+
+[Ler noticia completa](https://www.businessinsider.com/stock-market-outlook-sp500-target-ai-productivity-2026-11)
+
+---
+
+## 9. AI data center boom strains construction labor across the U.S. - CNBC
+
+**Fonte:** cnbc.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+In this article
+
+President Donald Trump said last week that American companies will face a "tremendous tax" for building data centers outside of the U. S. 
+
+"We have a lot of places that want them badly, and they're great places.
+
+[Ler noticia completa](https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html)
+
+---
+
+## 10. The AI trade is faltering. Analysts like these stocks that don't depend on the technology - CNBC
+
+**Fonte:** cnbc.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+The artificial intelligence trade is faltering, so analysts have singled out several stocks with little-to-no reliance on the emerging technology that might help investors ride out the volatility in markets.  Despite a sharp bounce this week, the major averages are headed for steep monthly losses.  The S & P 500 is down more than 4% in November, while the Dow Jones Industrial Average and Nasdaq Composite have slid 2.
+
+[Ler noticia completa](https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html)
 
 ---
