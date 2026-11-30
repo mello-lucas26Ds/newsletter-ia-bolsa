@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "versao": "1.0",
+    "data": "2026-11-30",
+    "total_noticias": 10,
+    "gerado_em": "2026-11-30T12:54:08.540177"
+  },
+  "noticias": [
+    {
+      "titulo": "Stocks Poised to End Week Strong as Investors Take Break From AI Jitters - WSJ",
+      "url": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?eafs_enabled=false",
+      "fonte": "wsj.com",
+      "data": "2026-11-27",
+      "resumo": "The artificial-intelligence trade looks set to stage a rebound when the U. S.  market opens for a shortened trading session Friday, capping another roller-coaster week for stocks.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "The Unexpected Ways AI Spotlights Human Value In M&A",
+      "url": "https://www.forbes.com/sites/jenniferjfondrevay/2026/11/30/the-unexpected-ways-ai-spotlights-human-value-in-ma",
+      "fonte": "forbes.com",
+      "data": "2026-11-30",
+      "resumo": "The people who drive merger and acquisition (M&A) deal value are often the hardest to see in a financial model.  They are the leaders who turn a deal thesis into daily work that teams act on, the teams whose work drives the return on investment, and the employees who shape whether the new company is worth staying with.  Perhaps ironically, artificial intelligence (AI), a technology often criticized for sidelining people, is increasingly being used in modeling to identify the role of humans in M&A deal success.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI Stocks Look Cheap, but Skeptics Say It’s a Mirage - WSJ",
+      "url": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0",
+      "fonte": "wsj.com",
+      "data": "2026-11-30",
+      "resumo": "ET\n\nThe weekslong selloff in the markets has made AI-centric tech stocks look like certifiable bargains.  For investors, the question is whether looks can be deceiving. \n\nNvidia, after the departure and return of Chief Executive Jensen Huang, is trading at a forward price-to-earnings multiple of 9.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now - CNBC",
+      "url": "https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html",
+      "fonte": "cnbc.com",
+      "data": "2026-11-28",
+      "resumo": "The AI trade and the broader technology complex could be poised for a rebound after the recent plunge in the sector helped send the S & P 500 into a correction, according to Jefferies.  The investment bank likes the fundamentals of the tech sector and favors what are now its compressed valuations, with analysts saying in a report earlier this week that its countercyclical properties are making for some solid buying opportunities.  \"Our analysis suggests that exposure to these secular, market-leading sectors has rarely been more attractive,\" analysts led by John Colantuoni at Jefferies Equity Research wrote.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "4 big things we're watching in the stock market in the week ahead - CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "fonte": "cnbc.com",
+      "data": "2026-11-29",
+      "resumo": "decline may be due to investor concern that, while demand for Salesforce has been resilient, the profitability of meeting that demand is a bit more in question now that agentic AI is entering the fold.  We hope management can provide a bit more clarity on the revenue growth and profitability investors can expect in this new age.  As of Friday, LSEG consensus estimates for revenue stand at $11.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Anthropic's IPO Broke Records, But Should You Buy ANT Here? - Forbes",
+      "url": "https://www.forbes.com/sites/bill_stone/2026/11/29/anthropics-ipo-broke-records-but-should-you-buy-ant-here/",
+      "fonte": "forbes.com",
+      "data": "2026-11-29",
+      "resumo": "The other US frontier AI LLM competitors include:\n\n OpenAI: This private company owns ChatGPT. \n xAI: Part of SpaceX (SPCX) with the Grok LLM. \n Alphabet (GOOGL): Google developed the Gemini LLM.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Bovespa Companies Stock List - Investing.com",
+      "url": "https://www.investing.com/indices/bovespa-components",
+      "fonte": "investing.com",
+      "data": "2026-11-27",
+      "resumo": "B3\n\nCurrency in BRL\n\n176,573\n\n-226(-0. 13%)\n\nClosed·\n\nDay's Range\n\n175,899\n\n183,626\n\n52 wk Range\n\n155,188\n\n209,713\n\nExplore the complete list of Bovespa companies with real-time updates.  This page provides a comprehensive overview of all Bovespa components, including each stock's name, latest price, daily highs and lows, and percentage change.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Global X Artificial Intelligence & Technology ETF (AIQ) Stock Price, News, Quote & History - Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AIQ",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-11-30",
+      "resumo": "### 268. 88%\n\nLoading\n\n## What's happening with AIQ. \n\nAIQ tracks companies involved in artificial intelligence and related technology.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock Futures Rise As AI Shares Extend Recovery—But Nvidia Dips Ahead Of CEO Congressional Testimony - Forbes",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/",
+      "fonte": "forbes.com",
+      "data": "2026-11-30",
+      "resumo": "## Topline\n\nU. S.  stock futures rose early on Monday, led by a nearly 1% jump in Nasdaq futures, as shares of several major artificial intelligence companies extended last week’s recovery in premarket trading after a turbulent November.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Asia shares build a bounce, Nvidia in focus - Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
+      "fonte": "reuters.com",
+      "data": "2026-11-30",
+      "resumo": "Governance concerns at the company, which is at the heart of the AI world's circular financing, have already led S&P to put it on downgrade watch.  While Nvidia's stock rallied 20% last week, it was still down 26% for ​November as a whole and $2. 2 trillion short of its October peak.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    }
+  ]
+}
