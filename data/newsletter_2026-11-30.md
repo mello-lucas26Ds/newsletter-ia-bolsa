@@ -1,175 +1,118 @@
 # Newsletter IA Bolsa — 2026-11-30
 
-**Gerado em:** 30/11/2026 12:54
-**Total:** 10 noticias
+**Gerado em:** 30/11/2026 23:08
+**Total:** 8 noticias
 **Fonte dos dados:** Tavily API + Groq AI
 
 ---
 
-## 1. Stocks Poised to End Week Strong as Investors Take Break From AI Jitters - WSJ
-
-**Fonte:** wsj.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-The artificial-intelligence trade looks set to stage a rebound when the U. S.  market opens for a shortened trading session Friday, capping another roller-coaster week for stocks.
-
-[Ler noticia completa](https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?eafs_enabled=false)
-
----
-
-## 2. The Unexpected Ways AI Spotlights Human Value In M&A
-
-**Fonte:** forbes.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-The people who drive merger and acquisition (M&A) deal value are often the hardest to see in a financial model.  They are the leaders who turn a deal thesis into daily work that teams act on, the teams whose work drives the return on investment, and the employees who shape whether the new company is worth staying with.  Perhaps ironically, artificial intelligence (AI), a technology often criticized for sidelining people, is increasingly being used in modeling to identify the role of humans in M&A deal success.
-
-[Ler noticia completa](https://www.forbes.com/sites/jenniferjfondrevay/2026/11/30/the-unexpected-ways-ai-spotlights-human-value-in-ma)
-
----
-
-## 3. AI Stocks Look Cheap, but Skeptics Say It’s a Mirage - WSJ
-
-**Fonte:** wsj.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-ET
-
-The weekslong selloff in the markets has made AI-centric tech stocks look like certifiable bargains.  For investors, the question is whether looks can be deceiving. 
-
-Nvidia, after the departure and return of Chief Executive Jensen Huang, is trading at a forward price-to-earnings multiple of 9.
-
-[Ler noticia completa](https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0)
-
----
-
-## 4. Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now - CNBC
-
-**Fonte:** cnbc.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-The AI trade and the broader technology complex could be poised for a rebound after the recent plunge in the sector helped send the S & P 500 into a correction, according to Jefferies.  The investment bank likes the fundamentals of the tech sector and favors what are now its compressed valuations, with analysts saying in a report earlier this week that its countercyclical properties are making for some solid buying opportunities.  "Our analysis suggests that exposure to these secular, market-leading sectors has rarely been more attractive," analysts led by John Colantuoni at Jefferies Equity Research wrote.
-
-[Ler noticia completa](https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html)
-
----
-
-## 5. 4 big things we're watching in the stock market in the week ahead - CNBC
-
-**Fonte:** cnbc.com  
-**Sentimento:** 🔴 BEARISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-decline may be due to investor concern that, while demand for Salesforce has been resilient, the profitability of meeting that demand is a bit more in question now that agentic AI is entering the fold.  We hope management can provide a bit more clarity on the revenue growth and profitability investors can expect in this new age.  As of Friday, LSEG consensus estimates for revenue stand at $11.
-
-[Ler noticia completa](https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html)
-
----
-
-## 6. Anthropic's IPO Broke Records, But Should You Buy ANT Here? - Forbes
-
-**Fonte:** forbes.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-The other US frontier AI LLM competitors include:
-
- OpenAI: This private company owns ChatGPT. 
- xAI: Part of SpaceX (SPCX) with the Grok LLM. 
- Alphabet (GOOGL): Google developed the Gemini LLM.
-
-[Ler noticia completa](https://www.forbes.com/sites/bill_stone/2026/11/29/anthropics-ipo-broke-records-but-should-you-buy-ant-here/)
-
----
-
-## 7. Bovespa Companies Stock List - Investing.com
-
-**Fonte:** investing.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-B3
-
-Currency in BRL
-
-176,573
-
--226(-0. 13%)
-
-Closed·
-
-Day's Range
-
-175,899
-
-183,626
-
-52 wk Range
-
-155,188
-
-209,713
-
-Explore the complete list of Bovespa companies with real-time updates.  This page provides a comprehensive overview of all Bovespa components, including each stock's name, latest price, daily highs and lows, and percentage change.
-
-[Ler noticia completa](https://www.investing.com/indices/bovespa-components)
-
----
-
-## 8. Global X Artificial Intelligence & Technology ETF (AIQ) Stock Price, News, Quote & History - Yahoo Finance
+## 1. Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month, Anthropic stock surges as AI trade reignites
 
 **Fonte:** finance.yahoo.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-### 268. 88%
+Tech stocks continued to bounce back as AI worries subsided, though those anxieties remain, with newly reinstated Nvidia (NVDA) CEO Jensen Huang appearing before Congress this week.  Huang is set to face questioning from lawmakers in the House and Senate on whether his relationship with a suspected Chinese agent compromised US national security. 
 
-Loading
+Shares of frontier AI lab Anthropic (ANT) surged nearly 16% after CEO Dario Amodei said the company delayed the pretraining of its next model by at least six weeks to shore up the model's safety and alignment.
 
-## What's happening with AIQ. 
-
-AIQ tracks companies involved in artificial intelligence and related technology.
-
-[Ler noticia completa](https://finance.yahoo.com/quote/AIQ)
+[Ler noticia completa](https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html)
 
 ---
 
-## 9. Stock Futures Rise As AI Shares Extend Recovery—But Nvidia Dips Ahead Of CEO Congressional Testimony - Forbes
+## 2. 7 AI Stocks With Huge Spending Commitments Investors Should Watch - Forbes
 
 **Fonte:** forbes.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-## Topline
+Investors pouring money into AI stocks may be overlooking some of their biggest financial risks.  Alphabet, Meta, Microsoft, Nvidia, Amazon, Oracle and Broadcom have made enormous spending commitments as they race to build AI infrastructure, and some of the most important numbers aren’t in the income statement.  They’re buried in the footnotes, which relatively few shareholders seem to bother reading.
 
-U. S.  stock futures rose early on Monday, led by a nearly 1% jump in Nasdaq futures, as shares of several major artificial intelligence companies extended last week’s recovery in premarket trading after a turbulent November.
-
-[Ler noticia completa](https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/)
+[Ler noticia completa](https://www.forbes.com/sites/jimosman/2026/11/30/7-ai-stocks-with-financial-risks-buried-in-the-footnotes/)
 
 ---
 
-## 10. Asia shares build a bounce, Nvidia in focus - Reuters
+## 3. Equinix, Inc. (EQIX) Stock Price, News, Quote & History - Yahoo Finance
 
-**Fonte:** reuters.com  
+**Fonte:** finance.yahoo.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-Governance concerns at the company, which is at the heart of the AI world's circular financing, have already led S&P to put it on downgrade watch.  While Nvidia's stock rallied 20% last week, it was still down 26% for ​November as a whole and $2. 2 trillion short of its October peak.
+## Equinix, Inc.  Overview REIT - Specialty / Real Estate
 
-[Ler noticia completa](https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/)
+Equinix, Inc.  has its digital infrastructure, data center footprint and interconnected ecosystems empower innovations that enhance work, life and planet.
+
+[Ler noticia completa](https://finance.yahoo.com/quote/EQIX)
+
+---
+
+## 4. 'Smart Money' Stock Market Indicator Says Don't Buy the Dip in AI Stocks yet - Business Insider
+
+**Fonte:** businessinsider.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+The AI sector has been rattled by back-to-back fears in the second half, mainly revolving around whether AI investment spending will slow and Nvidia's recent leadership crisis, which shone a brighter light on the circular financing risks within the industry.  Those anxieties have culminated in a correction for the Nasdaq 100, with the tech-heavy index remaining 14% down from its latest peak.  [.
+
+[Ler noticia completa](https://www.businessinsider.com/stock-market-indicator-smart-money-buy-the-dip-ai-selloff-2026-11)
+
+---
+
+## 5. Brazil’s B3 Enlists Itaú, Santander and Four Other Firms for Open BRL Stablecoin
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+48.    News • 7 days ago The Nasdaq is on pace to erase 2026 gains as tech stocks buckle under AI worries
+49.    News • 7 days ago Another mega tech company will have the power to steer everyone else's financial standing, for good and for bad.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/crypto/articles/brazil-b3-enlists-ita-santander-154519016.html)
+
+---
+
+## 6. We've stepped away entirely from the AI trade, picked up these stocks instead: CIO - CNBC
+
+**Fonte:** cnbc.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+We've stepped away entirely from the AI trade, picked up these stocks instead: CIO
+
+Pella Funds' Jordan Cvetanovski says that the rotation out of AI-related stocks is still underway, with healthcare and insurance brokers potentially benefitting.  He shares his preferred stocks in those sectors..
+
+[Ler noticia completa](https://www.cnbc.com/video/2026/11/30/stepped-away-from-ai-trade-cio-picked-up-these-stocks-instead.html)
+
+---
+
+## 7. TSMC Stocks Climb 4.19% as Foundry Share Hits 75% ...
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Taiwan Semiconductor Manufacturing (NYSE:TSM) shares rose 4. 19% to $368. 16 at 9:52 a.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-climb-4-19-174427928.html)
+
+---
+
+## 8. Brazil stocks higher at close of trade; Bovespa up 0.05% By Investing.com
+
+**Fonte:** investing.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+The worst performers of the session were Suzano Papel e Celulose SA (BVMF:SUZB3), which fell 4. 81% or 2. 64 points to trade at 52.
+
+[Ler noticia completa](https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-005-5053837)
 
 ---
