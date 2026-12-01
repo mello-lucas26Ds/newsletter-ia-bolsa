@@ -1,84 +1,4 @@
 {
-  "https://www.bloomberg.com/news/articles/2026-11-22/strong-earnings-prove-no-match-for-the-crumbling-ai-trade": {
-    "hash": "92568834466ee3490caa319cd0032903",
-    "visto_em": "2026-11-23"
-  },
-  "https://seekingalpha.com/news/4675396-amazon-nears-75b-deal-buy-ai-start-up-decart": {
-    "hash": "bd24784f5660f4aca7e4ce60b9de1506",
-    "visto_em": "2026-11-23"
-  },
-  "https://www.forbes.com/sites/jimosman/2026/11/22/nvidia-stock-has-a-cockroach-problem-what-comes-next-could-be-worse/": {
-    "hash": "a374f14138c1feefa62b202bade8efc3",
-    "visto_em": "2026-11-23"
-  },
-  "https://www.cnbc.com/video/2026/11/23/ai-panic-selling-is-a-buying-opportunity-main-street-research.html": {
-    "hash": "45815c34086912121912a805ee16873d",
-    "visto_em": "2026-11-23"
-  },
-  "https://www.businessinsider.com/us-stock-futures-kospi-tsmc-nvidia-ai-selloff-2026-11-2026-11": {
-    "hash": "1fac99536f7cd65c89b38d933af0a6b4",
-    "visto_em": "2026-11-23"
-  },
-  "https://www.bloomberg.com/news/articles/2026-11-21/wall-street-asks-what-can-save-ai-trade-after-anthropic-wipeout": {
-    "hash": "04a649e4c5ee9a2beef1d8b3defc4e99",
-    "visto_em": "2026-11-23"
-  },
-  "https://www.ft.com/content/dc7749dc-0f40-44a6-80bc-7f747d383616?syn-25a6b1a6=1": {
-    "hash": "a1a878e2019fbe582a9666983fb4901e",
-    "visto_em": "2026-11-23"
-  },
-  "https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html": {
-    "hash": "5731c60677a2c73f1857a2a2ad234bbd",
-    "visto_em": "2026-11-23"
-  },
-  "https://www.bloomberg.com/news/articles/2026-11-22/investors-brave-stock-market-fragility-as-ai-trade-falters": {
-    "hash": "7bb24d9dd532749fe5e8c97ef53d9b4b",
-    "visto_em": "2026-11-23"
-  },
-  "https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html": {
-    "hash": "cf235989d7084c007434c30f846954e4",
-    "visto_em": "2026-11-23"
-  },
-  "https://finance.yahoo.com/real-estate/articles/3-ai-infrastructure-reits-retail-141117869.html": {
-    "hash": "dd6cb27bb520d8610096ac2df37dcb4b",
-    "visto_em": "2026-11-23"
-  },
-  "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips": {
-    "hash": "dda6ce9cd8928125ed59e177516835ae",
-    "visto_em": "2026-11-23"
-  },
-  "https://www.forbes.com/sites/richardkestenbaum/2026/11/23/how-ai-could-change-what-consumer-companies-are-worth": {
-    "hash": "141ebdea154d7ea7e65bfaead61e95e2",
-    "visto_em": "2026-11-23"
-  },
-  "https://www.investing.com/news/earnings/hpe-set-to-report-earnings-as-ai-networking-drives-growth-93CH-5045927": {
-    "hash": "3915f148d68b638945e36b057e3bd88d",
-    "visto_em": "2026-11-23"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-stocks-jump-13-165920257.html": {
-    "hash": "75bda4c3bab98d965acbc3bde602184d",
-    "visto_em": "2026-11-23"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/wall-street-futures-rebound-sharply-111000961.html": {
-    "hash": "c6110e320dbd8608df2089b9af0ad3bf",
-    "visto_em": "2026-11-23"
-  },
-  "https://www.investing.com/equities/pony-ai-inc-earnings": {
-    "hash": "0144f4ddc6611d6b41d6f42238a81e52",
-    "visto_em": "2026-11-23"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/nvidia-jumps-28-chip-stocks-141339800.html": {
-    "hash": "da6ffcbc55cbcafa953c8d8ec6768e26",
-    "visto_em": "2026-11-23"
-  },
-  "https://br.investing.com/equities/brazil": {
-    "hash": "1d80a924b6b55a97946b461e9ca312ae",
-    "visto_em": "2026-11-23"
-  },
-  "https://www.forbes.com/sites/zitaballingerfletcher/2026/11/22/how-artificial-intelligence-is-making-it-harder-to-stop-cyberattacks": {
-    "hash": "fbb602c0e697c0d07262b5aad21e1904",
-    "visto_em": "2026-11-23"
-  },
   "https://finance.yahoo.com/real-estate/articles/latest-alternative-investment-data-centers-130000366.html": {
     "hash": "b7835392699598b792b40835c981d340",
     "visto_em": "2026-11-24"
@@ -530,5 +450,45 @@
   "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-005-5053837": {
     "hash": "3bcdd2ebedbf4e317b2f391dc470f7c4",
     "visto_em": "2026-11-30"
+  },
+  "https://www.benzinga.com/trading-ideas/movers/26/11/63719128/poet-stock-surges-with-nasdaq-on-ai-stock-rally": {
+    "hash": "d06b001bf27e02042c374a2e95976474",
+    "visto_em": "2026-12-01"
+  },
+  "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d": {
+    "hash": "04a104fb3f3f1cc010c277f10e4baa1c",
+    "visto_em": "2026-12-01"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/5-must-see-ai-stock-222000900.html": {
+    "hash": "2794fd6eb87be1bb3ec6ec3fd9b73d9f",
+    "visto_em": "2026-12-01"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-ai-203739446.html": {
+    "hash": "e87b74bae0645b21783c040165457127",
+    "visto_em": "2026-12-01"
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-01/salesforce-ceo-marc-benioff-is-on-a-buying-binge-for-ai": {
+    "hash": "785131f3862f6f300b5ab7debbd32d05",
+    "visto_em": "2026-12-01"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/tsmc-over-24-off-high-143502417.html": {
+    "hash": "3c7f040b98cfb98cf6ed68b138c5c221",
+    "visto_em": "2026-12-01"
+  },
+  "https://www.marketwatch.com/story/expensive-artificial-intelligence-stocks-alone-wont-pop-this-market-bubble-history-shows-what-actually-triggers-a-bust-98790585": {
+    "hash": "72bc545f5c2c07503fffe15d317efbcf",
+    "visto_em": "2026-12-01"
+  },
+  "https://www.marketwatch.com/investing/fund/dtcr": {
+    "hash": "735f06682479cfecfcb1de6c04c5921e",
+    "visto_em": "2026-12-01"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/b3-bovespa-b3sa3-stock-sees-160758067.html": {
+    "hash": "52f52a335242aeb98b37daf94ab654e2",
+    "visto_em": "2026-12-01"
+  },
+  "https://finance.yahoo.com/quote/TSM": {
+    "hash": "2de12f2fd6560dece7964d21aa98c8e9",
+    "visto_em": "2026-12-01"
   }
 }

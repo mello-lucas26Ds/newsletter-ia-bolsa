@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "versao": "1.0",
+    "data": "2026-12-01",
+    "total_noticias": 10,
+    "gerado_em": "2026-12-01T20:22:06.393502"
+  },
+  "noticias": [
+    {
+      "titulo": "POET Stock Surges with Nasdaq on AI Stock Rally - POET Technologies (NASDAQ:POET) - Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63719128/poet-stock-surges-with-nasdaq-on-ai-stock-rally",
+      "fonte": "benzinga.com",
+      "data": "2026-11-30",
+      "resumo": "POET Technologies Inc.  (NASDAQ:POET) shares are gaining Monday as semiconductor shares move up with the Nasdaq, investors come back to AI-linked names and South Korean stocks surge.  Here’s what you should know.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "S&P 500 and Nasdaq Climb as Artificial-Intelligence Stocks Rebound - WSJ",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d",
+      "fonte": "wsj.com",
+      "data": "2026-11-30",
+      "resumo": "Stocks rose as the artificial-intelligence rebound continued following one of the biggest bouts of tech-stock volatility of the year and three straight months of losses for the broadest gauge of the U. S.  equity market.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "5 Must-See AI Stock Earnings Charts",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-must-see-ai-stock-222000900.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-11-30",
+      "resumo": "# 5 Must-See AI Stock Earnings Charts\n\nIt is late in the earnings season and this means we are hearing from retailers and other companies on the fiscal year calendar.  That includes a bunch of technology companies. \n\nThese five technology companies do business in the AI Revolution.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Key earnings reports to watch: AI chips, enterprise software and consumer health",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-ai-203739446.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-11-30",
+      "resumo": "| Date (ET) | Company | EPS est.  | Revenue est.  | Why it matters |\n------\n| Tue, Dec 1, pre-market | Copart (CPRT) | $0.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Salesforce CEO Marc Benioff Is on a Buying Binge for AI - Bloomberg",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/salesforce-ceo-marc-benioff-is-on-a-buying-binge-for-ai",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-01",
+      "resumo": "# Salesforce’s Benioff Is on a Buying Binge for AI\n\nThe CEO is using an acquisitions strategy that has worked in the past\n\nThis article is for\n\nsubscribers only. \n\nWelcome to Tech In Depth, our daily newsletter about the business of tech from Bloomberg’s journalists around the world.  Today, Brody Ford reports on Salesforce’s renewed acquisitions strategy.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Is Over 24% Off Its High. I'd Buy the Dip.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-over-24-off-high-143502417.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-01",
+      "resumo": "One downside is TSMC's gross margin slipping to 66. 4% from 67. 7% in the second quarter, and fourth-quarter guidance of 65% to 67% doesn't promise a rebound.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Expensive artificial-intelligence stocks alone won’t pop this market bubble — history shows what actually triggers a bust - MarketWatch",
+      "url": "https://www.marketwatch.com/story/expensive-artificial-intelligence-stocks-alone-wont-pop-this-market-bubble-history-shows-what-actually-triggers-a-bust-98790585",
+      "fonte": "marketwatch.com",
+      "data": "2026-12-01",
+      "resumo": "The findings came in a report published Monday, on the fourth anniversary of the launch of ChatGPT, by Deutsche Bank’s research institute that was lead-authored by Jim Reid, global head of macro research.  Their message for investors in AI and AI-adjacent stocks is that they should take comfort from the absence, until now, of any unambiguous signal of impending calamity like frothy merger-and-acquisitions activity, failures, nationalizations or other distress episodes. \n\nCopyright ©2026MarketWatch, Inc.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "DTCR | Global X Data Center & Digital Infrastructure ETF Overview | MarketWatch",
+      "url": "https://www.marketwatch.com/investing/fund/dtcr",
+      "fonte": "marketwatch.com",
+      "data": "2026-11-25",
+      "resumo": "### Data-center stocks rally, as NRG gives an upbeat outlook following the election\n\nData center stocks are extending their bounce after last week's postelection drubbing, as NRG Energy's comments about its project in Texas eased worries about a potential slowdown..",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "B3 (BOVESPA:B3SA3) Stock Sees Fair Value Cut As Analysts Turn More Cautious",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/b3-bovespa-b3sa3-stock-sees-160758067.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-11-29",
+      "resumo": "- How the mix is shifting toward recurring data, technology and capital markets solutions revenues, including Trillia analytics and Technology and Platforms services. \n- The role of fixed income and credit activities, where issuance volumes and outstanding balances are used to support inventory based fees and recurring EBITDA. \n- Key risks from potential new competitors, the OTC antitrust case and higher Brazilian tax rates that could affect B3 Brasil Bolsa Balcão's margins and earnings power over time.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Taiwan Semiconductor Manufacturing Company Limited (TSM) Stock Price, News, Quote & History - Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/TSM",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-11-30",
+      "resumo": "#### Financials chart\n\n##### Yearly\n\n| Date | Revenue | Earnings | Profit margin |\n ---  --- |\n| 2022 | 2,263,891,000,000 | 1,016,530,000,000 | 44. 90% |\n| 2023 | 2,161,740,000,000 | 838,498,000,000 | 38. 79% |\n| 2024 | 2,894,308,000,000 | 1,173,268,000,000 | 40.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    }
+  ]
+}
