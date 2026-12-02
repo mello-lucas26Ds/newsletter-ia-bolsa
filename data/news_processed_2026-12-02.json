@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "versao": "1.0",
+    "data": "2026-12-02",
+    "total_noticias": 8,
+    "gerado_em": "2026-12-02T07:34:39.338857"
+  },
+  "noticias": [
+    {
+      "titulo": "Tech firms extend rally but AI trade jolted by remarks on Huang",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-02",
+      "resumo": "The remarks added a fresh sense of uncertainty about the AI boom among investors and dented already-shaky confidence. \n\nAll three main indexes on Wall Street rallied again, led by the Nasdaq's 1. 3 percent jump, as Nvidia and other chip giants including Micron, AMD and Broadcom surged.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-11-30",
+      "resumo": "# Stock Market Today, Nov.  30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008\n\nWall Street ended November on a positive note Monday, November 30, as renewed buying interest in artificial intelligence (AI) and technology stocks lifted major indexes.  However, the late-month recovery wasn't enough to offset earlier losses, leaving the S&P 500 and Nasdaq Composite with their worst November performances since the 2008 financial crisis.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "3 AI Infrastructure Stocks To Watch As OpenAI Spending Reshapes Data Centers",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-watch-200834604.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-01",
+      "resumo": "If you want to identify, compare, and analyze the full set of opportunities in this theme, head straight into the AI Infrastructure Enablers (Semiconductors & Data Center REITs) screener\n\n## Equinix (EQIX)\n\nEquinix is one of the clearest pure plays on the AI infrastructure theme, because its global colocation platform is where cloud providers and enterprises physically plug in their heaviest compute and data pipes.  The analyst consensus Narrative on Simply Wall St describes how that demand story connects to future earnings power.  [.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Wall St kicks off December on upbeat note as AI stocks continue to recover",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-01",
+      "resumo": "Rival OpenAI, meanwhile, is reportedly struggling to close its $20 billion funding round, as investors are increasingly concerned about the ChatGPT maker's valuation and its ability to raise cash. \n\nBlackRock Investment ​Institute ​said it has upgraded US equities to \"overweight\" from \"neutral\" in its 2027 outlook ​after the most recent selloff in tech stocks presented ‌a buying opportunity. \n\nAt 10:03 a.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Dealmakers Notch Best November Since ’99 on Tech Mega M&A - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/dealmakers-notch-best-november-since-99-on-tech-mega-m-a",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-01",
+      "resumo": "Deals\n\n# Dealmakers Notch Best November Since ’99 on Tech Mega M&A\n\n## Takeaways by Bloomberg AI\n\nDealmakers recorded their best November for mergers and acquisitions in more than 25 years after some historic transactions in the technology sector. \n\nThe value of announced M&A last month ended at around $341 billion, according to data compiled by Bloomberg.  That was the highest tally for any November since 1999, when Vodafone went public with its pursuit of Mannesmann.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Marvell, Salesforce Face Major AI Earnings Tests This Week",
+      "url": "https://finance.yahoo.com/technology/ai/articles/marvell-salesforce-face-major-ai-171142966.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-01",
+      "resumo": "NetApp is also due to report Tuesday, with analysts anticipating earnings of $2. 60 per share on $2. 10 billion in revenue.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Intuit Expands AI Reach: Can Partnerships Drive Growth?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/intuit-expands-ai-reach-partnerships-175500954.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-01",
+      "resumo": "# Intuit Expands AI Reach: Can Partnerships Drive Growth. \n\nIntuit Inc.  INTU is expanding its reach across artificial intelligence platforms, aiming to make its financial tools available wherever customers work.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Thales Alenia Space, Cisco announce orbit AI partnership",
+      "url": "https://finance.yahoo.com/technology/ai/articles/thales-alenia-space-cisco-announce-063313188.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-02",
+      "resumo": "Dec 2 (Reuters) - Thales Alenia Space, a joint venture of Thales and Leonardo, and US group Cisco have partnered to develop infrastructure for processing.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    }
+  ]
+}
