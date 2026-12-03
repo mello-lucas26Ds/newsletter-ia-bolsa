@@ -2,10 +2,80 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-03",
-    "total_noticias": 78,
-    "gerado_em": "2026-12-03T01:32:59.898026"
+    "total_noticias": 83,
+    "gerado_em": "2026-12-03T12:17:58.413289"
   },
   "noticias": [
+    {
+      "titulo": "Global X Data Center & Digital Infrastructure ETF (DTCR) Stock Price, News, Quote & History - Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DTCR",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-03",
+      "resumo": "The fund invests at least 80% of its total assets, plus borrowings for investments purposes, in the securities of the Solactive Data Center REITs & Digital Infrastructure Index and in ADRs and GDRs based on the securities in the index.  The index is designed to provide exposure to companies that have business operations in the fields of data centers, cellular towers, and/or digital infrastructure hardware.  The fund is non-diversified.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivity Opportunity",
+      "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-defends-lumentum-deal-011257423.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-03",
+      "resumo": "<. --THE END-->\n\n- Marvell Isn't Just Riding the AI Boom—It's Connecting the Pieces That Matter\n\nMarvell Technology (NASDAQ:MRVL) and Lumentum executives defended their proposed combination at a UBS event, arguing that bringing together Marvell's semiconductor technology and Lumentum's photonics capabilities would position the companies to capture growing demand for artificial intelligence connectivity. \n\nMarvell Chairman and CEO Matt Murphy said the transaction is aimed at opportunities in scale-up and scale-in connectivity, where customers are making technology decisions now.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Taiwan Semiconductor Manufacturing Company Limited (TSM) Stock Price, Quote, News & Analysis | Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/TSM",
+      "fonte": "seekingalpha.com",
+      "data": "2026-11-27",
+      "resumo": "- Taiwan Semiconductor Manufacturing Company Limited is expected to issue its next earnings report on 01/13/2027.  In the previous quarter, Taiwan Semiconductor Manufacturing Company Limited reported $4. 60 (diluted) earnings per share.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-end-rally-driven-3-132502276.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-11-29",
+      "resumo": "# Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks\n\nThe stock market has delivered impressive gains through the artificial intelligence (AI) boom, with the S&P 500 climbing 78% over the past three calendar years.  Investors have flocked to companies building and benefiting from this technology, expecting it to boost earnings across industries.  [.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "B3 Hoje: Mercado de Ações do Brasil - Investing.com",
+      "url": "https://br.investing.com/equities/brazil",
+      "fonte": "br.investing.com",
+      "data": "2026-12-02",
+      "resumo": "Confira as cotações das ações negociadas na B3 hoje.  Clique nas ações individualmente e fique atualizado com os dados de agora das empresas listadas na B3, a bolsa de valores brasileira.  As ações brasileiras são apresentadas de acordo com os índices que compõem, como Ibovespa, Brasil Amplo, IBrX 50, IBrX 100, Governança Corporativa, Sustentabilidade Empresarial e mais.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Tech firms extend rally but AI trade jolted by remarks on Huang",
       "url": "https://uk.finance.yahoo.com/news/tech-firms-extend-rally-ai-024809894.html",

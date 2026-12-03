@@ -2,30 +2,16 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-03",
-    "total_noticias": 10,
-    "gerado_em": "2026-12-03T01:32:59.896116"
+    "total_noticias": 5,
+    "gerado_em": "2026-12-03T12:17:58.411616"
   },
   "noticias": [
     {
-      "titulo": "Tech firms extend rally but AI trade jolted by remarks on Huang",
-      "url": "https://uk.finance.yahoo.com/news/tech-firms-extend-rally-ai-024809894.html",
-      "fonte": "uk.finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "However, the upbeat mood was clouded after a top Republican lawmaker accused Huang of \"willful blindness\" to national security following the marathon closed-door session. \n\nThe comments from Brian Mast, chairman of the House Foreign Affairs Committee, were echoed by John Moolenaar, the Republican chairman of the House select committee on China when he said Huang had been \"very naive about the Chinese Communist Party\". \n\nThe remarks added a fresh sense of uncertainty about the AI boom among investors and dented already-shaky confidence.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "EY-Parthenon rolls out AI agents for M&A advisory work",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ey-parthenon-rolls-ai-agents-205713221.html",
+      "titulo": "Global X Data Center & Digital Infrastructure ETF (DTCR) Stock Price, News, Quote & History - Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DTCR",
       "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "### Dive Insight:\n\nThe announcement comes as AI is playing a growing role in both driving M&A activity and transforming the dealmaking process itself. \n\nEY-Parthenon is not alone among consulting firms deploying AI capabilities in the deal market.  Deloitte launched an AI-enabled platform in September designed to support the deal lifecycle, from strategy and due diligence through integration.",
+      "data": "2026-12-03",
+      "resumo": "The fund invests at least 80% of its total assets, plus borrowings for investments purposes, in the securities of the Solactive Data Center REITs & Digital Infrastructure Index and in ADRs and GDRs based on the securities in the index.  The index is designed to provide exposure to companies that have business operations in the fields of data centers, cellular towers, and/or digital infrastructure hardware.  The fund is non-diversified.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -35,11 +21,25 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "This Artificial Intelligence (AI) Stock Is the Key to the AI Trade, According to Jim Cramer (Hint: It's Not Nvidia)",
-      "url": "https://finance.yahoo.com/technology/ai/articles/artificial-intelligence-ai-stock-key-103502901.html",
+      "titulo": "Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivity Opportunity",
+      "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-defends-lumentum-deal-011257423.html",
       "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "While Nvidia is arguably the most direct beneficiary of these investments, rising capital expenditures (capex) are also creating lucrative opportunities for memory chip manufacturers, networking equipment specialists, energy providers, and utilities. \n\nAgainst this backdrop, Nvidia's earnings reports can serve as a proxy for the overall health of the broader AI economy.  Accelerating demand for its graphics processing units (GPUs) reinforces the investment thesis surrounding companies operating throughout the AI infrastructure supply chain.",
+      "data": "2026-12-03",
+      "resumo": "<. --THE END-->\n\n- Marvell Isn't Just Riding the AI Boom—It's Connecting the Pieces That Matter\n\nMarvell Technology (NASDAQ:MRVL) and Lumentum executives defended their proposed combination at a UBS event, arguing that bringing together Marvell's semiconductor technology and Lumentum's photonics capabilities would position the companies to capture growing demand for artificial intelligence connectivity. \n\nMarvell Chairman and CEO Matt Murphy said the transaction is aimed at opportunities in scale-up and scale-in connectivity, where customers are making technology decisions now.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Taiwan Semiconductor Manufacturing Company Limited (TSM) Stock Price, Quote, News & Analysis | Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/TSM",
+      "fonte": "seekingalpha.com",
+      "data": "2026-11-27",
+      "resumo": "- Taiwan Semiconductor Manufacturing Company Limited is expected to issue its next earnings report on 01/13/2027.  In the previous quarter, Taiwan Semiconductor Manufacturing Company Limited reported $4. 60 (diluted) earnings per share.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -49,96 +49,26 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-vs-taiwan-semiconductor-better-205001974.html",
+      "titulo": "Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-end-rally-driven-3-132502276.html",
       "fonte": "finance.yahoo.com",
-      "data": "2026-11-30",
-      "resumo": "## Why I would go with Nvidia\n\nTSMC is one of my largest holdings and one of the best companies in the world, so choosing Nvidia isn't an indictment of TSMC.  I'm leaning toward Nvidia right now because it's much cheaper than TSMC. \n\nNvidia is trading at around 9 times its projected earnings over the next 12 months, while TSMC is trading at around 16.",
+      "data": "2026-11-29",
+      "resumo": "# Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks\n\nThe stock market has delivered impressive gains through the artificial intelligence (AI) boom, with the S&P 500 climbing 78% over the past three calendar years.  Investors have flocked to companies building and benefiting from this technology, expecting it to boost earnings across industries.  [.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "B3 Hoje: Mercado de Ações do Brasil - Investing.com",
+      "url": "https://br.investing.com/equities/brazil",
+      "fonte": "br.investing.com",
+      "data": "2026-12-02",
+      "resumo": "Confira as cotações das ações negociadas na B3 hoje.  Clique nas ações individualmente e fique atualizado com os dados de agora das empresas listadas na B3, a bolsa de valores brasileira.  As ações brasileiras são apresentadas de acordo com os índices que compõem, como Ibovespa, Brasil Amplo, IBrX 50, IBrX 100, Governança Corporativa, Sustentabilidade Empresarial e mais.",
       "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Does TSMC Have “One of the Best Moats of All Time”? Its Gross Margin Is the Test",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/does-tsmc-one-best-moats-203548437.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "TIKR\n\n# Does TSMC Have “One of the Best Moats of All Time”.  Its Gross Margin Is the Test\n\n## Key Takeaways\n\n- A popular r/ValueInvesting post says TSMC's gross margin rose from 54% in 2023 to 66% even with its costlier Arizona fabs, and TIKR's figures back both numbers. \n- TSMC gets paid whether Nvidia, AMD or a cloud giant's own chip wins, and its 66.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "4 years after ChatGPT, Deutsche Bank sees 'warning signs' for AI stocks",
-      "url": "https://finance.yahoo.com/technology/article/4-years-after-chatgpt-deutsche-bank-sees-warning-signs-for-ai-stocks-223023178.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-30",
-      "resumo": "Here are some key takeaways from the note:\n\n## AI may have already made a lot of its gains\n\nThe analysts noted that earlier IT-related general-purpose technologies earned most of their returns early on, outperforming the market by a median of about 10%-28% per year for the first five years. \n\nTheir relative performance typically peaked around 5. 4 years after their introduction.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "S&P 500 and Nasdaq Composite Slip as AI Rebound Stalls - WSJ",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-ai-rebound-stalls-cb21804f",
-      "fonte": "wsj.com",
-      "data": "2026-12-02",
-      "resumo": "U. S.  stocks finished mixed as the rebound in artificial-intelligence bets stalled.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-after-a-2-trillion-rebound-as-washington-scrutiny-builds-alphacheck-144328031.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "There's a big rebound at stake.  From the chip sector's closing low on Friday, Nov.  20, through Tuesday's close, Nvidia added about $750 billion in market value.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Infor Financial Group Bets on AI, Veteran Bankers for Global Expansion - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/wall-street-veterans-lean-on-ai-for-canadian-infor-s-global-push",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-02",
-      "resumo": "EXCLUSIVE\n\nBanking\n\n# Wall Street Veterans Lean on AI for Canadian Infor’s Global Push\n\n## Takeaways by Bloomberg AI\n\nInfor Financial Group is working on an international expansion that will see its investment bankers fan out from the Americas to Australia, but don’t expect the Canadian firm to start signing office leases or go on a hiring spree. \n\nThe Toronto-based company is betting that artificial intelligence and a network of veteran financiers will allow it to compete for deals on the cheap.  IFG Global Advisors will start with 12 new partners across Canada, the US, the UK, Israel, the Caribbean and Africa, and is in talks to add more in Europe and Australia.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia (NVDA) Stock Fell Again — and It's Fallen by 34% Over the Past 3 Months. Is It Finally a Bargain?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-stock-fell-again-102902377.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "Truth be told, even after a steep rise over many years, Nvidia's stock wasn't that overvalued three months ago.  It's clearly a lot cheaper now.  Is it a buy.",
-      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
