@@ -1,84 +1,4 @@
 {
-  "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-surge-nvidia-rally-192000003.html": {
-    "hash": "f2c1b276a3c6af0e98cdb0e7a53fab8d",
-    "visto_em": "2026-11-25"
-  },
-  "https://www.cnbc.com/2026/11/23/stock-market-today-live-updates.html": {
-    "hash": "3b9a39d4d7d379dd484f7003146866d9",
-    "visto_em": "2026-11-25"
-  },
-  "https://finance.yahoo.com/quote/DTCR": {
-    "hash": "3649edd248ab6b02fbdfdc7c004280a8",
-    "visto_em": "2026-11-25"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/workdays-c1-ai-acquisition-advance-145900369.html": {
-    "hash": "026e56ddfc4f0162b13f6e03ea628c12",
-    "visto_em": "2026-11-25"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-mostly-decline-ai-040526833.html": {
-    "hash": "0372281c8349acfae1d168c431aae5e8",
-    "visto_em": "2026-11-25"
-  },
-  "https://www.benzinga.com/markets/equities/26/11/63537585/coreweave-stock-jumps-jensen-huang-returns-nvidia-ecosystem-rally": {
-    "hash": "67358349bfcc6fa78b5c63b0271c369c",
-    "visto_em": "2026-11-25"
-  },
-  "https://www.wsj.com/economy/worse-than-the-dot-com-crash-what-an-ai-bust-could-mean-for-the-economy-2a0e5ab3": {
-    "hash": "c4bc962e53de76ba86719a25aa478708",
-    "visto_em": "2026-11-25"
-  },
-  "https://www.businessinsider.com/nvidia-jensen-huang-ceo-return-kospi-tsmc-nikkei-ai-stocks-2026-11": {
-    "hash": "2068377628a4df6fe935691d9a77eb21",
-    "visto_em": "2026-11-25"
-  },
-  "https://www.cnbc.com/2026/11/23/nvidia-has-reinstated-ceo-jensen-huang-analysts-upgraded-the-stock.html": {
-    "hash": "08ddbebb3e7db1ec9b2d9f7b8688bd62",
-    "visto_em": "2026-11-25"
-  },
-  "https://www.businessinsider.com/nvidia-stock-price-jensen-huang-trump-ai-tulips-nfts-gordon-2026-11": {
-    "hash": "7eaa130ede367d74bce650af9897debc",
-    "visto_em": "2026-11-25"
-  },
-  "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-questions-linger-over-ai-trade-68ba6d71": {
-    "hash": "b51c05a66dd5be6d075ca3ff3fa78698",
-    "visto_em": "2026-11-25"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/amazon-signs-deal-reportedly-worth-124837677.html": {
-    "hash": "5c70a552871d2fda00baa8dc5547d6d9",
-    "visto_em": "2026-11-25"
-  },
-  "https://uk.finance.yahoo.com/news/wall-street-futures-retreat-ai-095225465.html": {
-    "hash": "7edf3272eaa8a548be31b9a47112370c",
-    "visto_em": "2026-11-25"
-  },
-  "https://www.wsj.com/finance/stocks/nasdaq-futures-slide-as-ai-growth-fears-return-to-center-stage-ff9a6d6b": {
-    "hash": "7dbd4a1cbe500d04733c69fe5749d5e3",
-    "visto_em": "2026-11-25"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-fall-ai-095129084.html": {
-    "hash": "077282c3800bf0aa5308ab2b638c23ad",
-    "visto_em": "2026-11-25"
-  },
-  "https://www.moneytimes.com.br/so-10-empresas-da-b3-elevaram-o-roe-por-cinco-periodos-seguidos-6-superaram-o-ibovespa-desde-2021": {
-    "hash": "79004f33490f54a9f3e41bf3aca473db",
-    "visto_em": "2026-11-25"
-  },
-  "https://br.investing.com/equities/bmfbovespa-on-nm-chart": {
-    "hash": "5800d06fbbbcc80e21288e86fe8b31fe",
-    "visto_em": "2026-11-25"
-  },
-  "https://seekingalpha.com/article/4971110-data-center-reits-the-boring-way-to-own-ai": {
-    "hash": "b4d08200d5375d4ec2ead8871c5997fe",
-    "visto_em": "2026-11-25"
-  },
-  "https://www.forbes.com": {
-    "hash": "33c1f302ee78c19311d60bd52a1349b8",
-    "visto_em": "2026-11-25"
-  },
-  "https://finance.yahoo.com/markets/article/nvidia-leads-semiconductors-lower-alphacheck-144509267.html": {
-    "hash": "9aa41d8b6c202da928b1693929516fd9",
-    "visto_em": "2026-11-25"
-  },
   "https://finance.yahoo.com/markets/article/ai-is-crushing-software-stocks--and-a-debt-wall-looms-chart-of-the-day-110000479.html": {
     "hash": "6ec4e9368cdb94456c93d4ae0670a80a",
     "visto_em": "2026-11-26"
@@ -450,5 +370,45 @@
   "https://finance.yahoo.com/technology/ai/articles/thales-alenia-space-cisco-announce-063313188.html": {
     "hash": "84dd0ee6aff8d63e68389eb33b7918e0",
     "visto_em": "2026-12-02"
+  },
+  "https://uk.finance.yahoo.com/news/tech-firms-extend-rally-ai-024809894.html": {
+    "hash": "ad7f3032490b3f3429d9d49dea3d2742",
+    "visto_em": "2026-12-03"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/ey-parthenon-rolls-ai-agents-205713221.html": {
+    "hash": "6677c4744c73967f4019cef119728859",
+    "visto_em": "2026-12-03"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/artificial-intelligence-ai-stock-key-103502901.html": {
+    "hash": "9cfb592d4a1ecdd5edaf2b0ab50bbf53",
+    "visto_em": "2026-12-03"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/nvidia-vs-taiwan-semiconductor-better-205001974.html": {
+    "hash": "2c1297cc0541a980498e2c43f5a6dc4c",
+    "visto_em": "2026-12-03"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/does-tsmc-one-best-moats-203548437.html": {
+    "hash": "936fb91d47fae96e6fe92ea495539914",
+    "visto_em": "2026-12-03"
+  },
+  "https://finance.yahoo.com/technology/article/4-years-after-chatgpt-deutsche-bank-sees-warning-signs-for-ai-stocks-223023178.html": {
+    "hash": "e5f39fdab1d97d2d17bb0beb177e2392",
+    "visto_em": "2026-12-03"
+  },
+  "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-ai-rebound-stalls-cb21804f": {
+    "hash": "2d93db4958e46f9945619bc29daff277",
+    "visto_em": "2026-12-03"
+  },
+  "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-after-a-2-trillion-rebound-as-washington-scrutiny-builds-alphacheck-144328031.html": {
+    "hash": "1cbc44a646b27bfb2399c48e8da1148a",
+    "visto_em": "2026-12-03"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-02/wall-street-veterans-lean-on-ai-for-canadian-infor-s-global-push": {
+    "hash": "b3a3536649a9b10581d40b827560350b",
+    "visto_em": "2026-12-03"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-stock-fell-again-102902377.html": {
+    "hash": "bf30c36b0ec7af496841932d0cbdd01a",
+    "visto_em": "2026-12-03"
   }
 }
