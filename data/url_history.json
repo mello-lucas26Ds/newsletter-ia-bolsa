@@ -1,68 +1,4 @@
 {
-  "https://finance.yahoo.com/markets/article/ai-is-crushing-software-stocks--and-a-debt-wall-looms-chart-of-the-day-110000479.html": {
-    "hash": "6ec4e9368cdb94456c93d4ae0670a80a",
-    "visto_em": "2026-11-26"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/endava-becomes-anthropic-select-partner-155200145.html": {
-    "hash": "8a4ac8c918f49861eec92a1457816dbb",
-    "visto_em": "2026-11-26"
-  },
-  "https://finance.yahoo.com/video/megadeals-defy-selloff-head-toward-204909645.html": {
-    "hash": "be67324805dd6ca26946cca272d51fe0",
-    "visto_em": "2026-11-26"
-  },
-  "https://www.marketwatch.com/investing/stock/bolsy": {
-    "hash": "a2cf1865b845dca08803fb0d962c22f7",
-    "visto_em": "2026-11-26"
-  },
-  "https://uk.investing.com/news/stock-market-news/brazil-shares-higher-at-close-of-trade-bovespa-up-002-5002461": {
-    "hash": "be9248511a8224ee73b207fd0b3b3a3a",
-    "visto_em": "2026-11-26"
-  },
-  "https://www.investing.com/indices/bovespa-win-futures": {
-    "hash": "78f8c0e451f5b8ab1df4f1f1e0af2baf",
-    "visto_em": "2026-11-26"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/chip-stocks-rally-anthropic-record-162500547.html": {
-    "hash": "cd263cb72753c5fd3e8b8029ab630ddf",
-    "visto_em": "2026-11-26"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/may-best-artificial-intelligence-ai-161302415.html": {
-    "hash": "8c4c4ff9f9cd6606e65e1c0b47423399",
-    "visto_em": "2026-11-26"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/3-glorious-ai-stocks-buy-200201372.html": {
-    "hash": "47e22e360eca69c76e3fbbf2820ec4ba",
-    "visto_em": "2026-11-26"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/tsmc-substantially-wider-moat-nvidia-142839344.html": {
-    "hash": "2f6268f0d486d7f640c635d2d9692d52",
-    "visto_em": "2026-11-26"
-  },
-  "https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html": {
-    "hash": "32bc9c248e8d7de63acd8cf07c024c4e",
-    "visto_em": "2026-11-26"
-  },
-  "https://www.bloomberg.com/news/articles/2026-11-25/us-stock-index-futures-slide-as-ai-worries-fuel-tech-losses": {
-    "hash": "5136305aa37b6d11937221d9a51e4c6f",
-    "visto_em": "2026-11-26"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/draganflys-ai-partnership-boost-unmanned-110500226.html": {
-    "hash": "091d77cf21830928f4e706a635a73039",
-    "visto_em": "2026-11-26"
-  },
-  "https://www.businessinsider.com/stock-market-investors-thankful-ai-anthropic-consumer-nvidia-memes-outlook-2026-11": {
-    "hash": "d7ccb28558a57498fa056ca5f1fd26ed",
-    "visto_em": "2026-11-26"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-fall-5-premarket-112303199.html": {
-    "hash": "f7a9df62b19d6f6c3ebafe7c40e556ef",
-    "visto_em": "2026-11-26"
-  },
-  "https://www.wsj.com/finance/investing/nvidias-role-as-an-underwriter-of-the-ai-boom-95375800": {
-    "hash": "85679cf4c7beb763ee1e3b40ce5864ba",
-    "visto_em": "2026-11-26"
-  },
   "https://finance.yahoo.com/technology/articles/equinix-eqix-tied-284-27-161635905.html": {
     "hash": "e7d67fbd918fa5d2f47d8110b13bf12a",
     "visto_em": "2026-11-27"
@@ -430,5 +366,41 @@
   "https://br.investing.com/equities/brazil": {
     "hash": "a4c2b0f653961d162e68606b54f5434a",
     "visto_em": "2026-12-03"
+  },
+  "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html": {
+    "hash": "a445b607732f488342e3b290b9fd1bcf",
+    "visto_em": "2026-12-04"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/google-just-said-expects-more-085701102.html": {
+    "hash": "a41a515894676ab4d304a5d1ded0c913",
+    "visto_em": "2026-12-04"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/openai-amazon-expand-ai-partnership-183008648.html": {
+    "hash": "2e2d0121f99a62475673cd74e569d15d",
+    "visto_em": "2026-12-04"
+  },
+  "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful": {
+    "hash": "e74c3b27986df1cea8a233b85d598e5f",
+    "visto_em": "2026-12-04"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares": {
+    "hash": "fd2491d1d0df21a69886575de3482c56",
+    "visto_em": "2026-12-04"
+  },
+  "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/": {
+    "hash": "11cbb99295292ab537407edef5335be9",
+    "visto_em": "2026-12-04"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/super-semiconductor-stock-obliterating-nvidia-103902578.html": {
+    "hash": "2606839168f376929b655df36fd37987",
+    "visto_em": "2026-12-04"
+  },
+  "https://www.cnbc.com/2026/12/03/billionaires-plan-to-double-down-on-stocks-and-infrastructure.html": {
+    "hash": "d366250a440fff0c5258a767aab896d2",
+    "visto_em": "2026-12-04"
+  },
+  "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-093-5062447": {
+    "hash": "c98ee381ff14a4b8c239ae63e4442b39",
+    "visto_em": "2026-12-04"
   }
 }
