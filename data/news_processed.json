@@ -2,10 +2,136 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-04",
-    "total_noticias": 88,
-    "gerado_em": "2026-12-04T03:52:50.163878"
+    "total_noticias": 97,
+    "gerado_em": "2026-12-04T18:45:55.108896"
   },
   "noticias": [
+    {
+      "titulo": "Premarket movers: AI stocks fall on OpenAI revenue concerns; SentinelOne jumps",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-ai-stocks-fall-130258798.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-04",
+      "resumo": "The slowdown was partly attributed to a weaker-than-expected reception for OpenAI's latest GPT-6. 2 model, with consumer and enterprise customers spending less than anticipated.  Competition from rival Anthropic was also cited as a factor.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-04",
+      "resumo": "# Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck\n\nUS stock futures took a leg lower on Friday morning as fears over artificial intelligence flared following an OpenAI (OPAI. PVT) report, while investors awaited November jobs data. \n\nFutures on the Dow Jones Industrial Average (YM=F) slid 0.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Anthropic stock to join Nasdaq-100 on Dec. 21",
+      "url": "https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-04",
+      "resumo": "# Anthropic stock to join Nasdaq-100 on Dec.  21\n\nAnthropic (ANT) will join the Nasdaq-100 (^NDX) later this month as artificial intelligence continues to reshape Wall Street's biggest benchmarks. \n\nDario Amodei's AI company will be added to the tech-focused stock market index prior to the market open on Dec.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+      "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-04",
+      "resumo": "# Global AI chip stocks fall on report OpenAI revenue missed internal target\n\nInvesting. com -- Global AI chip stocks fell on Friday after the Wall Street Journal reported that OpenAI's annualised revenue has stalled at about $50 billion, nearly 20% below its internal target, deepening doubts over whether the biggest buyer of AI computing can fund its spending plans. \n\nShares of chipmakers Arm, AMD, Intel, Micron Technology, CoreWeave, Broadcom and Nvidia were down between 4.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock Market Today: OpenAI’s Big Whiff Rattles Tech Stocks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-openai-big-141546808.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-04",
+      "resumo": "OpenAI's revenue shortfall is setting the tone for Friday's open.  Nasdaq futures fell sharply before the bell after The Wall Street Journal reported that OpenAI's annualized revenue reached $50 billion in November, nearly 20% below internal expectations.  The Nasdaq is the most AI-heavy of the major indices, so it is taking the hardest hit.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Here is What to Know Beyond Why Taiwan Semiconductor Manufacturing Company Ltd. (TSM) is a Trending Stock",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-taiwan-semiconductor-130005002.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-04",
+      "resumo": "The consensus earnings estimate of $17. 36 for the current fiscal year indicates a year-over-year change of +63%.  This estimate has changed +1.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-03",
+      "resumo": "The China hit is about mix: Chinese designers that can no longer use TSMC must turn to SMIC, which Reuters said has limited room to expand, so lost Chinese orders are likely replaced by U. S.  AI demand rather than vanishing.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-04",
+      "resumo": "AI chipmaking stocks Nvidia (NVDA), AMD (AMD), and Micron (MU) fell over 5% in Friday morning trading.  Shares of rival AI lab Anthropic (ANT) also declined. \n\nAdding to the strain on tech stocks, Microsoft (MSFT) co-founder Bill Gates sent a letter to Congress stating that AI will soon become better than people at most tasks and urging lawmakers to prepare for significant changes.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nasdaq Futures Fall as OpenAI Revenue Report Revives Tech Growth Fears - WSJ",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505",
+      "fonte": "wsj.com",
+      "data": "2026-12-04",
+      "resumo": "U. S.  stock futures were lower as a report that OpenAI is falling behind internal targets it set for fourth-quarter revenue revived fears over the sustainability of a tech-led market rebound.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Stock market news for Nov. 30, 2026",
       "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",

@@ -1,147 +1,138 @@
 # Newsletter IA Bolsa — 2026-12-04
 
-**Gerado em:** 04/12/2026 03:52
+**Gerado em:** 04/12/2026 18:45
 **Total:** 9 noticias
 **Fonte dos dados:** Tavily API + Groq AI
 
 ---
 
-## 1. Stock market news for Nov. 30, 2026
-
-**Fonte:** cnbc.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-The Nasdaq Composite was higher on Monday, adding to the prior week's strong gains, as technology stocks continued to gain ground.  However, the tech-heavy index still posted a losing month. 
-
-The Nasdaq advanced 1.
-
-[Ler noticia completa](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html)
-
----
-
-## 2. Google Just Said It Expects More Partners to Sell Its AI Chips. Here's What I Think of Alphabet Stock Now.
+## 1. Premarket movers: AI stocks fall on OpenAI revenue concerns; SentinelOne jumps
 
 **Fonte:** finance.yahoo.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-# Google Just Said It Expects More Partners to Sell Its AI Chips.  Here's What I Think of Alphabet Stock Now. 
-
-Two outside companies have signed up to help sell Google's tensor processing units (TPUs), the artificial intelligence (AI) chips it designs itself.
-
-[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/google-just-said-expects-more-085701102.html)
-
----
-
-## 3. OpenAI, Amazon Expand AI Partnership With Cyber Models and $25 Million in AWS Credits: Greg Brockman Hails Faster Growth on Bedrock Than Any Other Provider
-
-**Fonte:** finance.yahoo.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-# OpenAI, Amazon Expand AI Partnership With Cyber Models and $25 Million in AWS Credits: Greg Brockman Hails Faster Growth on Bedrock Than Any Other Provider
-
-Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below. 
-
-Quick Read
-
-- OpenAI and Amazon Web Services are expanding their partnership, bringing OpenAI models to AWS Bedrock and deploying joint engineering teams. 
-- The deal also includes cybersecurity-focused AI models, giving AWS customers new tools while deepening the companies' competition in enterprise AI.
-
-[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/openai-amazon-expand-ai-partnership-183008648.html)
-
----
-
-## 4. Apple strikes deals with news publishers to make Siri AI more useful | TechCrunch
-
-**Fonte:** techcrunch.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-More publishers will be added over time, the company said. 
-
-Apple isn’t alone in pursuing news partnership deals.  OpenAI has agreements with Associated Press, News Corp, The Atlantic, Financial Times, Axios, Condé Nast, Hearst, Vox Media, The Washington Post, and others.
-
-[Ler noticia completa](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful)
-
----
-
-## 5. Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares - Bloomberg
-
-**Fonte:** bloomberg.com  
 **Sentimento:** 🔴 BEARISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares
+The slowdown was partly attributed to a weaker-than-expected reception for OpenAI's latest GPT-6. 2 model, with consumer and enterprise customers spending less than anticipated.  Competition from rival Anthropic was also cited as a factor.
 
-Global investor interest in Taiwan Semiconductor Manufacturing Co.  has fallen to its lowest in two decades, as US chip restrictions and an unwinding of the global AI trade damp the appeal of Asia’s largest stock. 
-
-Its shares have seen foreign ownership drop to around 68%, the lowest since 2005.
-
-[Ler noticia completa](https://www.bloomberg.com/news/articles/2026-12-03/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares)
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/premarket-movers-ai-stocks-fall-130258798.html)
 
 ---
 
-## 6. AI debt selloff exposes growing divide in financing its growth - Reuters
+## 2. Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck
 
-**Fonte:** reuters.com  
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🔴 BEARISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck
+
+US stock futures took a leg lower on Friday morning as fears over artificial intelligence flared following an OpenAI (OPAI. PVT) report, while investors awaited November jobs data. 
+
+Futures on the Dow Jones Industrial Average (YM=F) slid 0.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html)
+
+---
+
+## 3. Anthropic stock to join Nasdaq-100 on Dec. 21
+
+**Fonte:** finance.yahoo.com  
 **Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-"There are risks throughout the credit ecosystem, but they are more pronounced in some parts relative to others. "
+# Anthropic stock to join Nasdaq-100 on Dec.  21
 
-Data centers are deemed riskiest, given their heavy upfront investments in land and equipment and revenue streams from leases due to begin much later, putting individual projects and new-age AI-based cloud firms, or neoclouds, ​that own or build multiple data centers, such as CoreWeave (CRWV. O), in the cross-hairs of bond bears.
+Anthropic (ANT) will join the Nasdaq-100 (^NDX) later this month as artificial intelligence continues to reshape Wall Street's biggest benchmarks. 
 
-[Ler noticia completa](https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/)
+Dario Amodei's AI company will be added to the tech-focused stock market index prior to the market open on Dec.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html)
 
 ---
 
-## 7. This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027
+## 4. Global AI chip stocks fall on report OpenAI revenue missed internal target
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🔴 BEARISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# Global AI chip stocks fall on report OpenAI revenue missed internal target
+
+Investing. com -- Global AI chip stocks fell on Friday after the Wall Street Journal reported that OpenAI's annualised revenue has stalled at about $50 billion, nearly 20% below its internal target, deepening doubts over whether the biggest buyer of AI computing can fund its spending plans. 
+
+Shares of chipmakers Arm, AMD, Intel, Micron Technology, CoreWeave, Broadcom and Nvidia were down between 4.
+
+[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html)
+
+---
+
+## 5. Stock Market Today: OpenAI’s Big Whiff Rattles Tech Stocks
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🔴 BEARISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+OpenAI's revenue shortfall is setting the tone for Friday's open.  Nasdaq futures fell sharply before the bell after The Wall Street Journal reported that OpenAI's annualized revenue reached $50 billion in November, nearly 20% below internal expectations.  The Nasdaq is the most AI-heavy of the major indices, so it is taking the hardest hit.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-openai-big-141546808.html)
+
+---
+
+## 6. Here is What to Know Beyond Why Taiwan Semiconductor Manufacturing Company Ltd. (TSM) is a Trending Stock
 
 **Fonte:** finance.yahoo.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027
+The consensus earnings estimate of $17. 36 for the current fiscal year indicates a year-over-year change of +63%.  This estimate has changed +1.
 
-Nvidia (NASDAQ:NVDA) stock is nursing a year-to-date loss of 18% in 2026 (as of the market close on Nov.  30).  The uncertainty surrounding the resignation and then rapid return of its founder and CEO, Jensen Huang, is one reason for the losses, but investors are more worried about the U.
-
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/super-semiconductor-stock-obliterating-nvidia-103902578.html)
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-taiwan-semiconductor-130005002.html)
 
 ---
 
-## 8. New UBS survey: Billionaires plan to double down on moonshots and stocks - CNBC
+## 7. TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips
 
-**Fonte:** cnbc.com  
+**Fonte:** finance.yahoo.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-"Particularly for American billionaires, we're seeing a continued momentum both over the next 12 months and in the next five years in terms of their investment in infrastructure, such as electrification, power and resources, AI infrastructure for data centers and cloud computing," Scansaroli said.  "That has been a major shift relative to how we looked over the last five to 10 years in terms of where billionaires have been investing. "
+The China hit is about mix: Chinese designers that can no longer use TSMC must turn to SMIC, which Reuters said has limited room to expand, so lost Chinese orders are likely replaced by U. S.  AI demand rather than vanishing.
 
-Respondents were notably bearish on private debt with more than a third of (34%) respondents planning to decrease their exposure and only half as many intending to increase their allocation.
-
-[Ler noticia completa](https://www.cnbc.com/2026/12/03/billionaires-plan-to-double-down-on-stocks-and-infrastructure.html)
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html)
 
 ---
 
-## 9. Brazil stocks lower at close of trade; Bovespa down 0.93% By Investing.com
+## 8. Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises
 
-**Fonte:** investing.com  
+**Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+AI chipmaking stocks Nvidia (NVDA), AMD (AMD), and Micron (MU) fell over 5% in Friday morning trading.  Shares of rival AI lab Anthropic (ANT) also declined. 
+
+Adding to the strain on tech stocks, Microsoft (MSFT) co-founder Bill Gates sent a letter to Congress stating that AI will soon become better than people at most tasks and urging lawmakers to prepare for significant changes.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html)
+
+---
+
+## 9. Nasdaq Futures Fall as OpenAI Revenue Report Revives Tech Growth Fears - WSJ
+
+**Fonte:** wsj.com  
 **Sentimento:** 🔴 BEARISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-The worst performers of the session were Magazine Luiza SA (BVMF:MGLU3), which fell 9. 80% or 1. 18 points to trade at 10.
+U. S.  stock futures were lower as a report that OpenAI is falling behind internal targets it set for fourth-quarter revenue revived fears over the sustainability of a tech-led market rebound.
 
-[Ler noticia completa](https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-093-5062447)
+[Ler noticia completa](https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505)
 
 ---
