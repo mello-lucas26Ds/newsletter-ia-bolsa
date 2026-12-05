@@ -1,11 +1,109 @@
 {
   "meta": {
     "versao": "1.0",
-    "data": "2026-12-04",
-    "total_noticias": 97,
-    "gerado_em": "2026-12-04T18:45:55.108896"
+    "data": "2026-12-05",
+    "total_noticias": 83,
+    "gerado_em": "2026-12-05T11:28:53.573744"
   },
   "noticias": [
+    {
+      "titulo": "Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center",
+      "url": "https://finance.yahoo.com/real-estate/articles/blackstone-plans-720-million-cmbs-003937953.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-02",
+      "resumo": "Listed in May, Blackstone Digital Infrastructure Trust is a REIT set up to acquire data centers with long-term lease contracts with hyperscalers.  Last month it bought a 75% stake in two joint ventures with Amazon Web Services in a transaction valued at roughly $5 billion.  The portfolio includes 13 newly built data center shells across two campuses in northern Indiana and Mississippi, which Amazon will lease back for an initial 12 years, with options to extend the leases.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "OpenAI's Revenue Shortfall Exposes Major Risk for AI Stocks",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openais-revenue-shortfall-exposes-major-162504898.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-04",
+      "resumo": "If revenue growth remains sluggish, OpenAI could eventually face pressure to reconsider the pace of its infrastructure investments.  The report has already rattled broader technology markets, with Nasdaq-100 futures falling approximately 1. 75% Friday morning.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "XP vê Ibovespa aos 205 mil pontos em 2027; confira as ações favoritas – Money Times",
+      "url": "https://www.moneytimes.com.br/xp-ve-o-ibovespa-aos-205-mil-pontos-em-2027-confira-as-acoes-favoritas-davs",
+      "fonte": "moneytimes.com.br",
+      "data": "2026-12-01",
+      "resumo": "Os mercados locais também foram beneficiados pelo receio dos investidores estrangeiros em relação aos altos investimentos em ações ligadas à inteligência artificial (IA).  Segundo os analistas, a forte correção do setor de tecnologia trouxe fluxo para mercados menos expostos ao tema, como o Brasil. \n\nEntre os pontos positivos está também o dividend yield (taxa de retorno de dividendos) projetado de 7,3% do mercado brasileiro, considerado um dos mais elevados do mundo, além do retorno sobre patrimônio (ROE) estimado em 19%.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI boom losing steam? Jefferies cuts U.S. big bank earnings forecasts",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-boom-losing-steam-jefferies-141400690.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-01",
+      "resumo": "# AI boom losing steam.  Jefferies cuts U. S.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/blackstone-plans-720-million-cmbs-for-amazon-leased-data-center",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-02",
+      "resumo": "EXCLUSIVE\n\n# Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center\n\nBlackstone Inc. ’s Digital Infrastructure Trust is planning to raise about $720 million via the commercial mortgage-backed securities market to help finance its acquisition of a majority stake in a portfolio of data centers leased to Amazon. com Inc.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º) – Money Times",
+      "url": "https://www.moneytimes.com.br/mercado-acompanha-preocupacoes-com-setor-de-tecnologia-e-primeiras-falas-de-trabuco-ibovespa-em-dolar-sobe-nesta-terca-feira-1o-rens",
+      "fonte": "moneytimes.com.br",
+      "data": "2026-12-01",
+      "resumo": "# Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º)\n\nonde investir em julho ações internacionais para julho ações internacionais para investir em julho bdrs para investir em julho bdrs para julho\n\nOs investidores internacionais acompanham mais um dia de oscilações no setor de tecnologia nesta terça-feira (1º). \n\nOntem (30), o CEO da Anthropic (ANT), Dario Amodei, voltou a defender um limite para o desenvolvimento de modelos de inteligência artificial (IA) mais avançados, o que fez os investidores recalibrarem as expectativas para o crescimento do setor de tecnologia.  [.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Stocks Fall 3.53% as OpenAI Report Drags Asian and U.S. Chipmakers",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-3-53-190251787.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-04",
+      "resumo": "Its own data still looks strong.  TSMC reported October revenue of about NT$586. 89 billion, up 14.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Premarket movers: AI stocks fall on OpenAI revenue concerns; SentinelOne jumps",
       "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-ai-stocks-fall-130258798.html",
@@ -279,20 +377,6 @@
       "data": "2026-12-03",
       "resumo": "<. --THE END-->\n\n- Marvell Isn't Just Riding the AI Boom—It's Connecting the Pieces That Matter\n\nMarvell Technology (NASDAQ:MRVL) and Lumentum executives defended their proposed combination at a UBS event, arguing that bringing together Marvell's semiconductor technology and Lumentum's photonics capabilities would position the companies to capture growing demand for artificial intelligence connectivity. \n\nMarvell Chairman and CEO Matt Murphy said the transaction is aimed at opportunities in scale-up and scale-in connectivity, where customers are making technology decisions now.",
       "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Taiwan Semiconductor Manufacturing Company Limited (TSM) Stock Price, Quote, News & Analysis | Seeking Alpha",
-      "url": "https://seekingalpha.com/symbol/TSM",
-      "fonte": "seekingalpha.com",
-      "data": "2026-11-27",
-      "resumo": "- Taiwan Semiconductor Manufacturing Company Limited is expected to issue its next earnings report on 01/13/2027.  In the previous quarter, Taiwan Semiconductor Manufacturing Company Limited reported $4. 60 (diluted) earnings per share.",
-      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"
@@ -763,20 +847,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Brazil’s B3 Enlists Itaú, Santander and Four Other Firms for Open BRL Stablecoin",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/brazil-b3-enlists-ita-santander-154519016.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-27",
-      "resumo": "48.    News • 7 days ago The Nasdaq is on pace to erase 2026 gains as tech stocks buckle under AI worries\n49.    News • 7 days ago Another mega tech company will have the power to steer everyone else's financial standing, for good and for bad.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "We've stepped away entirely from the AI trade, picked up these stocks instead: CIO - CNBC",
       "url": "https://www.cnbc.com/video/2026/11/30/stepped-away-from-ai-trade-cio-picked-up-these-stocks-instead.html",
       "fonte": "cnbc.com",
@@ -797,34 +867,6 @@
       "data": "2026-11-30",
       "resumo": "Taiwan Semiconductor Manufacturing (NYSE:TSM) shares rose 4. 19% to $368. 16 at 9:52 a.",
       "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Brazil stocks higher at close of trade; Bovespa up 0.05% By Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-005-5053837",
-      "fonte": "investing.com",
-      "data": "2026-11-27",
-      "resumo": "The worst performers of the session were Suzano Papel e Celulose SA (BVMF:SUZB3), which fell 4. 81% or 2. 64 points to trade at 52.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Stocks Poised to End Week Strong as Investors Take Break From AI Jitters - WSJ",
-      "url": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?eafs_enabled=false",
-      "fonte": "wsj.com",
-      "data": "2026-11-27",
-      "resumo": "The artificial-intelligence trade looks set to stage a rebound when the U. S.  market opens for a shortened trading session Friday, capping another roller-coaster week for stocks.",
-      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
@@ -903,20 +945,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Bovespa Companies Stock List - Investing.com",
-      "url": "https://www.investing.com/indices/bovespa-components",
-      "fonte": "investing.com",
-      "data": "2026-11-27",
-      "resumo": "B3\n\nCurrency in BRL\n\n176,573\n\n-226(-0. 13%)\n\nClosed·\n\nDay's Range\n\n175,899\n\n183,626\n\n52 wk Range\n\n155,188\n\n209,713\n\nExplore the complete list of Bovespa companies with real-time updates.  This page provides a comprehensive overview of all Bovespa components, including each stock's name, latest price, daily highs and lows, and percentage change.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Global X Artificial Intelligence & Technology ETF (AIQ) Stock Price, News, Quote & History - Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/AIQ",
       "fonte": "finance.yahoo.com",
@@ -950,20 +978,6 @@
       "fonte": "reuters.com",
       "data": "2026-11-30",
       "resumo": "Governance concerns at the company, which is at the heart of the AI world's circular financing, have already led S&P to put it on downgrade watch.  While Nvidia's stock rallied 20% last week, it was still down 26% for ​November as a whole and $2. 2 trillion short of its October peak.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "COMP | NASDAQ Composite Index Overview | MarketWatch",
-      "url": "https://www.marketwatch.com/investing/index/comp",
-      "fonte": "marketwatch.com",
-      "data": "2026-11-27",
-      "resumo": "### Stocks head back toward session highs as end of shortened session nears\n\nThe market shook off some early waffling and was heading toward fresh daily highs with about an hour left in the shortened Black Friday session. \n\n### Nvidia's stock turns red, to take some shine off the tech rally\n\nThe rally in technology stocks has lost some steam, as Nvidia's stock, which has been at the center of the weakness this month, as well as the big bounce this week, has turned lower. \n\n### Stocks open with big, broad gains as the market's bounce moves beyond technology\n\nStocks opened broadly and sharply higher as the bounce in the recently beaten-down technology sector spread, with all sectors on track to post weekly gains.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -1034,20 +1048,6 @@
       "fonte": "businessinsider.com",
       "data": "2026-11-28",
       "resumo": "Copper has been pulled down recently alongside the wider AI trade.  A key component in data center construction, the metal drew considerable attention from the bullish tech investors pouring money into AI stocks while the bull rally continued through the first half of this year. \n\nWhile copper prices surged, benefitting copper-linked stocks, some investors have expressed worries about a shortage that could compromise the AI buildout.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "What sell-off? A top bank says stocks will surge 23% by the end of next year. - Business Insider",
-      "url": "https://www.businessinsider.com/stock-market-outlook-sp500-target-ai-productivity-2026-11",
-      "fonte": "businessinsider.com",
-      "data": "2026-11-27",
-      "resumo": "It's been a rocky stretch for markets, but investors should stay upbeat heading into 2027. \n\nDespite fears of a deepening AI sell-off derailing the bull market after a series of brutal routs, Deutsche Bank has very bullish target for year-end 2027. \n\nIn its outlook for the coming year, the bank predicts that while the market could be in for some additional near-term pain, the S&P 500 will reach 9,000 by the end of 2027, a surge of 23% from Friday's close.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -1141,90 +1141,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs? - CNBC",
-      "url": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html",
-      "fonte": "cnbc.com",
-      "data": "2026-11-27",
-      "resumo": "Neoclouds have seen stocks plummet in recent months as investors question the sustainability of the AI boom.  Chip stocks like Arm and AMD have both fallen in the past month. \n\nHuang's surprise return saw Nvidia stock surge 31%, with other AI stocks also gaining.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy - CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
-      "fonte": "cnbc.com",
-      "data": "2026-11-27",
-      "resumo": "only one company,\" Jim said Monday on \" Mad Money . \" \"But the truth is that Jensen is the linchpin that holds the AI solar system together, and Nvidia is the biggest beneficiary. \" Jim argued that Huang's return warrants a higher valuation for Nvidia.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Is today’s Black Friday tech rebound a real rally—or a dead cat bounce? - Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/is-todays-black-friday-tech-rebound-a-real-rallyor-a-dead-cat-bounce-5053485",
-      "fonte": "investing.com",
-      "data": "2026-11-27",
-      "resumo": "\"Investors shouldn’t think that AI is going back to where it was before Oct, the sector seems permanently changed, and a slew of headwinds is likely to place a firm lid on pick-and-shovel stocks,\" he wrote. \n\nNVIDIA\n\nIncluded in our AI-picked strategies\n\n·\n\nReview strategies\n\n148. 00\n\n▼-1.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Walmart is crushing SpaceX. Only one is a bargain - CNBC",
-      "url": "https://www.cnbc.com/2026/11/27/walmart-costco-valuations-ai-stocks.html",
-      "fonte": "cnbc.com",
-      "data": "2026-11-27",
-      "resumo": "orbital data centers, a wireless network, and hundreds of rocket launches per year (not to mention a potential Tesla merger).  WMT COST YTD mountain Walmart and Costco, YTD But low multiples are scattered across the tech universe.  Dell Technologies and Hewlett Packard Enterprise , for instance, trade at 7-9 times 2027 EPS estimates.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Wall street futures surge toward best week in months on Nvidia lifeline - Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-in-holidaythinned-trade-tech-rebound-in-focus-5052775",
-      "fonte": "investing.com",
-      "data": "2026-11-27",
-      "resumo": "Investors have been picking up beaten-down shares after weeks of selling driven by concerns over elevated artificial intelligence valuations, mounting infrastructure spending and the ability of technology companies to generate sufficient returns on their investments.  The return of Nvidia founder Jensen Huang as chief executive has also helped revive sentiment towards the AI trade. \n\nHowever, the recovery comes against a difficult November backdrop.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "What Does Zscaler (ZS) Joining A $43.9 Billion Deal Mean For Investors?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/does-zscaler-zs-joining-43-130941963.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-27",
-      "resumo": "Simply Wall St. \n\n# What Does Zscaler (ZS) Joining A $43. 9 Billion Deal Mean For Investors.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "IT NOW IBOV (BOVV.SA) Latest Stock News & Headlines - Yahoo Finance",
       "url": "https://ca.finance.yahoo.com/quote/BOVV.SA/news",
       "fonte": "ca.finance.yahoo.com",
@@ -1245,118 +1161,6 @@
       "data": "2026-11-28",
       "resumo": "A negative answer to any one of these questions could significantly lower Nvidia's valuation.  But at 17 times earnings, most of the uncertainty is arguably already priced in.  Nvidia -- the world's biggest and highest-quality chip producer that operates in a multi-year, perhaps even a multi-decade growth window -- now trades at less than 10 times forward earnings.",
       "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "TSMC: Starting To Look Like A Buy Again (Rating Upgrade) (NYSE:TSM) | Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972639-tsmc-starting-to-look-like-a-buy-again-upgrade",
-      "fonte": "seekingalpha.com",
-      "data": "2026-11-27",
-      "resumo": "TSMC North America headquarters in San Jose, California, USA\n\nTSMC North America headquarters in San Jose, California, USA\n\nJHVEPhoto/iStock Editorial via Getty Images\n\nTaiwan Semiconductor Manufacturing Company Limited, aka TSMC (TSM), is arguably the strongest semiconductor (computer chip) company on the planet.  It enjoys a 75% share of the pure-play semiconductor.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "CrowdStrike: The $44B Zscaler Merger Unlocks An Agentic AI Powerhouse (NASDAQ:CRWD) | Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972572-crowdstrike-the-44b-zscaler-merger-unlocks-an-agentic-ai-powerhouse?source=generic_rss",
-      "fonte": "seekingalpha.com",
-      "data": "2026-11-27",
-      "resumo": "Conceptual image of acrylic glass cubes\n\nRichard Drury/DigitalVision via Getty Images\n\nCrowdStrike (CRWD) announced a transformative merger with cybersecurity firm Zscaler (ZS) this week in order to accelerate its growth in the realm of agentic AI and integrate Zscaler's massive network.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Investors fleeing AI stocks may own more of them than they think: Chart of the Day",
-      "url": "https://finance.yahoo.com/markets/article/investors-fleeing-ai-stocks-may-own-more-of-them-than-they-think-chart-of-the-day-110000628.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-27",
-      "resumo": "# Investors fleeing AI stocks may own more of them than they think: Chart of the Day\n\nInvestors have spent weeks running from AI stocks.  Many of the funds they're running to are loaded with them. \n\nThe Nasdaq-100 (^NDX) has tumbled since its Oct.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "+65%, +62%, +49%: AI picks across the Americas, now 60% off for Black Friday By Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/65-62-49-ai-picks-across-the-americas-now-60-off-for-black-friday-5053044",
-      "fonte": "investing.com",
-      "data": "2026-11-27",
-      "resumo": "Brazil: November’s standout market\n\nBrazil has been the strongest market in the Americas this month, and the AI strategies there have moved ahead of it. \n\n- Solid Brazilian Companies is up 10. 73% in November, about twice the Bovespa’s 5.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Chip stocks lead a Black Friday rally, but Nvidia misses out: AlphaCheck",
-      "url": "https://finance.yahoo.com/markets/article/chip-stocks-lead-a-black-friday-rally-but-nvidia-misses-out-alphacheck-145727185.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-27",
-      "resumo": "# Chip stocks lead a Black Friday rally, but Nvidia misses out: AlphaCheck\n\nGood morning.  US stocks opened higher to kick off a low-volume trading day as investors rotated back into tech stocks.  The stock market will close early at 1 p.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Wall St futures surge as investors return from holiday",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-surge-investors-073405748.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-27",
-      "resumo": "# Wall St futures surge as investors return from holiday\n\nNov 27 (Reuters) - US stock futures surged on Friday, led by contracts tied to the tech-heavy ‌Nasdaq 100 index, as investors returned from the ‌Thanksgiving holiday with renewed appetite for beaten-down shares. \n\nWall Street's main indexes have ​swung sharply this week after Jensen Huang's return as Nvidia CEO and Anthropic's slide below its IPO price. \n\nAI stocks have seesawed as investors weigh more attractive valuations against ‌persistent concerns about heavy ⁠spending on the technology.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "U.S. stock futures rise in holiday-thinned trade; tech rebound in focus",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-holiday-003122658.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-27",
-      "resumo": "# U. S.  stock futures rise in holiday-thinned trade; tech rebound in focus\n\nInvesting.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Tec-Do and Tencent Cloud Form Strategic Partnership to Help Businesses Unlock Global Growth with AI",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tec-tencent-cloud-form-strategic-000500902.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-27",
-      "resumo": "# Tec-Do and Tencent Cloud Form Strategic Partnership to Help Businesses Unlock Global Growth with AI\n\nSHENZHEN, China, Nov.  27, 2026 (GLOBE NEWSWIRE) -- Tec-Do, a leading global AI marketing technology company, signed a strategic partnership agreement with Tencent Cloud on November 26.  Under the agreement, the companies will deepen collaboration on large AI models for marketing, computing resources and cloud infrastructure, Model-as-a-Service (MaaS), and the Tencent WorkBuddy AI agent ecosystem.",
-      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"

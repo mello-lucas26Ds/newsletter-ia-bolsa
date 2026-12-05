@@ -1,60 +1,4 @@
 {
-  "https://finance.yahoo.com/technology/articles/equinix-eqix-tied-284-27-161635905.html": {
-    "hash": "e7d67fbd918fa5d2f47d8110b13bf12a",
-    "visto_em": "2026-11-27"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-surge-investors-073405748.html": {
-    "hash": "361f4f0c67f18b52d0314ee014930a5c",
-    "visto_em": "2026-11-27"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-holiday-003122658.html": {
-    "hash": "c8046208250fbbee67015b2072b59427",
-    "visto_em": "2026-11-27"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/tec-tencent-cloud-form-strategic-000500902.html": {
-    "hash": "e4dce6200c2e3506e3d2468678dfc254",
-    "visto_em": "2026-11-27"
-  },
-  "https://markets.businessinsider.com": {
-    "hash": "dcfe7face33fc47e1935cf1d8ab43d1f",
-    "visto_em": "2026-11-27"
-  },
-  "https://seekingalpha.com/symbol/DLR": {
-    "hash": "3d530ada41042822098d550e931200d1",
-    "visto_em": "2026-11-27"
-  },
-  "https://seekingalpha.com/article/4972572-crowdstrike-the-44b-zscaler-merger-unlocks-an-agentic-ai-powerhouse?source=generic_rss": {
-    "hash": "f347fb00e092ede3538074a100976b0b",
-    "visto_em": "2026-11-27"
-  },
-  "https://finance.yahoo.com/markets/article/investors-fleeing-ai-stocks-may-own-more-of-them-than-they-think-chart-of-the-day-110000628.html": {
-    "hash": "a4efbc660aa4fc2bb93140843103ea8d",
-    "visto_em": "2026-11-27"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/why-digital-realty-trust-stock-230649330.html": {
-    "hash": "cfc929bcf8199d9cdfba547cd4401b4a",
-    "visto_em": "2026-11-27"
-  },
-  "https://finance.yahoo.com/markets/article/ai-trade-melts-down-as-tarrif-worries-fed-hike-odds-spook-market-alphacheck-150907700.html": {
-    "hash": "8a127d8e2984b587cc7818f3fbbf6e10",
-    "visto_em": "2026-11-27"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/nvidia-chipmaker-tsmc-sends-22-162725540.html": {
-    "hash": "534f1ecf5b88c9d9fb17990666715b21",
-    "visto_em": "2026-11-27"
-  },
-  "https://www.investing.com/news/stock-market-news/65-62-49-ai-picks-across-the-americas-now-60-off-for-black-friday-5053044": {
-    "hash": "7b2d002a0e837f63821844dd498d8a12",
-    "visto_em": "2026-11-27"
-  },
-  "https://www.bloomberg.com/news/articles/2026-11-23/wall-street-surges-toward-m-a-record-as-megadeals-defy-selloff": {
-    "hash": "7c4f8882f59b7ecd5de54f558f6bcfe4",
-    "visto_em": "2026-11-27"
-  },
-  "https://finance.yahoo.com/markets/article/chip-stocks-lead-a-black-friday-rally-but-nvidia-misses-out-alphacheck-145727185.html": {
-    "hash": "4f822aef8597788772fc9569b7ea2b9f",
-    "visto_em": "2026-11-27"
-  },
   "https://ca.finance.yahoo.com/quote/DLR": {
     "hash": "16028d2485d4cd5e55f9843baf8d4882",
     "visto_em": "2026-11-28"
@@ -438,5 +382,33 @@
   "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505": {
     "hash": "2902f535f0245ff3cdf6876618bcedb2",
     "visto_em": "2026-12-04"
+  },
+  "https://finance.yahoo.com/real-estate/articles/blackstone-plans-720-million-cmbs-003937953.html": {
+    "hash": "1e9e241eff1d8059d6a40154805ee69b",
+    "visto_em": "2026-12-05"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/openais-revenue-shortfall-exposes-major-162504898.html": {
+    "hash": "a9aa76b423c95c96ac0564e988dc0b7a",
+    "visto_em": "2026-12-05"
+  },
+  "https://www.moneytimes.com.br/xp-ve-o-ibovespa-aos-205-mil-pontos-em-2027-confira-as-acoes-favoritas-davs": {
+    "hash": "93b6e58dedb4fd107450a31b177e2c53",
+    "visto_em": "2026-12-05"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/ai-boom-losing-steam-jefferies-141400690.html": {
+    "hash": "006815b593513a37ce72a295d4eb8fce",
+    "visto_em": "2026-12-05"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-02/blackstone-plans-720-million-cmbs-for-amazon-leased-data-center": {
+    "hash": "e5977531c7926f25409bf8370b56abdc",
+    "visto_em": "2026-12-05"
+  },
+  "https://www.moneytimes.com.br/mercado-acompanha-preocupacoes-com-setor-de-tecnologia-e-primeiras-falas-de-trabuco-ibovespa-em-dolar-sobe-nesta-terca-feira-1o-rens": {
+    "hash": "016494816f4b3c72a82bfe9ee52a866d",
+    "visto_em": "2026-12-05"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-3-53-190251787.html": {
+    "hash": "3f2a338d0c40a3924a8c95be378c1d38",
+    "visto_em": "2026-12-05"
   }
 }
