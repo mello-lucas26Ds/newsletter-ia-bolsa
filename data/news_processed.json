@@ -2,10 +2,136 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-05",
-    "total_noticias": 83,
-    "gerado_em": "2026-12-05T11:28:53.573744"
+    "total_noticias": 92,
+    "gerado_em": "2026-12-05T18:39:01.342321"
   },
   "noticias": [
+    {
+      "titulo": "Every AI Chatbot Answer Starts in These Buildings: $90,000 Across These 3 Data Center Stocks Pays More Than $2,500 a Year",
+      "url": "https://finance.yahoo.com/real-estate/articles/every-ai-chatbot-answer-starts-162152451.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-03",
+      "resumo": "Equinix is the largest data center and interconnection REIT.  It runs IBX colocation facilities and xScale hyperscale campuses.  During the third quarter, colocation brought in $1.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Is Down 26% From Its October High, but C.C. Wei Doesn’t Have “Any More Wafers to Share”",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-down-26-october-high-153633114.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-05",
+      "resumo": "Most of the drop came from other companies' news and fears about AI spending.  TSMC's one setback of its own, a US rule on Chinese chip designers, touches only part of a market that was 5% of its third-quarter revenue. \n\nCEO C.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Investing.com's stocks to watch in the week ahead",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-162944338.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-05",
+      "resumo": "Our AI stock portfolio is beating the S&P 500 by 118%.  forecast approximately $34. 8 billion in quarterly revenue, including $21.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI Partnership Altering The Investment Case For Palantir Stock (PLTR)?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-partnership-altering-investment-case-191518013.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-02",
+      "resumo": "Simply Wall St. \n\n# AI Partnership Altering The Investment Case For Palantir Stock (PLTR). \n\n- Palantir Technologies secured a multi-year AI software partnership with pharmaceutical manufacturer F.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-no-real-rival-133502005.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-05",
+      "resumo": "TSMC did not confirm the figures when an analyst asked on the call, though Wei called its pricing \"very strategic. \" Third-quarter gross margin was 66. 4%, up from 59.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Brazil stocks lower at close of trade; Bovespa down 0.08% By Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-008-5067941",
+      "fonte": "investing.com",
+      "data": "2026-12-04",
+      "resumo": "The worst performers of the session were Marcopolo Pref (BVMF:POMO4), which fell 7. 33% or 0. 25 points to trade at 3.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Brazil stocks lower at close of trade; Bovespa down 0.99% By Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-099-5065340",
+      "fonte": "investing.com",
+      "data": "2026-12-03",
+      "resumo": "The worst performers of the session were Azzas 2154 SA (BVMF:AZZA3), which fell 6. 73% or 1. 01 points to trade at 13.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Brazil shares lower at close of trade; Bovespa down 0.08% By Investing.com",
+      "url": "https://uk.investing.com/news/stock-market-news/brazil-shares-lower-at-close-of-trade-bovespa-down-008-5019609",
+      "fonte": "uk.investing.com",
+      "data": "2026-12-04",
+      "resumo": "Biggest losers included Marcopolo Pref (BVMF:POMO4), which lost 7. 04% or 0. 24 points to trade at 3.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nasdaq and NYSE Arca to Launch Overnight Trading for Stocks and ETFs - WSJ",
+      "url": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1",
+      "fonte": "wsj.com",
+      "data": "2026-12-04",
+      "resumo": "Bad news for retail day traders’ sleep schedules: Overnight shifts have arrived. \n\nOn the night of Dec.  6, exchanges including the Nasdaq and the New York Stock Exchange’s all-electronic sister exchange, called NYSE Arca, will open up a new overnight trading session for U.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center",
       "url": "https://finance.yahoo.com/real-estate/articles/blackstone-plans-720-million-cmbs-003937953.html",

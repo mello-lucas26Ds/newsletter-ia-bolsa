@@ -1,110 +1,132 @@
 # Newsletter IA Bolsa — 2026-12-05
 
-**Gerado em:** 05/12/2026 11:28
-**Total:** 7 noticias
+**Gerado em:** 05/12/2026 18:39
+**Total:** 9 noticias
 **Fonte dos dados:** Tavily API + Groq AI
 
 ---
 
-## 1. Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center
-
-**Fonte:** finance.yahoo.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-Listed in May, Blackstone Digital Infrastructure Trust is a REIT set up to acquire data centers with long-term lease contracts with hyperscalers.  Last month it bought a 75% stake in two joint ventures with Amazon Web Services in a transaction valued at roughly $5 billion.  The portfolio includes 13 newly built data center shells across two campuses in northern Indiana and Mississippi, which Amazon will lease back for an initial 12 years, with options to extend the leases.
-
-[Ler noticia completa](https://finance.yahoo.com/real-estate/articles/blackstone-plans-720-million-cmbs-003937953.html)
-
----
-
-## 2. OpenAI's Revenue Shortfall Exposes Major Risk for AI Stocks
+## 1. Every AI Chatbot Answer Starts in These Buildings: $90,000 Across These 3 Data Center Stocks Pays More Than $2,500 a Year
 
 **Fonte:** finance.yahoo.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-If revenue growth remains sluggish, OpenAI could eventually face pressure to reconsider the pace of its infrastructure investments.  The report has already rattled broader technology markets, with Nasdaq-100 futures falling approximately 1. 75% Friday morning.
+Equinix is the largest data center and interconnection REIT.  It runs IBX colocation facilities and xScale hyperscale campuses.  During the third quarter, colocation brought in $1.
 
-[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/openais-revenue-shortfall-exposes-major-162504898.html)
-
----
-
-## 3. XP vê Ibovespa aos 205 mil pontos em 2027; confira as ações favoritas – Money Times
-
-**Fonte:** moneytimes.com.br  
-**Sentimento:** 🔴 BEARISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-Os mercados locais também foram beneficiados pelo receio dos investidores estrangeiros em relação aos altos investimentos em ações ligadas à inteligência artificial (IA).  Segundo os analistas, a forte correção do setor de tecnologia trouxe fluxo para mercados menos expostos ao tema, como o Brasil. 
-
-Entre os pontos positivos está também o dividend yield (taxa de retorno de dividendos) projetado de 7,3% do mercado brasileiro, considerado um dos mais elevados do mundo, além do retorno sobre patrimônio (ROE) estimado em 19%.
-
-[Ler noticia completa](https://www.moneytimes.com.br/xp-ve-o-ibovespa-aos-205-mil-pontos-em-2027-confira-as-acoes-favoritas-davs)
+[Ler noticia completa](https://finance.yahoo.com/real-estate/articles/every-ai-chatbot-answer-starts-162152451.html)
 
 ---
 
-## 4. AI boom losing steam? Jefferies cuts U.S. big bank earnings forecasts
+## 2. TSMC Is Down 26% From Its October High, but C.C. Wei Doesn’t Have “Any More Wafers to Share”
 
 **Fonte:** finance.yahoo.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-# AI boom losing steam.  Jefferies cuts U. S.
-
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/ai-boom-losing-steam-jefferies-141400690.html)
-
----
-
-## 5. Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center - Bloomberg
-
-**Fonte:** bloomberg.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-EXCLUSIVE
-
-# Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center
-
-Blackstone Inc. ’s Digital Infrastructure Trust is planning to raise about $720 million via the commercial mortgage-backed securities market to help finance its acquisition of a majority stake in a portfolio of data centers leased to Amazon. com Inc.
-
-[Ler noticia completa](https://www.bloomberg.com/news/articles/2026-12-02/blackstone-plans-720-million-cmbs-for-amazon-leased-data-center)
-
----
-
-## 6. Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º) – Money Times
-
-**Fonte:** moneytimes.com.br  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º)
+Most of the drop came from other companies' news and fears about AI spending.  TSMC's one setback of its own, a US rule on Chinese chip designers, touches only part of a market that was 5% of its third-quarter revenue. 
 
-onde investir em julho ações internacionais para julho ações internacionais para investir em julho bdrs para investir em julho bdrs para julho
+CEO C.
 
-Os investidores internacionais acompanham mais um dia de oscilações no setor de tecnologia nesta terça-feira (1º). 
-
-Ontem (30), o CEO da Anthropic (ANT), Dario Amodei, voltou a defender um limite para o desenvolvimento de modelos de inteligência artificial (IA) mais avançados, o que fez os investidores recalibrarem as expectativas para o crescimento do setor de tecnologia.  [.
-
-[Ler noticia completa](https://www.moneytimes.com.br/mercado-acompanha-preocupacoes-com-setor-de-tecnologia-e-primeiras-falas-de-trabuco-ibovespa-em-dolar-sobe-nesta-terca-feira-1o-rens)
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/tsmc-down-26-october-high-153633114.html)
 
 ---
 
-## 7. TSMC Stocks Fall 3.53% as OpenAI Report Drags Asian and U.S. Chipmakers
+## 3. Investing.com's stocks to watch in the week ahead
 
 **Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Our AI stock portfolio is beating the S&P 500 by 118%.  forecast approximately $34. 8 billion in quarterly revenue, including $21.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-162944338.html)
+
+---
+
+## 4. AI Partnership Altering The Investment Case For Palantir Stock (PLTR)?
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Simply Wall St. 
+
+# AI Partnership Altering The Investment Case For Palantir Stock (PLTR). 
+
+- Palantir Technologies secured a multi-year AI software partnership with pharmaceutical manufacturer F.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/ai-partnership-altering-investment-case-191518013.html)
+
+---
+
+## 5. Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+TSMC did not confirm the figures when an analyst asked on the call, though Wei called its pricing "very strategic. " Third-quarter gross margin was 66. 4%, up from 59.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-no-real-rival-133502005.html)
+
+---
+
+## 6. Brazil stocks lower at close of trade; Bovespa down 0.08% By Investing.com
+
+**Fonte:** investing.com  
 **Sentimento:** 🔴 BEARISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-Its own data still looks strong.  TSMC reported October revenue of about NT$586. 89 billion, up 14.
+The worst performers of the session were Marcopolo Pref (BVMF:POMO4), which fell 7. 33% or 0. 25 points to trade at 3.
 
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-3-53-190251787.html)
+[Ler noticia completa](https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-008-5067941)
+
+---
+
+## 7. Brazil stocks lower at close of trade; Bovespa down 0.99% By Investing.com
+
+**Fonte:** investing.com  
+**Sentimento:** 🔴 BEARISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+The worst performers of the session were Azzas 2154 SA (BVMF:AZZA3), which fell 6. 73% or 1. 01 points to trade at 13.
+
+[Ler noticia completa](https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-099-5065340)
+
+---
+
+## 8. Brazil shares lower at close of trade; Bovespa down 0.08% By Investing.com
+
+**Fonte:** uk.investing.com  
+**Sentimento:** 🔴 BEARISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Biggest losers included Marcopolo Pref (BVMF:POMO4), which lost 7. 04% or 0. 24 points to trade at 3.
+
+[Ler noticia completa](https://uk.investing.com/news/stock-market-news/brazil-shares-lower-at-close-of-trade-bovespa-down-008-5019609)
+
+---
+
+## 9. Nasdaq and NYSE Arca to Launch Overnight Trading for Stocks and ETFs - WSJ
+
+**Fonte:** wsj.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Bad news for retail day traders’ sleep schedules: Overnight shifts have arrived. 
+
+On the night of Dec.  6, exchanges including the Nasdaq and the New York Stock Exchange’s all-electronic sister exchange, called NYSE Arca, will open up a new overnight trading session for U.
+
+[Ler noticia completa](https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1)
 
 ---

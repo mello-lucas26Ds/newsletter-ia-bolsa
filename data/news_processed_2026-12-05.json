@@ -2,30 +2,16 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-05",
-    "total_noticias": 7,
-    "gerado_em": "2026-12-05T11:28:53.571704"
+    "total_noticias": 9,
+    "gerado_em": "2026-12-05T18:39:01.340658"
   },
   "noticias": [
     {
-      "titulo": "Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center",
-      "url": "https://finance.yahoo.com/real-estate/articles/blackstone-plans-720-million-cmbs-003937953.html",
+      "titulo": "Every AI Chatbot Answer Starts in These Buildings: $90,000 Across These 3 Data Center Stocks Pays More Than $2,500 a Year",
+      "url": "https://finance.yahoo.com/real-estate/articles/every-ai-chatbot-answer-starts-162152451.html",
       "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "Listed in May, Blackstone Digital Infrastructure Trust is a REIT set up to acquire data centers with long-term lease contracts with hyperscalers.  Last month it bought a 75% stake in two joint ventures with Amazon Web Services in a transaction valued at roughly $5 billion.  The portfolio includes 13 newly built data center shells across two campuses in northern Indiana and Mississippi, which Amazon will lease back for an initial 12 years, with options to extend the leases.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "OpenAI's Revenue Shortfall Exposes Major Risk for AI Stocks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/openais-revenue-shortfall-exposes-major-162504898.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-04",
-      "resumo": "If revenue growth remains sluggish, OpenAI could eventually face pressure to reconsider the pace of its infrastructure investments.  The report has already rattled broader technology markets, with Nasdaq-100 futures falling approximately 1. 75% Friday morning.",
+      "data": "2026-12-03",
+      "resumo": "Equinix is the largest data center and interconnection REIT.  It runs IBX colocation facilities and xScale hyperscale campuses.  During the third quarter, colocation brought in $1.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -35,53 +21,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "XP vê Ibovespa aos 205 mil pontos em 2027; confira as ações favoritas – Money Times",
-      "url": "https://www.moneytimes.com.br/xp-ve-o-ibovespa-aos-205-mil-pontos-em-2027-confira-as-acoes-favoritas-davs",
-      "fonte": "moneytimes.com.br",
-      "data": "2026-12-01",
-      "resumo": "Os mercados locais também foram beneficiados pelo receio dos investidores estrangeiros em relação aos altos investimentos em ações ligadas à inteligência artificial (IA).  Segundo os analistas, a forte correção do setor de tecnologia trouxe fluxo para mercados menos expostos ao tema, como o Brasil. \n\nEntre os pontos positivos está também o dividend yield (taxa de retorno de dividendos) projetado de 7,3% do mercado brasileiro, considerado um dos mais elevados do mundo, além do retorno sobre patrimônio (ROE) estimado em 19%.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "AI boom losing steam? Jefferies cuts U.S. big bank earnings forecasts",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-boom-losing-steam-jefferies-141400690.html",
+      "titulo": "TSMC Is Down 26% From Its October High, but C.C. Wei Doesn’t Have “Any More Wafers to Share”",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-down-26-october-high-153633114.html",
       "fonte": "finance.yahoo.com",
-      "data": "2026-12-01",
-      "resumo": "# AI boom losing steam.  Jefferies cuts U. S.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/blackstone-plans-720-million-cmbs-for-amazon-leased-data-center",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-02",
-      "resumo": "EXCLUSIVE\n\n# Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center\n\nBlackstone Inc. ’s Digital Infrastructure Trust is planning to raise about $720 million via the commercial mortgage-backed securities market to help finance its acquisition of a majority stake in a portfolio of data centers leased to Amazon. com Inc.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º) – Money Times",
-      "url": "https://www.moneytimes.com.br/mercado-acompanha-preocupacoes-com-setor-de-tecnologia-e-primeiras-falas-de-trabuco-ibovespa-em-dolar-sobe-nesta-terca-feira-1o-rens",
-      "fonte": "moneytimes.com.br",
-      "data": "2026-12-01",
-      "resumo": "# Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º)\n\nonde investir em julho ações internacionais para julho ações internacionais para investir em julho bdrs para investir em julho bdrs para julho\n\nOs investidores internacionais acompanham mais um dia de oscilações no setor de tecnologia nesta terça-feira (1º). \n\nOntem (30), o CEO da Anthropic (ANT), Dario Amodei, voltou a defender um limite para o desenvolvimento de modelos de inteligência artificial (IA) mais avançados, o que fez os investidores recalibrarem as expectativas para o crescimento do setor de tecnologia.  [.",
+      "data": "2026-12-05",
+      "resumo": "Most of the drop came from other companies' news and fears about AI spending.  TSMC's one setback of its own, a US rule on Chinese chip designers, touches only part of a market that was 5% of its third-quarter revenue. \n\nCEO C.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -91,12 +35,96 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "TSMC Stocks Fall 3.53% as OpenAI Report Drags Asian and U.S. Chipmakers",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-3-53-190251787.html",
+      "titulo": "Investing.com's stocks to watch in the week ahead",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-162944338.html",
       "fonte": "finance.yahoo.com",
+      "data": "2026-12-05",
+      "resumo": "Our AI stock portfolio is beating the S&P 500 by 118%.  forecast approximately $34. 8 billion in quarterly revenue, including $21.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI Partnership Altering The Investment Case For Palantir Stock (PLTR)?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-partnership-altering-investment-case-191518013.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-02",
+      "resumo": "Simply Wall St. \n\n# AI Partnership Altering The Investment Case For Palantir Stock (PLTR). \n\n- Palantir Technologies secured a multi-year AI software partnership with pharmaceutical manufacturer F.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-no-real-rival-133502005.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-05",
+      "resumo": "TSMC did not confirm the figures when an analyst asked on the call, though Wei called its pricing \"very strategic. \" Third-quarter gross margin was 66. 4%, up from 59.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Brazil stocks lower at close of trade; Bovespa down 0.08% By Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-008-5067941",
+      "fonte": "investing.com",
       "data": "2026-12-04",
-      "resumo": "Its own data still looks strong.  TSMC reported October revenue of about NT$586. 89 billion, up 14.",
+      "resumo": "The worst performers of the session were Marcopolo Pref (BVMF:POMO4), which fell 7. 33% or 0. 25 points to trade at 3.",
       "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Brazil stocks lower at close of trade; Bovespa down 0.99% By Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-099-5065340",
+      "fonte": "investing.com",
+      "data": "2026-12-03",
+      "resumo": "The worst performers of the session were Azzas 2154 SA (BVMF:AZZA3), which fell 6. 73% or 1. 01 points to trade at 13.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Brazil shares lower at close of trade; Bovespa down 0.08% By Investing.com",
+      "url": "https://uk.investing.com/news/stock-market-news/brazil-shares-lower-at-close-of-trade-bovespa-down-008-5019609",
+      "fonte": "uk.investing.com",
+      "data": "2026-12-04",
+      "resumo": "Biggest losers included Marcopolo Pref (BVMF:POMO4), which lost 7. 04% or 0. 24 points to trade at 3.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nasdaq and NYSE Arca to Launch Overnight Trading for Stocks and ETFs - WSJ",
+      "url": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1",
+      "fonte": "wsj.com",
+      "data": "2026-12-04",
+      "resumo": "Bad news for retail day traders’ sleep schedules: Overnight shifts have arrived. \n\nOn the night of Dec.  6, exchanges including the Nasdaq and the New York Stock Exchange’s all-electronic sister exchange, called NYSE Arca, will open up a new overnight trading session for U.",
+      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"
