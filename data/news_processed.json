@@ -2,10 +2,122 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-06",
-    "total_noticias": 88,
-    "gerado_em": "2026-12-06T11:20:43.789476"
+    "total_noticias": 96,
+    "gerado_em": "2026-12-06T18:33:31.733614"
   },
   "noticias": [
+    {
+      "titulo": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
+      "url": "https://finance.yahoo.com",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-05",
+      "resumo": "33.    News • 3 days ago The legendary investor built Berkshire Hathaway into one of the world's most valuable companies\n34.    News • 3 days ago Marvell Technology stock slumped after narrowly beating Q3 estimates\n35.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-002633603.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-01",
+      "resumo": "Futures rose after a positive session on Wall Street, as a rebound in artificial intelligence and tech names, following brutal losses in November, largely persisted. \n\nBargain buyers were also seen stepping in to buy heavily discounted heavyweight tech and AI stocks, as optimism towards the technology also improved. \n\nThe NASDAQ Composite closed up 1.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Want $2,900 In Passive Income? Invest $33,333 In Each of These 3 Data Center REITs",
+      "url": "https://finance.yahoo.com/real-estate/articles/want-2-900-passive-income-201749455.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-04",
+      "resumo": "Equinix runs interconnection hubs where networks, cloud providers, and enterprises connect directly.  Its forward dividend of $20. 64 per share takes up roughly 47% of the low end of 2026 AFFO guidance, which is $43.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "FPT Partners with Cohere to Advance Sovereign AI",
+      "url": "https://finance.yahoo.com/technology/ai/articles/fpt-partners-cohere-advance-sovereign-142900440.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-03",
+      "resumo": "Speaking at the signing ceremony, Mr.  Jim Nickel, Ambassador of Canada to Vietnam, said: \"Today's signing ceremony demonstrates how the shared vision of our two countries can be translated into concrete outcomes.  By combining Cohere's enterprise-grade AI technology expertise with FPT's proven technology implementation capabilities and global market reach, this partnership has the potential to unlock new opportunities for innovation, technology commercialization, and talent development in both countries.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Tech Mahindra and Google Cloud Expand Strategic Partnership to Scale Agentic AI Across Global Enterprises",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tech-mahindra-google-cloud-expand-105600678.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-03",
+      "resumo": "PUNE, India, Dec.  3, 2026 /PRNewswire/ -- Tech Mahindra (NSE: TECHM), a leading provider of AI-powered digital transformation and technology consulting solutions to enterprises across industries and Google Cloud today announced an expansion of their strategic partnership to accelerate enterprise adoption of Gemini globally.  As part of the partnership, Tech Mahindra will deploy Gemini Enterprise to 50,000 employees across its engineering, corporate, and operational functions.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-04",
+      "resumo": "Stocktwits\n\n# Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms\n\n- OpenAI is reportedly struggling to meet its internal fourth-quarter revenue targets. \n- Nvidia shares dropped in early premarket trading, extending their November selloff. \n- SentinelOne surged after beating third-quarter earnings and revenue estimates\n\nU.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "iShares MSCI Brazil ETF (EWZ) Stock Price, News, Quote & History - Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/EWZ",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-04",
+      "resumo": "#### Holdings\n\n| Symbol | Holding name | Holding percent |\n --- \n| NU | Nu Holdings Ltd Ordinary Shares Class A | 9. 70% |\n| ITUB4 | Itau Unibanco Holding SA | 8. 73% |\n| VALE3.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nasdaq US Technology Hardware a (^NQUSB101020LMT) charts, data and news – Yahoo Finance",
+      "url": "https://uk.finance.yahoo.com/quote/%5ENQUSB101020LMT/community",
+      "fonte": "uk.finance.yahoo.com",
+      "data": "2026-12-02",
+      "resumo": "# Nasdaq US Technology Hardware a (^NQUSB101020LMT) charts, data and news – Yahoo Finance\n\nNasdaq GIDS • USD\n\nRegular market price: 18,993. 42 -305. 62 (-1.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Digital Realty Trust, Inc. (DLR) Stock Price, News, Quote & History - Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DLR",

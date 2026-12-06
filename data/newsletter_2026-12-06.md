@@ -1,82 +1,135 @@
 # Newsletter IA Bolsa — 2026-12-06
 
-**Gerado em:** 06/12/2026 11:20
-**Total:** 5 noticias
+**Gerado em:** 06/12/2026 18:33
+**Total:** 8 noticias
 **Fonte dos dados:** Tavily API + Groq AI
 
 ---
 
-## 1. Digital Realty Trust, Inc. (DLR) Stock Price, News, Quote & History - Yahoo Finance
+## 1. Yahoo Finance - Stock Market Live, Quotes, Business & Finance News
 
 **Fonte:** finance.yahoo.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-Digital Realty Trust, Inc.  brings companies and data together by delivering the full spectrum of data center, colocation and interconnection solutions.  Platform DIGITAL, the company's global data center platform, provides customers with a secure data meeting place and a proven Pervasive Datacenter Architecture (PDx) solution methodology for powering innovation, from cloud and digital transformation to emerging technologies like artificial intelligence (AI), and efficiently managing Data Gravity challenges.
+33.    News • 3 days ago The legendary investor built Berkshire Hathaway into one of the world's most valuable companies
+34.    News • 3 days ago Marvell Technology stock slumped after narrowly beating Q3 estimates
+35.
 
-[Ler noticia completa](https://finance.yahoo.com/quote/DLR)
-
----
-
-## 2. AI Stocks Look Cheap, But Skeptics Say It’s a Mirage - WSJ
-
-**Fonte:** wsj.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-The weekslong selloff in the markets has made AI-centric tech stocks look like certifiable bargains.  For investors, the question is whether looks can be deceiving. 
-
-Nvidia, after the departure and return of Chief Executive Jensen Huang, is trading at a forward price-to-earnings multiple of 9.
-
-[Ler noticia completa](https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0?eafs_enabled=false)
+[Ler noticia completa](https://finance.yahoo.com)
 
 ---
 
-## 3. Meta Nears Deal to Lease AI Chips From Google-Blackstone Venture - Bloomberg
+## 2. U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus
 
-**Fonte:** bloomberg.com  
+**Fonte:** finance.yahoo.com  
 **Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-EXCLUSIVE
+Futures rose after a positive session on Wall Street, as a rebound in artificial intelligence and tech names, following brutal losses in November, largely persisted. 
 
-# Meta Nears Deal to Lease AI Chips From Google-Blackstone Venture
+Bargain buyers were also seen stepping in to buy heavily discounted heavyweight tech and AI stocks, as optimism towards the technology also improved. 
 
-## Takeaways by Bloomberg AI
+The NASDAQ Composite closed up 1.
 
-Meta Platforms Inc.  is nearing a deal to rent artificial intelligence chips from Crux AI, the computing company backed by Blackstone Inc.  and Google parent Alphabet Inc.
-
-[Ler noticia completa](https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture)
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-002633603.html)
 
 ---
 
-## 4. Ambani's Jio takes aim at the US enterprise AI market in $480M venture with Accenture | TechCrunch
+## 3. Want $2,900 In Passive Income? Invest $33,333 In Each of These 3 Data Center REITs
 
-**Fonte:** techcrunch.com  
+**Fonte:** finance.yahoo.com  
 **Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-Accenture is the latest U. S.  technology company to partner with Reliance to build AI products.
+Equinix runs interconnection hubs where networks, cloud providers, and enterprises connect directly.  Its forward dividend of $20. 64 per share takes up roughly 47% of the low end of 2026 AFFO guidance, which is $43.
 
-[Ler noticia completa](https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture)
+[Ler noticia completa](https://finance.yahoo.com/real-estate/articles/want-2-900-passive-income-201749455.html)
 
 ---
 
-## 5. AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst | TechCrunch
+## 4. FPT Partners with Cohere to Advance Sovereign AI
 
-**Fonte:** techcrunch.com  
+**Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Speaking at the signing ceremony, Mr.  Jim Nickel, Ambassador of Canada to Vietnam, said: "Today's signing ceremony demonstrates how the shared vision of our two countries can be translated into concrete outcomes.  By combining Cohere's enterprise-grade AI technology expertise with FPT's proven technology implementation capabilities and global market reach, this partnership has the potential to unlock new opportunities for innovation, technology commercialization, and talent development in both countries.
+
+[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/fpt-partners-cohere-advance-sovereign-142900440.html)
+
+---
+
+## 5. Tech Mahindra and Google Cloud Expand Strategic Partnership to Scale Agentic AI Across Global Enterprises
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+PUNE, India, Dec.  3, 2026 /PRNewswire/ -- Tech Mahindra (NSE: TECHM), a leading provider of AI-powered digital transformation and technology consulting solutions to enterprises across industries and Google Cloud today announced an expansion of their strategic partnership to accelerate enterprise adoption of Gemini globally.  As part of the partnership, Tech Mahindra will deploy Gemini Enterprise to 50,000 employees across its engineering, corporate, and operational functions.
+
+[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/tech-mahindra-google-cloud-expand-105600678.html)
+
+---
+
+## 6. Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🔴 BEARISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Stocktwits
+
+# Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms
+
+- OpenAI is reportedly struggling to meet its internal fourth-quarter revenue targets. 
+- Nvidia shares dropped in early premarket trading, extending their November selloff. 
+- SentinelOne surged after beating third-quarter earnings and revenue estimates
+
+U.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html)
+
+---
+
+## 7. iShares MSCI Brazil ETF (EWZ) Stock Price, News, Quote & History - Yahoo Finance
+
+**Fonte:** finance.yahoo.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-Aries buys B2B tech firms that serve customers in the public sector, financial services and healthcare, Mitterlehner told TechCrunch.  To date, the startup has acquired more than 10 businesses, including IS Decisions, a 26-year-old French security and access management software company. 
+#### Holdings
 
-So far, Aries has been scooping up companies with annual recurring revenue between $15 million and $20 million, Mitterlehner said.
+| Symbol | Holding name | Holding percent |
+ --- 
+| NU | Nu Holdings Ltd Ordinary Shares Class A | 9. 70% |
+| ITUB4 | Itau Unibanco Holding SA | 8. 73% |
+| VALE3.
 
-[Ler noticia completa](https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst)
+[Ler noticia completa](https://finance.yahoo.com/quote/EWZ)
+
+---
+
+## 8. Nasdaq US Technology Hardware a (^NQUSB101020LMT) charts, data and news – Yahoo Finance
+
+**Fonte:** uk.finance.yahoo.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# Nasdaq US Technology Hardware a (^NQUSB101020LMT) charts, data and news – Yahoo Finance
+
+Nasdaq GIDS • USD
+
+Regular market price: 18,993. 42 -305. 62 (-1.
+
+[Ler noticia completa](https://uk.finance.yahoo.com/quote/%5ENQUSB101020LMT/community)
 
 ---
