@@ -1,11 +1,81 @@
 {
   "meta": {
     "versao": "1.0",
-    "data": "2026-12-05",
-    "total_noticias": 92,
-    "gerado_em": "2026-12-05T18:39:01.342321"
+    "data": "2026-12-06",
+    "total_noticias": 88,
+    "gerado_em": "2026-12-06T11:20:43.789476"
   },
   "noticias": [
+    {
+      "titulo": "Digital Realty Trust, Inc. (DLR) Stock Price, News, Quote & History - Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DLR",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-04",
+      "resumo": "Digital Realty Trust, Inc.  brings companies and data together by delivering the full spectrum of data center, colocation and interconnection solutions.  Platform DIGITAL, the company's global data center platform, provides customers with a secure data meeting place and a proven Pervasive Datacenter Architecture (PDx) solution methodology for powering innovation, from cloud and digital transformation to emerging technologies like artificial intelligence (AI), and efficiently managing Data Gravity challenges.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI Stocks Look Cheap, But Skeptics Say It’s a Mirage - WSJ",
+      "url": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0?eafs_enabled=false",
+      "fonte": "wsj.com",
+      "data": "2026-11-30",
+      "resumo": "The weekslong selloff in the markets has made AI-centric tech stocks look like certifiable bargains.  For investors, the question is whether looks can be deceiving. \n\nNvidia, after the departure and return of Chief Executive Jensen Huang, is trading at a forward price-to-earnings multiple of 9.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Meta Nears Deal to Lease AI Chips From Google-Blackstone Venture - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-02",
+      "resumo": "EXCLUSIVE\n\n# Meta Nears Deal to Lease AI Chips From Google-Blackstone Venture\n\n## Takeaways by Bloomberg AI\n\nMeta Platforms Inc.  is nearing a deal to rent artificial intelligence chips from Crux AI, the computing company backed by Blackstone Inc.  and Google parent Alphabet Inc.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Ambani's Jio takes aim at the US enterprise AI market in $480M venture with Accenture | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
+      "fonte": "techcrunch.com",
+      "data": "2026-12-02",
+      "resumo": "Accenture is the latest U. S.  technology company to partner with Reliance to build AI products.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
+      "fonte": "techcrunch.com",
+      "data": "2026-12-01",
+      "resumo": "Aries buys B2B tech firms that serve customers in the public sector, financial services and healthcare, Mitterlehner told TechCrunch.  To date, the startup has acquired more than 10 businesses, including IS Decisions, a 26-year-old French security and access management software company. \n\nSo far, Aries has been scooping up companies with annual recurring revenue between $15 million and $20 million, Mitterlehner said.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Every AI Chatbot Answer Starts in These Buildings: $90,000 Across These 3 Data Center Stocks Pays More Than $2,500 a Year",
       "url": "https://finance.yahoo.com/real-estate/articles/every-ai-chatbot-answer-starts-162152451.html",
@@ -1029,20 +1099,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now - CNBC",
-      "url": "https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html",
-      "fonte": "cnbc.com",
-      "data": "2026-11-28",
-      "resumo": "The AI trade and the broader technology complex could be poised for a rebound after the recent plunge in the sector helped send the S & P 500 into a correction, according to Jefferies.  The investment bank likes the fundamentals of the tech sector and favors what are now its compressed valuations, with analysts saying in a report earlier this week that its countercyclical properties are making for some solid buying opportunities.  \"Our analysis suggests that exposure to these secular, market-leading sectors has rarely been more attractive,\" analysts led by John Colantuoni at Jefferies Equity Research wrote.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "4 big things we're watching in the stock market in the week ahead - CNBC",
       "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
       "fonte": "cnbc.com",
@@ -1141,54 +1197,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rally-puts-ai-131048143.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-28",
-      "resumo": "Simply Wall St. \n\n# Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists\n\nLeadership drama around Nvidia has collided with White House power, and the result has lit a fresh spark under the AI semiconductor story.  A 30% jump in Nvidia's share price after Jensen Huang's reinstatement has put this corner of the market back on every watchlist.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Subscribe to read",
       "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
       "fonte": "ft.com",
       "data": "2026-11-29",
       "resumo": "# \"AI disruption prompts US law firms to delay private equity deals\"\n\nSubscribe to unlock this article\n\n## Try unlimited access\n\nOnly R$10 for 4 weeks\n\nThen R$375 per month.  Complete digital access to quality FT journalism on any device.  Cancel anytime during your trial.",
       "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Copper is flashing an AI warning sign, but China's supply crunch may be telling a different story - Business Insider",
-      "url": "https://www.businessinsider.com/copper-prices-metal-ai-data-centers-china2026-11",
-      "fonte": "businessinsider.com",
-      "data": "2026-11-28",
-      "resumo": "Copper has been pulled down recently alongside the wider AI trade.  A key component in data center construction, the metal drew considerable attention from the bullish tech investors pouring money into AI stocks while the bull rally continued through the first half of this year. \n\nWhile copper prices surged, benefitting copper-linked stocks, some investors have expressed worries about a shortage that could compromise the AI buildout.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "AI data center boom strains construction labor across the U.S. - CNBC",
-      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "fonte": "cnbc.com",
-      "data": "2026-11-28",
-      "resumo": "In this article\n\nPresident Donald Trump said last week that American companies will face a \"tremendous tax\" for building data centers outside of the U. S. \n\n\"We have a lot of places that want them badly, and they're great places.",
-      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
@@ -1216,76 +1230,6 @@
       "fonte": "finance.yahoo.com",
       "data": "2026-11-29",
       "resumo": "#### Financials chart\n\n##### Yearly\n\n| Date | Revenue | Earnings | Profit margin |\n ---  --- |\n| 2023 | 266,795,000 | -268,839,000 | -100. 77% |\n| 2024 | 310,582,000 | -279,696,000 | -90. 06% |\n| 2025 | 389,056,000 | -288,702,000 | -74.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Is This the End of the AI Bubble? Here's Why I'm Not Worried, and How I'm Investing Now.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/end-ai-bubble-heres-why-212302847.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-28",
-      "resumo": "Investors are running away from artificial intelligence (AI) stocks, even after the successful IPO of Anthropic(NASDAQ:ANT).  There are big concerns that the AI boom has gone too far, that AI companies are borrowing too much money, and that they are unlikely to recoup an adequate return on the hundreds of billions of dollars they've spent on AI infrastructure and data centers.  Investors are getting more pessimistic about the future earnings potential of tech stocks, and they're driving share prices down to fit those lower expectations.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound",
-      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-back-10-ai-stocks-172943500.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-28",
-      "resumo": "# Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound\n\nJensen Huang's return turned November 23 into a relief rally for the AI trade.  The chipmaker he co-founded announced his reinstatement as chief executive, president, and director, reversing its leadership upheaval.  Its shares finished 31.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/2-stocks-buy-ai-chip-182002233.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-28",
-      "resumo": "In the third quarter of its fiscal year 2026, which ended Aug.  2, Broadcom's revenue increased by 86% year over year to $29. 6 billion.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "IT NOW IBOV (BOVV.SA) Latest Stock News & Headlines - Yahoo Finance",
-      "url": "https://ca.finance.yahoo.com/quote/BOVV.SA/news",
-      "fonte": "ca.finance.yahoo.com",
-      "data": "2026-11-28",
-      "resumo": "Oops, something went wrong\n\n### Canada markets closed\n\n# IT NOW IBOV (BOVV. SA)\n\n### Related News\n\nStocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day\n\n### Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day\n\nJensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal\n\n### Jensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal\n\nJensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound\n\n### Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound\n\nStock Market Week Ahead: Follow Throughs And Footholds\n\n### Stock Market Week Ahead: Follow Throughs And Footholds\n\nWhere does last week’s selloff stand in history, and what’s driven bigger ones.  [.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "The First AI Stock I Plan to Buy in 2027",
-      "url": "https://finance.yahoo.com/technology/ai/articles/first-ai-stock-plan-buy-052002364.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-11-28",
-      "resumo": "A negative answer to any one of these questions could significantly lower Nvidia's valuation.  But at 17 times earnings, most of the uncertainty is arguably already priced in.  Nvidia -- the world's biggest and highest-quality chip producer that operates in a multi-year, perhaps even a multi-decade growth window -- now trades at less than 10 times forward earnings.",
       "sentimento": "bullish",
       "tags": [
         "AI",
