@@ -1,179 +1,159 @@
 # Newsletter IA Bolsa — 2026-12-07
 
-**Gerado em:** 07/12/2026 12:37
+**Gerado em:** 07/12/2026 23:38
 **Total:** 10 noticias
 **Fonte dos dados:** Tavily API + Groq AI
 
 ---
 
-## 1. 'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade
+## 1. Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips
 
 **Fonte:** finance.yahoo.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-On Friday, the tech-heavy Nasdaq (^IXIC) continued to sell off, sparked by a report on AI lab OpenAI's (OPAI. PVT) revenue growth targets.  Shares of AI chip heavyweight Nvidia (NVDA) also came under pressure following heated congressional hearings involving CEO Jensen Huang this past week.
+46.    News • 5 days ago The legendary investor built Berkshire Hathaway into one of the world's most valuable companies
+47.    News • 5 days ago Marvell Technology stock slumped after narrowly beating Q3 estimates
+48.
 
-[Ler noticia completa](https://finance.yahoo.com/markets/article/the-bubble-is-not-bursting-its-deflating-making-sense-of-a-volatile-ai-trade-190139914.html)
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-shift-23-hour-025352212.html)
 
 ---
 
-## 2. Blackstone Trust Plans $720M CMBS for Amazon Data Centers
+## 2. Damos acquires TrueHorizon AI to drive the future of AI-powered commerce
 
 **Fonte:** finance.yahoo.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-People with knowledge of the deal told Bloomberg it is early, and terms and timing could change.  Morgan Stanley is running it. 
-
-### The Collateral
-
-The REIT went public in May to buy data centers under long-term hyperscaler leases.
-
-[Ler noticia completa](https://finance.yahoo.com/real-estate/articles/blackstone-trust-plans-720m-cmbs-171825326.html)
-
----
-
-## 3. AI chip pullback risks: the stocks most exposed to further downside
-
-**Fonte:** finance.yahoo.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-# AI chip pullback risks: the stocks most exposed to further downside
-
-Investing. com -- Artificial intelligence stocks faced a major reckoning in October and November, as a widening scandal at Nvidia, fears of more U. S.
-
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/ai-chip-pullback-risks-stocks-053446954.html)
-
----
-
-## 4. TSMC Breaks Even at Just 25% Utilization and Has an “Enormous Advantage,” per SemiAnalysis. Time to Buy?
-
-**Fonte:** finance.yahoo.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-### A Lot Would Have to Go Wrong
-
-The worries are real: a Nov.  19 US rule requires a license before TSMC makes chips at 16nm and below for Chinese designers, and investors fear AI spending is close to a peak.  But most of the slide came from other companies' news, and China was just 5% of TSMC's third-quarter revenue.
-
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/tsmc-breaks-even-just-25-041724085.html)
-
----
-
-## 5. Artificial Intelligence Stocks Are Crashing. What Should Investors Do Now?
-
-**Fonte:** finance.yahoo.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-In November, intensifying concerns about the enormous cost of AI infrastructure, uncertainty about what returns data center operators would reap on their investments, and the costs and availability of financing for further build-outs triggered a sharp sell-off in technology stocks. 
-
-Although the market has experienced rebounds lately, the underlying questions remain.  Are technology companies spending too much on AI.
-
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/artificial-intelligence-stocks-crashing-investors-175802408.html)
-
----
-
-## 6. 4 AI Stocks I'd Be Buying Headed Into 2027
-
-**Fonte:** finance.yahoo.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-# 4 AI Stocks I'd Be Buying Headed Into 2027
-
-While AI stocks had a topsy-turvy 2026, don't expect the group to stay down in 2027.  Spending on AI infrastructure is still climbing, while companies are seeing strong paybacks on their spending.  Meanwhile, many stocks in the space trade at attractive valuations and/or are seeing tremendous growth.
-
-[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/4-ai-stocks-id-buying-114302557.html)
-
----
-
-## 7. Samsung’s $15 Billion Deal Sprinkles Year-End Magic on Korea M&A - Bloomberg
-
-**Fonte:** bloomberg.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-# Samsung’s $15 Billion Deal Sprinkles Year-End Magic on Korea M&A
-
-## Takeaways by Bloomberg AI
-
-South Korea’s biggest company is poised to cut its biggest-ever deal, sprinkling some stardust on dealmakers as 2026 draws to a close. 
-
-Samsung Electronics Co.  is in advanced talks to acquire Wisconsin-based Modexus Solutions Inc.
-
-[Ler noticia completa](https://www.bloomberg.com/news/articles/2026-12-07/samsung-s-15-billion-deal-sprinkles-year-end-magic-on-korea-m-a)
-
----
-
-## 8. NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo Finance
-
-**Fonte:** finance.yahoo.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-#### Financials chart
-
-##### Yearly
-
-| Date | Revenue | Earnings | Profit margin |
- ---  --- |
-| 2023 | 26,974,000,000 | 4,368,000,000 | 16. 19% |
-| 2024 | 60,922,000,000 | 29,760,000,000 | 48. 85% |
-| 2025 | 130,497,000,000 | 72,880,000,000 | 55.
-
-[Ler noticia completa](https://finance.yahoo.com/quote/NVDA)
-
----
-
-## 9. In AI Tug of War, US Bond Investors Gain Ground - Bloomberg
-
-**Fonte:** bloomberg.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-Bonds
-
-# In AI Tug of War, US Bond Investors Gain Ground
-
-## Takeaways by Bloomberg AI
-
-After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market. 
-
-Wall Street analysts expect tech companies to borrow less in the US corporate bond market in 2027 than they did this year, offering relief to credit investors who have been inundated with blockbuster deals, many of which ended up being money-losing.  The shift could be a positive for the companies’ US bond spreads next year, and could be one of the most important factors for investor performance in high-grade company debt.
-
-[Ler noticia completa](https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly)
-
----
-
-## 10. Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom - Bloomberg
-
-**Fonte:** bloomberg.com  
 **Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-EXCLUSIVE
+WHITEFISH, Mont. , Dec.  7, 2026 /CNW/ -- Datmos, a North American leader in commerce technology, data, artificial intelligence and digital experiences, and U.
 
-The Big Take
+[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/damos-acquires-truehorizon-ai-drive-113000386.html)
 
-# Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom
+---
 
-Macro funds that normally offer investors returns that aren’t correlated with equity markets are increasingly exposed to tech stocks. 
+## 3. JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks
 
-As markets waited last week for Nvidia Corp.  Chief Executive Officer Jensen Huang’s public hearings before the US Congress, they were sideswiped by a new worry over artificial intelligence.
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
 
-[Ler noticia completa](https://www.bloomberg.com/news/features/2026-12-06/ai-stock-boom-drives-macro-hedge-funds-equity-exposure-to-35-billion)
+In other words, the demand pipeline is enormous.  JPMorgan believes the real constraint isn't a lack of customers who want AI.  It's the industry's ability to build enough computing capacity to serve them.
+
+[Ler noticia completa](https://finance.yahoo.com/technology/article/jpmorgan-the-ai-supercycle-remains-intact-despite-the-sell-off-in-ai-stocks-202516943.html)
+
+---
+
+## 4. Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Yahoo Finance
+
+# Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink
+
+US stocks were mixed Wednesday as investors reflected on the life and legacy of Berkshire Hathaway (BRK-B, BRK-A) frontman Warren Buffett, who died on Tuesday at age 96, as well as market concerns around AI and a looming Fed rate hike. 
+
+The Dow Jones Industrial Average (^DJI) rose 0. 6% as the S&P 500 (^GSPC) held steady.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html?fr=sycsrp_catchall)
+
+---
+
+## 5. OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🔴 BEARISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+The report added to pressure on chip stocks, with Nvidia (NVDA) shares falling 7% and extending losses after Semafor reported that the AI chip giant would again delay its 10-Q filing, which had been expected Friday.  Nvidia typically releases the detailed financial disclosures alongside its earnings, but CFO Colette Kress said last month that the filing would come later.  Pressure on Nvidia stock also followed a heated congressional hearing on Thursday, during which CEO Jensen Huang faced questions from lawmakers about concerns that Nvidia chips had reached China.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html)
+
+---
+
+## 6. Key earnings reports to watch this week: Broadcom, Adobe and more
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+- Broadcom, the heavyweight: At $34. 9B in expected quarterly revenue, it is the largest tech print of the week.  Investors will likely focus on AI-related demand commentary and guidance, not just the headline beat.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-week-212238792.html)
+
+---
+
+## 7. Anthropic’s Rapid $500 Billion Rally Shows Leadership Potential - Bloomberg
+
+**Fonte:** bloomberg.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# Anthropic’s Rapid $500 Billion Rally Shows Leadership Potential
+
+Anthropic signage during the company's IPO at the Nasdaq MarketSite in New York on Nov.  19. 
+
+Photographer: John Lamparski/Bloomberg
+
+## Takeaways by Bloomberg AI
+
+After a rocky start in the stock market, Wall Street got a sense of Anthropic PBC’s potential for driving scorching gains as the shares soared more than 30% in just three sessions following the US Thanksgiving holiday.
+
+[Ler noticia completa](https://www.bloomberg.com/news/articles/2026-12-02/anthropic-s-rapid-500-billion-rally-shows-leadership-potential)
+
+---
+
+## 8. AI Trade Unwind Crowns One Winning Sector Just Like the 2000 Dot-Com Bust Did
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🔴 BEARISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Tech's losses kept growing after that.  From March 2000 to October 2002, the Nasdaq 100 fund lost 83%. 
+
+One market signal has seen two very different endings.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/ai-trade-unwind-crowns-one-165927949.html)
+
+---
+
+## 9. Beyond Nvidia: Where the AI Boom Goes Next
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+We're also bullish on America, not particularly on the AI and the tech-listed companies.  We're watching.  We did well with SpaceX, but we're watching.
+
+[Ler noticia completa](https://finance.yahoo.com/video/beyond-nvidia-where-ai-boom-071113427.html)
+
+---
+
+## 10. NVIDIA’s Vera Rubin Rollout Puts Margins in Focus for Jim Cramer’s Stock Pick
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Continue reading or watch the video on YouTube by clicking on the video below:
+
+Insider Monkey hits YouTube.  Discover five Jim Cramer stock picks heading into 2027.  Watch our latest video by clicking below:
+
+NVIDIA qualified for our list after Cramer steered a caller toward the stock in November 2026, and we verified at least five analyst targets.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/nvidia-vera-rubin-rollout-puts-155636359.html)
 
 ---
