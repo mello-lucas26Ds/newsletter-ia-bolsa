@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "versao": "1.0",
+    "data": "2026-12-07",
+    "total_noticias": 10,
+    "gerado_em": "2026-12-07T12:37:33.799856"
+  },
+  "noticias": [
+    {
+      "titulo": "'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade",
+      "url": "https://finance.yahoo.com/markets/article/the-bubble-is-not-bursting-its-deflating-making-sense-of-a-volatile-ai-trade-190139914.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-06",
+      "resumo": "On Friday, the tech-heavy Nasdaq (^IXIC) continued to sell off, sparked by a report on AI lab OpenAI's (OPAI. PVT) revenue growth targets.  Shares of AI chip heavyweight Nvidia (NVDA) also came under pressure following heated congressional hearings involving CEO Jensen Huang this past week.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Blackstone Trust Plans $720M CMBS for Amazon Data Centers",
+      "url": "https://finance.yahoo.com/real-estate/articles/blackstone-trust-plans-720m-cmbs-171825326.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-02",
+      "resumo": "People with knowledge of the deal told Bloomberg it is early, and terms and timing could change.  Morgan Stanley is running it. \n\n### The Collateral\n\nThe REIT went public in May to buy data centers under long-term hyperscaler leases.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI chip pullback risks: the stocks most exposed to further downside",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-chip-pullback-risks-stocks-053446954.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-07",
+      "resumo": "# AI chip pullback risks: the stocks most exposed to further downside\n\nInvesting. com -- Artificial intelligence stocks faced a major reckoning in October and November, as a widening scandal at Nvidia, fears of more U. S.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Breaks Even at Just 25% Utilization and Has an “Enormous Advantage,” per SemiAnalysis. Time to Buy?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-breaks-even-just-25-041724085.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-07",
+      "resumo": "### A Lot Would Have to Go Wrong\n\nThe worries are real: a Nov.  19 US rule requires a license before TSMC makes chips at 16nm and below for Chinese designers, and investors fear AI spending is close to a peak.  But most of the slide came from other companies' news, and China was just 5% of TSMC's third-quarter revenue.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Artificial Intelligence Stocks Are Crashing. What Should Investors Do Now?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/artificial-intelligence-stocks-crashing-investors-175802408.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-06",
+      "resumo": "In November, intensifying concerns about the enormous cost of AI infrastructure, uncertainty about what returns data center operators would reap on their investments, and the costs and availability of financing for further build-outs triggered a sharp sell-off in technology stocks. \n\nAlthough the market has experienced rebounds lately, the underlying questions remain.  Are technology companies spending too much on AI.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "4 AI Stocks I'd Be Buying Headed Into 2027",
+      "url": "https://finance.yahoo.com/technology/ai/articles/4-ai-stocks-id-buying-114302557.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-06",
+      "resumo": "# 4 AI Stocks I'd Be Buying Headed Into 2027\n\nWhile AI stocks had a topsy-turvy 2026, don't expect the group to stay down in 2027.  Spending on AI infrastructure is still climbing, while companies are seeing strong paybacks on their spending.  Meanwhile, many stocks in the space trade at attractive valuations and/or are seeing tremendous growth.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Samsung’s $15 Billion Deal Sprinkles Year-End Magic on Korea M&A - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/samsung-s-15-billion-deal-sprinkles-year-end-magic-on-korea-m-a",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-07",
+      "resumo": "# Samsung’s $15 Billion Deal Sprinkles Year-End Magic on Korea M&A\n\n## Takeaways by Bloomberg AI\n\nSouth Korea’s biggest company is poised to cut its biggest-ever deal, sprinkling some stardust on dealmakers as 2026 draws to a close. \n\nSamsung Electronics Co.  is in advanced talks to acquire Wisconsin-based Modexus Solutions Inc.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/NVDA",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-07",
+      "resumo": "#### Financials chart\n\n##### Yearly\n\n| Date | Revenue | Earnings | Profit margin |\n ---  --- |\n| 2023 | 26,974,000,000 | 4,368,000,000 | 16. 19% |\n| 2024 | 60,922,000,000 | 29,760,000,000 | 48. 85% |\n| 2025 | 130,497,000,000 | 72,880,000,000 | 55.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "In AI Tug of War, US Bond Investors Gain Ground - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-05",
+      "resumo": "Bonds\n\n# In AI Tug of War, US Bond Investors Gain Ground\n\n## Takeaways by Bloomberg AI\n\nAfter a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market. \n\nWall Street analysts expect tech companies to borrow less in the US corporate bond market in 2027 than they did this year, offering relief to credit investors who have been inundated with blockbuster deals, many of which ended up being money-losing.  The shift could be a positive for the companies’ US bond spreads next year, and could be one of the most important factors for investor performance in high-grade company debt.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom - Bloomberg",
+      "url": "https://www.bloomberg.com/news/features/2026-12-06/ai-stock-boom-drives-macro-hedge-funds-equity-exposure-to-35-billion",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-07",
+      "resumo": "EXCLUSIVE\n\nThe Big Take\n\n# Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom\n\nMacro funds that normally offer investors returns that aren’t correlated with equity markets are increasingly exposed to tech stocks. \n\nAs markets waited last week for Nvidia Corp.  Chief Executive Officer Jensen Huang’s public hearings before the US Congress, they were sideswiped by a new worry over artificial intelligence.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    }
+  ]
+}

@@ -1,84 +1,4 @@
 {
-  "https://finance.yahoo.com/quote/AI": {
-    "hash": "26b006cc9735c437047cb6d3f7fda50a",
-    "visto_em": "2026-11-29"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/end-ai-bubble-heres-why-212302847.html": {
-    "hash": "8f6ae320196ee0cdc584b064dd95551a",
-    "visto_em": "2026-11-29"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/jensen-back-10-ai-stocks-172943500.html": {
-    "hash": "04c0f38ca9ef121a1d4761b7de9084e4",
-    "visto_em": "2026-11-29"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/2-stocks-buy-ai-chip-182002233.html": {
-    "hash": "d4785b9272391eb6ae67e9d37ca891bc",
-    "visto_em": "2026-11-29"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/tech-stock-sell-off-deepens-143951708.html": {
-    "hash": "398361ae8f750c601fb2ad37b25dce15",
-    "visto_em": "2026-11-29"
-  },
-  "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html": {
-    "hash": "c3cf9cf5177463b085f693ac899ed4d9",
-    "visto_em": "2026-11-29"
-  },
-  "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html": {
-    "hash": "09cb2a79a46e66da79a63111e7661818",
-    "visto_em": "2026-11-29"
-  },
-  "https://www.investing.com/news/stock-market-news/is-todays-black-friday-tech-rebound-a-real-rallyor-a-dead-cat-bounce-5053485": {
-    "hash": "fb87864baefb4f1f90cb86012ee55e03",
-    "visto_em": "2026-11-29"
-  },
-  "https://www.cnbc.com/2026/11/27/walmart-costco-valuations-ai-stocks.html": {
-    "hash": "977b7c56e602255ad7d5c1f07d3f8816",
-    "visto_em": "2026-11-29"
-  },
-  "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-in-holidaythinned-trade-tech-rebound-in-focus-5052775": {
-    "hash": "9de6e05583865f46fe6df281b81fb781",
-    "visto_em": "2026-11-29"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/tsmc-gains-158-billion-value-070556999.html": {
-    "hash": "c0dbd4e8632928f2bd5c81cf4ce95da7",
-    "visto_em": "2026-11-29"
-  },
-  "https://www.marketwatch.com/investing/index/comp": {
-    "hash": "35c6d6ef1a9189b41c9164076e0ed787",
-    "visto_em": "2026-11-29"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-bought-nvidia-227-123000771.html": {
-    "hash": "97f409c9e8b44b118d63efdefc0e9a16",
-    "visto_em": "2026-11-29"
-  },
-  "https://finance.yahoo.com/quote/NVDA": {
-    "hash": "5dcc7cc76b84e1ad2f76be6857d293a9",
-    "visto_em": "2026-11-29"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rally-puts-ai-131048143.html": {
-    "hash": "bf5e7a19db68be66132aea6d086b0a12",
-    "visto_em": "2026-11-29"
-  },
-  "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1": {
-    "hash": "b88ee6c9038c56d92e3e62447697baf3",
-    "visto_em": "2026-11-29"
-  },
-  "https://www.businessinsider.com/copper-prices-metal-ai-data-centers-china2026-11": {
-    "hash": "ca97a19cbb9bdf8a4ab9fcef310a39fe",
-    "visto_em": "2026-11-29"
-  },
-  "https://www.businessinsider.com/stock-market-outlook-sp500-target-ai-productivity-2026-11": {
-    "hash": "00c3cc595ae4e6e4138d11ccaf36ed44",
-    "visto_em": "2026-11-29"
-  },
-  "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html": {
-    "hash": "896709094e32df2e6b8f9e30fd6b693c",
-    "visto_em": "2026-11-29"
-  },
-  "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html": {
-    "hash": "c97331d28813083a1bc6587693d2d3cf",
-    "visto_em": "2026-11-29"
-  },
   "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?eafs_enabled=false": {
     "hash": "b5ec47f2b24e03a84cad2e27471eeccc",
     "visto_em": "2026-11-30"
@@ -470,5 +390,45 @@
   "https://uk.finance.yahoo.com/quote/%5ENQUSB101020LMT/community": {
     "hash": "3e1f97ce7c26e377981485c00cc064c9",
     "visto_em": "2026-12-06"
+  },
+  "https://finance.yahoo.com/markets/article/the-bubble-is-not-bursting-its-deflating-making-sense-of-a-volatile-ai-trade-190139914.html": {
+    "hash": "7189f022ee8c0840353f0045ce8379c9",
+    "visto_em": "2026-12-07"
+  },
+  "https://finance.yahoo.com/real-estate/articles/blackstone-trust-plans-720m-cmbs-171825326.html": {
+    "hash": "10a7a5ede24e144b5b714f92a000be81",
+    "visto_em": "2026-12-07"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/ai-chip-pullback-risks-stocks-053446954.html": {
+    "hash": "f2d92c1e5ec62d41cc89b7a989d5f4e0",
+    "visto_em": "2026-12-07"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/tsmc-breaks-even-just-25-041724085.html": {
+    "hash": "cbe5497e03de8e738b2d40b268bc669e",
+    "visto_em": "2026-12-07"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/artificial-intelligence-stocks-crashing-investors-175802408.html": {
+    "hash": "2de6cfaeda2885d30b017271ef112d7a",
+    "visto_em": "2026-12-07"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/4-ai-stocks-id-buying-114302557.html": {
+    "hash": "2ab49dd75164c964a474a466df7b280c",
+    "visto_em": "2026-12-07"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-07/samsung-s-15-billion-deal-sprinkles-year-end-magic-on-korea-m-a": {
+    "hash": "5009cc2ba38d58278a1cb529260455b1",
+    "visto_em": "2026-12-07"
+  },
+  "https://finance.yahoo.com/quote/NVDA": {
+    "hash": "5dcc7cc76b84e1ad2f76be6857d293a9",
+    "visto_em": "2026-12-07"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly": {
+    "hash": "0b3e19deae202275929d8f5123e858e1",
+    "visto_em": "2026-12-07"
+  },
+  "https://www.bloomberg.com/news/features/2026-12-06/ai-stock-boom-drives-macro-hedge-funds-equity-exposure-to-35-billion": {
+    "hash": "c949143ef332e93025015d01ac122ec7",
+    "visto_em": "2026-12-07"
   }
 }
