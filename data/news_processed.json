@@ -2,10 +2,150 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-08",
-    "total_noticias": 92,
-    "gerado_em": "2026-12-08T13:55:18.982327"
+    "total_noticias": 102,
+    "gerado_em": "2026-12-08T21:46:53.867156"
   },
   "noticias": [
+    {
+      "titulo": "Stocks Rise as Nvidia Rebound Lifts AI Sentiment: Markets Wrap - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-08",
+      "resumo": "# Stocks Rise as Nvidia Rebound Lifts AI Sentiment: Markets Wrap\n\nStocks rose as a rebound in Nvidia Corp.  offered a reprieve for the artificial intelligence trade while eroding the appeal of havens, sending Treasuries lower. \n\nS&P 500 futures firmed 0.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "DB Partners With AlphaSense: Can AI Drive Investment Banking Growth?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/db-partners-alphasense-ai-drive-141800703.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-08",
+      "resumo": "# DB Partners With AlphaSense: Can AI Drive Investment Banking Growth. \nDeutsche Bank DB is expanding its artificial intelligence (AI) capabilities through an enhanced enterprise agreement with AlphaSense, an AI-powered market intelligence platform, serving 90% of the world's leading investment banks.  The initiative underscores DB's efforts to leverage technology to strengthen its investment banking franchise and drive business growth.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "US defense technology: US defense tech boom heads for shakeout as startups fight for Pentagon dollars - The Economic Times",
+      "url": "https://m.economictimes.com/tech/technology/us-defense-tech-boom-heads-for-shakeout-as-startups-fight-for-pentagon-dollars/articleshow/136546491.cms",
+      "fonte": "m.economictimes.com",
+      "data": "2026-12-08",
+      "resumo": "US defense technologycompanies is setting the stage for a wave of consolidation, with industry executives and investors predicting mergers, acquisitions and startup failures as competition intensifies for a limited pool ofPentagon contracts. \n\nRussia's 2022 invasion of Ukraine helped ignite the boom by showing how relatively cheap drones, satellite communications and other technologies could transform warfare.  The war with Iran and growing military competition with China have added urgency.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI ...",
+      "url": "https://www.reuters.com/legal/transactional/view-tesla-spacex-end-merger-talks-2026-12-07",
+      "fonte": "reuters.com",
+      "data": "2026-12-07",
+      "resumo": "Tesla ended merger talks with SpaceX on Monday after the companies failed to agree on terms including valuation, fast-track his AI ambitions.  ​xAI business..",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "The next big trade may have nothing to do with AI",
+      "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-08",
+      "resumo": "# The next big trade may have nothing to do with AI\n## Trading disclosure\nFor years, buying anything remotely connected to AI was practically a license to print money.  Nvidia's stock was the undisputed king of money printing.  Chipmakers were the lifeblood of the market's many bulls.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock Market news, Dec. 8, 2026: Dow ends up over 300 points and snaps a 3-day slide as cybersecurity stocks climb; S&P 500 and Nasdaq also finish higher; Fed meeting kicks off - MarketWatch",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates",
+      "fonte": "marketwatch.com",
+      "data": "2026-12-08",
+      "resumo": "0 Results\n\nNo Results Found\n\nAuthors\n\nNo results found\n\nSections\n\nNo results found\n\nColumns\n\nNo results found\n\nLIVE\n\nDec.  8, 2026 at 4:22pm ET\n\n# Stock Market News, Dec.  8, 2026: Dow ends up over 300 points and snaps a 3-day slide as cybersecurity stocks climb; S&P 500 and Nasdaq also finish higher; Fed meeting kicks off\n\n## Follow all the latest U.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-225328092.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-07",
+      "resumo": "# Stock Market Today, Dec.  7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses\n## How the markets moved today\nThe S&P 500 (SNPINDEX:^GSPC) closed at 7,222, down 1. 02%, while Nasdaq Composite (NASDAQINDEX:^IXIC) closed at 23,826, down 1.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Asia stocks rise cautiously as AI jitters persist; RBA holds rates - Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-jitters-persist-investors-await-rba-decision-5072386",
+      "fonte": "investing.com",
+      "data": "2026-12-08",
+      "resumo": "View all comments (2)2\n\n## Latest comments\n\nari tanri1 hour ago\n\nNasdaq 100 suddenly pumped up 200+ POINTS at 1 in the morning New York time.  WHO can do such a thing when NOTHING changed.  And WHY.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia Stock Looks Cheap, Earnings Outlook ‘Exceptionally Strong’ — So Why Did This Investor Back Off? - - Benzinga",
+      "url": "https://www.benzinga.com/news/26/12/63922307/nvidia-stock-looks-cheap-earnings-outlook-exceptionally-strong-so-why-did-this-investor-back-off",
+      "fonte": "benzinga.com",
+      "data": "2026-12-07",
+      "resumo": "Bessemer Trust, which oversees $250 billion in assets, said on Dec.  4 that Nvidia’s (NASDAQ:NVDA) earnings outlook is \"exceptionally strong\" and its valuation \"undemanding. \" Still, its portfolio managers had already cut Nvidia’s weight in certain portfolios, bringing it closer to the stock’s weight in the indexes they track.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Wall Street falls as AI jitters deepen, Nasdaq leads losses ahead of Fed decision - Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
+      "fonte": "investing.com",
+      "data": "2026-12-07",
+      "resumo": "TSLA-10. 91%\n\nIXIC-1. 50%\n\nSPCX-1.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Nasdaq Futures Rise as AI Trade Steadies",
       "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-rise-ai-trade-095100337.html",
