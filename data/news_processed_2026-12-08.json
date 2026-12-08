@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "versao": "1.0",
+    "data": "2026-12-08",
+    "total_noticias": 8,
+    "gerado_em": "2026-12-08T13:55:18.980213"
+  },
+  "noticias": [
+    {
+      "titulo": "Nasdaq Futures Rise as AI Trade Steadies",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-rise-ai-trade-095100337.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-08",
+      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets open in 35m\n\nThe Wall Street Journal\n\n# Nasdaq Futures Rise as AI Trade Steadies\n\n## Trading disclosure\n\nThe above button links to Coinbase.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "C3.ai (AI) Earnings Date & Report - Investing.com",
+      "url": "https://www.investing.com/equities/c3-ai-inc-earnings",
+      "fonte": "investing.com",
+      "data": "2026-12-01",
+      "resumo": "Advanced Earnings Insights Latest Release Dec 02, 2026 EPS/ Forecast -0. 17 / -0. 21 Revenue/ Forecast 53.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Falls 4% on Nvidia’s Taiwan Shipment Review: Strategist Says Taiwan Is “In the Firing Line”",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-falls-4-nvidia-taiwan-151949339.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-07",
+      "resumo": "# TSMC Falls 4% on Nvidia’s Taiwan Shipment Review: Strategist Says Taiwan Is “In the Firing Line”\n## Key Takeaways\n- TSMC fell 4% after Nvidia said it is reviewing some chip shipments in Taiwan. \n- Investors are pricing in Taiwan risk, though TSMC's outlook hasn't changed. \n- Analysts expect TSMC's normalized EPS to climb from $17.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Morningstar Says 7 AI Stocks Drive US Market’s 11% Discount As 2027 Could Test Investment Boom",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/morningstar-says-7-ai-stocks-092102240.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-08",
+      "resumo": "# Morningstar Says 7 AI Stocks Drive US Market’s 11% Discount As 2027 Could Test Investment Boom\n- Morningstar said excluding the seven AI stocks, the rest of the market trades at a 1% premium. \n- Morningstar expects hyperscaler revenue to double from $2. 1 trillion in 2026 to $4.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "After the November AI Sell-Off, Here's What History Says the Nasdaq Will Do in 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/november-ai-sell-off-heres-080502960.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-08",
+      "resumo": "# After the November AI Sell-Off, Here's What History Says the Nasdaq Will Do in 2027\nAfter riding AI momentum for the past few years, November was a bit of a reality check for AI stocks and the tech-heavy Nasdaq Composite (NASDAQINDEX:^IXIC) index.  It finished the month down 3. 8%, its worst November since 2008.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Stocks Fall 5.22% as Nvidia's Taiwan Shipment Review Hits Taipei",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-5-22-174809760.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-07",
+      "resumo": "# TSMC Stocks Fall 5. 22% as Nvidia's Taiwan Shipment Review Hits Taipei\nThis article first appeared on GuruFocus. \n\nTaiwan Semiconductor Manufacturing (NYSE:TSM) American depositary shares fell 5.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-07",
+      "resumo": "# U. S.  stock index futures rise on Nvidia relief; Fed rate hike in focus\nInvesting.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia, Microsoft and OpenAI partner to enhance AI agents: report | Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4680126-nvidia-microsoft-and-openai-partner-to-enhance-ai-agents-report",
+      "fonte": "seekingalpha.com",
+      "data": "2026-12-07",
+      "resumo": "AI workflow concept.  Artificial intelligence agent software nodes - AI technology.  3d illustration\n\nSashkinw\n\nNvidia (NVDA), Microsoft (MSFT) and OpenAI (OPENAI) are partnering with the productivity startup Notion to enhance AI agents by allowing them to share more data and context with each other, according to Bloomberg.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    }
+  ]
+}
