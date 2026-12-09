@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "versao": "1.0",
+    "data": "2026-12-09",
+    "total_noticias": 10,
+    "gerado_em": "2026-12-09T15:54:59.611945"
+  },
+  "noticias": [
+    {
+      "titulo": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-8-221103315.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-08",
+      "resumo": "# Stock Market Today, Dec.  8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing\nWall Street rebounded Tuesday, Dec.  8, as technology stocks regained some momentum following two consecutive sessions of losses.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Digital Realty Trust (DLR) Stock Could Be 44% Undervalued After AI Data Center Growth News",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/digital-realty-trust-dlr-stock-071631574.html?fr=sycsrp_catchall",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-05",
+      "resumo": "# Digital Realty Trust (DLR) Stock Could Be 44% Undervalued After AI Data Center Growth News\n## Trading disclosure\nDigital Realty Trust has ridden the data center build out theme to steady gains over recent years, and the question now is whether the current share price still lines up with the cash the business can generate.  With investors focused on AI infrastructure and cloud demand, the stock's recent path raises a clear valuation puzzle around its cash flows rather than just its story. \n\nOver the past 3 years the stock has returned 37.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/artificial-intelligence-ai-stocks-rally-110002179.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-09",
+      "resumo": "# Will Artificial Intelligence (AI) Stocks Rally or Crash in December.  What History Says. \nMotley Fool Issues Total Conviction Buy Alert.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Global X Data Center REITS & Digital Infrastructure UCITS ETF USD Acc, VPN:LSE:USD summary - FT.com",
+      "url": "https://markets.ft.com/data/etfs/tearsheet/summary?s=VPN%3ALSE%3AUSD",
+      "fonte": "markets.ft.com",
+      "data": "2026-12-08",
+      "resumo": "# Profile and investment\nFund typeOpen Ended Investment Company\n\nInvestment style (stocks)Market Cap: Mid\n\nInvestment Style: Blend\n\nIncome treatmentAccumulation\n\nMorningstar categoryThematic Equity Infrastructure\n\nLaunch date07 Dec 2021\n\nDomicileIreland\n\nISINIE00BMH5Y327\n\nPricing frequencyDaily\n\nFund size\n\n2. 68m GBP  \nAs of Sep 30 2022\n\nShare class size\n\n263. 63m GBP  \nAs of Nov 30 2026\n\nOngoing charge0.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Digital Realty Trust, Inc., DLR:NYQ profile - FT.com",
+      "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=DLR%3ANYQ",
+      "fonte": "markets.ft.com",
+      "data": "2026-12-04",
+      "resumo": "Profile data is unavailable for this security. \n\n## About the company\n\nDigital Realty Trust, Inc.  is a real estate investment trust.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI Data Centers Need Landlords. 2 ETFs Own Them, and One Yields 5.11%",
+      "url": "https://finance.yahoo.com/real-estate/articles/ai-data-centers-landlords-2-223342457.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-08",
+      "resumo": "# AI Data Centers Need Landlords.  2 ETFs Own Them, and One Yields 5. 11%\n## Quick Read\n- SRVR's 5% yield couldn't offset a 23% five-year loss, while DTCR returned 46% with a 1% yield.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse - Reuters",
+      "url": "https://www.reuters.com/legal/transactional/tesla-faces-pressure-prove-cybercab-optimus-plans-after-spacex-deal-collapse-2026-12-07/",
+      "fonte": "reuters.com",
+      "data": "2026-12-07",
+      "resumo": "Combining the two companies would ​make it easier to finance and coordinate shared AI ambitions, from data centers to driverless vehicles and robots, analysts said.  But hopes of a combination may also have supported Tesla's valuation, and ​the two special committees could not agree on a price. \n\nFor now, Tesla must justify its valuation on its own, with an aging car lineup and bets ⁠that are yet to pay off.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Stocks Fall 4.91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5.07%",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-4-91-184553424.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-08",
+      "resumo": "# TSMC Stocks Fall 4. 91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5. 07%\nThis article first appeared on GuruFocus.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Advanced Micro Devices Inc. (AMD) Stock Price Today - The Wall Street Journal",
+      "url": "https://www.wsj.com/market-data/stock/amd",
+      "fonte": "wsj.com",
+      "data": "2026-12-07",
+      "resumo": "AMD • U. S. : Nasdaq\n\n$410.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Samsung to buy Modexus in record $14.5 billion deal, its latest bet on data centre cooling - Reuters",
+      "url": "https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/",
+      "fonte": "reuters.com",
+      "data": "2026-12-09",
+      "resumo": "SEOUL, Dec 9 (Reuters) - Samsung Electronics (005930. KS) has agreed to buy ​Modexus Solutions (MOD. N) for $14.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    }
+  ]
+}

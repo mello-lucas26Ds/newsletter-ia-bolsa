@@ -1,11 +1,151 @@
 {
   "meta": {
     "versao": "1.0",
-    "data": "2026-12-08",
-    "total_noticias": 102,
-    "gerado_em": "2026-12-08T21:46:53.867156"
+    "data": "2026-12-09",
+    "total_noticias": 98,
+    "gerado_em": "2026-12-09T15:54:59.614867"
   },
   "noticias": [
+    {
+      "titulo": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-8-221103315.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-08",
+      "resumo": "# Stock Market Today, Dec.  8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing\nWall Street rebounded Tuesday, Dec.  8, as technology stocks regained some momentum following two consecutive sessions of losses.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Digital Realty Trust (DLR) Stock Could Be 44% Undervalued After AI Data Center Growth News",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/digital-realty-trust-dlr-stock-071631574.html?fr=sycsrp_catchall",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-05",
+      "resumo": "# Digital Realty Trust (DLR) Stock Could Be 44% Undervalued After AI Data Center Growth News\n## Trading disclosure\nDigital Realty Trust has ridden the data center build out theme to steady gains over recent years, and the question now is whether the current share price still lines up with the cash the business can generate.  With investors focused on AI infrastructure and cloud demand, the stock's recent path raises a clear valuation puzzle around its cash flows rather than just its story. \n\nOver the past 3 years the stock has returned 37.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/artificial-intelligence-ai-stocks-rally-110002179.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-09",
+      "resumo": "# Will Artificial Intelligence (AI) Stocks Rally or Crash in December.  What History Says. \nMotley Fool Issues Total Conviction Buy Alert.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Global X Data Center REITS & Digital Infrastructure UCITS ETF USD Acc, VPN:LSE:USD summary - FT.com",
+      "url": "https://markets.ft.com/data/etfs/tearsheet/summary?s=VPN%3ALSE%3AUSD",
+      "fonte": "markets.ft.com",
+      "data": "2026-12-08",
+      "resumo": "# Profile and investment\nFund typeOpen Ended Investment Company\n\nInvestment style (stocks)Market Cap: Mid\n\nInvestment Style: Blend\n\nIncome treatmentAccumulation\n\nMorningstar categoryThematic Equity Infrastructure\n\nLaunch date07 Dec 2021\n\nDomicileIreland\n\nISINIE00BMH5Y327\n\nPricing frequencyDaily\n\nFund size\n\n2. 68m GBP  \nAs of Sep 30 2022\n\nShare class size\n\n263. 63m GBP  \nAs of Nov 30 2026\n\nOngoing charge0.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Digital Realty Trust, Inc., DLR:NYQ profile - FT.com",
+      "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=DLR%3ANYQ",
+      "fonte": "markets.ft.com",
+      "data": "2026-12-04",
+      "resumo": "Profile data is unavailable for this security. \n\n## About the company\n\nDigital Realty Trust, Inc.  is a real estate investment trust.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI Data Centers Need Landlords. 2 ETFs Own Them, and One Yields 5.11%",
+      "url": "https://finance.yahoo.com/real-estate/articles/ai-data-centers-landlords-2-223342457.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-08",
+      "resumo": "# AI Data Centers Need Landlords.  2 ETFs Own Them, and One Yields 5. 11%\n## Quick Read\n- SRVR's 5% yield couldn't offset a 23% five-year loss, while DTCR returned 46% with a 1% yield.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse - Reuters",
+      "url": "https://www.reuters.com/legal/transactional/tesla-faces-pressure-prove-cybercab-optimus-plans-after-spacex-deal-collapse-2026-12-07/",
+      "fonte": "reuters.com",
+      "data": "2026-12-07",
+      "resumo": "Combining the two companies would ​make it easier to finance and coordinate shared AI ambitions, from data centers to driverless vehicles and robots, analysts said.  But hopes of a combination may also have supported Tesla's valuation, and ​the two special committees could not agree on a price. \n\nFor now, Tesla must justify its valuation on its own, with an aging car lineup and bets ⁠that are yet to pay off.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Stocks Fall 4.91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5.07%",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-4-91-184553424.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-08",
+      "resumo": "# TSMC Stocks Fall 4. 91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5. 07%\nThis article first appeared on GuruFocus.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Advanced Micro Devices Inc. (AMD) Stock Price Today - The Wall Street Journal",
+      "url": "https://www.wsj.com/market-data/stock/amd",
+      "fonte": "wsj.com",
+      "data": "2026-12-07",
+      "resumo": "AMD • U. S. : Nasdaq\n\n$410.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Samsung to buy Modexus in record $14.5 billion deal, its latest bet on data centre cooling - Reuters",
+      "url": "https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/",
+      "fonte": "reuters.com",
+      "data": "2026-12-09",
+      "resumo": "SEOUL, Dec 9 (Reuters) - Samsung Electronics (005930. KS) has agreed to buy ​Modexus Solutions (MOD. N) for $14.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Stocks Rise as Nvidia Rebound Lifts AI Sentiment: Markets Wrap - Bloomberg.com",
       "url": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
@@ -152,20 +292,6 @@
       "fonte": "finance.yahoo.com",
       "data": "2026-12-08",
       "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets open in 35m\n\nThe Wall Street Journal\n\n# Nasdaq Futures Rise as AI Trade Steadies\n\n## Trading disclosure\n\nThe above button links to Coinbase.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "C3.ai (AI) Earnings Date & Report - Investing.com",
-      "url": "https://www.investing.com/equities/c3-ai-inc-earnings",
-      "fonte": "investing.com",
-      "data": "2026-12-01",
-      "resumo": "Advanced Earnings Insights Latest Release Dec 02, 2026 EPS/ Forecast -0. 17 / -0. 21 Revenue/ Forecast 53.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -539,20 +665,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-002633603.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-01",
-      "resumo": "Futures rose after a positive session on Wall Street, as a rebound in artificial intelligence and tech names, following brutal losses in November, largely persisted. \n\nBargain buyers were also seen stepping in to buy heavily discounted heavyweight tech and AI stocks, as optimism towards the technology also improved. \n\nThe NASDAQ Composite closed up 1.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Want $2,900 In Passive Income? Invest $33,333 In Each of These 3 Data Center REITs",
       "url": "https://finance.yahoo.com/real-estate/articles/want-2-900-passive-income-201749455.html",
       "fonte": "finance.yahoo.com",
@@ -671,20 +783,6 @@
       "data": "2026-12-02",
       "resumo": "Accenture is the latest U. S.  technology company to partner with Reliance to build AI products.",
       "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
-      "fonte": "techcrunch.com",
-      "data": "2026-12-01",
-      "resumo": "Aries buys B2B tech firms that serve customers in the public sector, financial services and healthcare, Mitterlehner told TechCrunch.  To date, the startup has acquired more than 10 businesses, including IS Decisions, a 26-year-old French security and access management software company. \n\nSo far, Aries has been scooping up companies with annual recurring revenue between $15 million and $20 million, Mitterlehner said.",
-      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
@@ -847,54 +945,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "XP vê Ibovespa aos 205 mil pontos em 2027; confira as ações favoritas – Money Times",
-      "url": "https://www.moneytimes.com.br/xp-ve-o-ibovespa-aos-205-mil-pontos-em-2027-confira-as-acoes-favoritas-davs",
-      "fonte": "moneytimes.com.br",
-      "data": "2026-12-01",
-      "resumo": "Os mercados locais também foram beneficiados pelo receio dos investidores estrangeiros em relação aos altos investimentos em ações ligadas à inteligência artificial (IA).  Segundo os analistas, a forte correção do setor de tecnologia trouxe fluxo para mercados menos expostos ao tema, como o Brasil. \n\nEntre os pontos positivos está também o dividend yield (taxa de retorno de dividendos) projetado de 7,3% do mercado brasileiro, considerado um dos mais elevados do mundo, além do retorno sobre patrimônio (ROE) estimado em 19%.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "AI boom losing steam? Jefferies cuts U.S. big bank earnings forecasts",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-boom-losing-steam-jefferies-141400690.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-01",
-      "resumo": "# AI boom losing steam.  Jefferies cuts U. S.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center - Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-02/blackstone-plans-720-million-cmbs-for-amazon-leased-data-center",
       "fonte": "bloomberg.com",
       "data": "2026-12-02",
       "resumo": "EXCLUSIVE\n\n# Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center\n\nBlackstone Inc. ’s Digital Infrastructure Trust is planning to raise about $720 million via the commercial mortgage-backed securities market to help finance its acquisition of a majority stake in a portfolio of data centers leased to Amazon. com Inc.",
       "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º) – Money Times",
-      "url": "https://www.moneytimes.com.br/mercado-acompanha-preocupacoes-com-setor-de-tecnologia-e-primeiras-falas-de-trabuco-ibovespa-em-dolar-sobe-nesta-terca-feira-1o-rens",
-      "fonte": "moneytimes.com.br",
-      "data": "2026-12-01",
-      "resumo": "# Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º)\n\nonde investir em julho ações internacionais para julho ações internacionais para investir em julho bdrs para investir em julho bdrs para julho\n\nOs investidores internacionais acompanham mais um dia de oscilações no setor de tecnologia nesta terça-feira (1º). \n\nOntem (30), o CEO da Anthropic (ANT), Dario Amodei, voltou a defender um limite para o desenvolvimento de modelos de inteligência artificial (IA) mais avançados, o que fez os investidores recalibrarem as expectativas para o crescimento do setor de tecnologia.  [.",
-      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
@@ -1309,123 +1365,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "3 AI Infrastructure Stocks To Watch As OpenAI Spending Reshapes Data Centers",
-      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-watch-200834604.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-01",
-      "resumo": "If you want to identify, compare, and analyze the full set of opportunities in this theme, head straight into the AI Infrastructure Enablers (Semiconductors & Data Center REITs) screener\n\n## Equinix (EQIX)\n\nEquinix is one of the clearest pure plays on the AI infrastructure theme, because its global colocation platform is where cloud providers and enterprises physically plug in their heaviest compute and data pipes.  The analyst consensus Narrative on Simply Wall St describes how that demand story connects to future earnings power.  [.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Wall St kicks off December on upbeat note as AI stocks continue to recover",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-01",
-      "resumo": "Rival OpenAI, meanwhile, is reportedly struggling to close its $20 billion funding round, as investors are increasingly concerned about the ChatGPT maker's valuation and its ability to raise cash. \n\nBlackRock Investment ​Institute ​said it has upgraded US equities to \"overweight\" from \"neutral\" in its 2027 outlook ​after the most recent selloff in tech stocks presented ‌a buying opportunity. \n\nAt 10:03 a.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Dealmakers Notch Best November Since ’99 on Tech Mega M&A - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/dealmakers-notch-best-november-since-99-on-tech-mega-m-a",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-01",
-      "resumo": "Deals\n\n# Dealmakers Notch Best November Since ’99 on Tech Mega M&A\n\n## Takeaways by Bloomberg AI\n\nDealmakers recorded their best November for mergers and acquisitions in more than 25 years after some historic transactions in the technology sector. \n\nThe value of announced M&A last month ended at around $341 billion, according to data compiled by Bloomberg.  That was the highest tally for any November since 1999, when Vodafone went public with its pursuit of Mannesmann.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Marvell, Salesforce Face Major AI Earnings Tests This Week",
-      "url": "https://finance.yahoo.com/technology/ai/articles/marvell-salesforce-face-major-ai-171142966.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-01",
-      "resumo": "NetApp is also due to report Tuesday, with analysts anticipating earnings of $2. 60 per share on $2. 10 billion in revenue.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Intuit Expands AI Reach: Can Partnerships Drive Growth?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/intuit-expands-ai-reach-partnerships-175500954.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-01",
-      "resumo": "# Intuit Expands AI Reach: Can Partnerships Drive Growth. \n\nIntuit Inc.  INTU is expanding its reach across artificial intelligence platforms, aiming to make its financial tools available wherever customers work.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Thales Alenia Space, Cisco announce orbit AI partnership",
       "url": "https://finance.yahoo.com/technology/ai/articles/thales-alenia-space-cisco-announce-063313188.html",
       "fonte": "finance.yahoo.com",
       "data": "2026-12-02",
       "resumo": "Dec 2 (Reuters) - Thales Alenia Space, a joint venture of Thales and Leonardo, and US group Cisco have partnered to develop infrastructure for processing.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Salesforce CEO Marc Benioff Is on a Buying Binge for AI - Bloomberg",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/salesforce-ceo-marc-benioff-is-on-a-buying-binge-for-ai",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-01",
-      "resumo": "# Salesforce’s Benioff Is on a Buying Binge for AI\n\nThe CEO is using an acquisitions strategy that has worked in the past\n\nThis article is for\n\nsubscribers only. \n\nWelcome to Tech In Depth, our daily newsletter about the business of tech from Bloomberg’s journalists around the world.  Today, Brody Ford reports on Salesforce’s renewed acquisitions strategy.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "TSMC Is Over 24% Off Its High. I'd Buy the Dip.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-over-24-off-high-143502417.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-01",
-      "resumo": "One downside is TSMC's gross margin slipping to 66. 4% from 67. 7% in the second quarter, and fourth-quarter guidance of 65% to 67% doesn't promise a rebound.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Expensive artificial-intelligence stocks alone won’t pop this market bubble — history shows what actually triggers a bust - MarketWatch",
-      "url": "https://www.marketwatch.com/story/expensive-artificial-intelligence-stocks-alone-wont-pop-this-market-bubble-history-shows-what-actually-triggers-a-bust-98790585",
-      "fonte": "marketwatch.com",
-      "data": "2026-12-01",
-      "resumo": "The findings came in a report published Monday, on the fourth anniversary of the launch of ChatGPT, by Deutsche Bank’s research institute that was lead-authored by Jim Reid, global head of macro research.  Their message for investors in AI and AI-adjacent stocks is that they should take comfort from the absence, until now, of any unambiguous signal of impending calamity like frothy merger-and-acquisitions activity, failures, nationalizations or other distress episodes. \n\nCopyright ©2026MarketWatch, Inc.",
       "sentimento": "neutral",
       "tags": [
         "AI",
