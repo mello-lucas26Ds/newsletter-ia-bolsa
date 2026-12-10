@@ -2,10 +2,150 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-10",
-    "total_noticias": 86,
-    "gerado_em": "2026-12-10T00:36:39.700605"
+    "total_noticias": 96,
+    "gerado_em": "2026-12-10T17:40:28.963704"
   },
   "noticias": [
+    {
+      "titulo": "Fidelity Experts: Even if the AI Stock Boom Is Over, the Stock Market Might Be Fine.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fidelity-experts-even-ai-stock-232802971.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-09",
+      "resumo": "# Fidelity Experts: Even if the AI Stock Boom Is Over, the Stock Market Might Be Fine. \nBut the past few months of stock market turmoil and tech stock sell-offs have made some investors wonder whether the biggest trend of the last few years is coming to an end.  In the past six months through Dec.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Reports 63.5% Year-on-Year Increase in November Revenue Amid Continued AI Chip Demand",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-reports-63-5-increase-105613465.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-10",
+      "resumo": "InvestorsHub\n\n# TSMC Reports 63. 5% Year-on-Year Increase in November Revenue Amid Continued AI Chip Demand\n\nTaiwan Semiconductor Manufacturing Company (NYSE:TSM) reported a 63. 5% year-on-year increase in November revenue on Thursday, reflecting continued demand from customers developing artificial intelligence technologies.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nasdaq, S&P 500 futures fall on AI concerns before Fed meet; Tesla slides",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-07",
+      "resumo": "# Nasdaq, S&P 500 futures fall on AI concerns before Fed meet; Tesla slides\nNvidia lost 4. 7%, after a 7. 8% drop in the previous session, as the AI bellwether delayed its 10-Q filing and admitted that senior management had left the chipmaker without effective internal controls.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-sales-jump-nearly-64-111047840.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-10",
+      "resumo": "# TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom\nThis article first appeared on GuruFocus. \n\nTaiwan Semiconductor Manufacturing (NYSE:TSM) is riding an AI-fueled sales surge, with November revenue jumping nearly 64% from a year earlier. \n\nSales came in at NT$561.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "3 AI Infrastructure Stocks Retail Investors Are Watching After New Data Center Buildout Plans",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-retail-011413340.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-10",
+      "resumo": "# 3 AI Infrastructure Stocks Retail Investors Are Watching After New Data Center Buildout Plans\nIf you want to identify your own highest conviction angles on data center construction and AI power demand, head straight into the AI Infrastructure and Data Center Builders screener to filter and analyze the wider opportunity set. \n\n## Equinix (EQIX)\n\nOverview: Equinix runs a global network of colocation data centers that host and connect customers' AI, cloud and digital infrastructure. \n\nOperations: Equinix generates about US$10.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Tech Mahindra Partners with HPE to Take Agentic AI From Pilot to Production Across Industries",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tech-mahindra-partners-hpe-agentic-112400642.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-09",
+      "resumo": "# Tech Mahindra Partners with HPE to Take Agentic AI From Pilot to Production Across Industries\nCombines Tech Mahindra's industry and AI engineering expertise with HPE's hybrid cloud technology, initially focusing on manufacturing and telecommunications\n\nPUNE, India, Dec.  9, 2026 /PRNewswire/ -- Tech Mahindra (NSE: TECHM), a leading provider of AI-powered digital transformation and technology consulting solutions to enterprises across industries, announced a collaboration with HPE to develop industry-specific agentic AI solutions that help enterprises translate AI investments into measurable operational improvements.  [.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Meet My Top 5 AI Stocks for 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/meet-top-5-ai-stocks-232802194.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-09",
+      "resumo": "# Meet My Top 5 AI Stocks for 2027\n2027 is right around the corner, and it's time to start thinking about which stocks will be winners.  While artificial intelligence stocks started off the year strong, they've had a disastrous end to the year.  The market is very bearish on the AI trade right now, but if you look at actual results, there's very little reason to be bearish.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "The AI Drag on the Stock Market Is Even Worse Than It Looks - WSJ",
+      "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0",
+      "fonte": "wsj.com",
+      "data": "2026-12-09",
+      "resumo": "The market is masking its AI pain. \n\nOn its surface, the S&P 500 index has appeared remarkably resilient in the face of a bruising selloff by some of its largest technology companies—those same firms that powered the bull market for much of the last four years. \n\nCopyright ©2026 Dow Jones & Company, Inc.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock market today: Dow, S&P 500, Nasdaq futures slide ahead of CPI report, Jensen Huang's congressional hearing",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-10",
+      "resumo": "# Trending Tickers\nToday\n7.    News • 21 hours ago High mortgage rates pushed 2026 toward the worst year for sales in three decades.  Prices are finally stalling, too.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Asian Stock Markets Rise Post-Fed as AI Gains - WSJ",
+      "url": "https://www.wsj.com/finance/stocks/asian-stock-markets-rise-post-fed-as-ai-gains-cff3033f",
+      "fonte": "wsj.com",
+      "data": "2026-12-10",
+      "resumo": "Asian equities markets rose Thursday morning as investors took the Federal Reserve’s interest-rate hike in stride and artificial intelligence-related stocks gained. \n\nWhile rate hikes tend to weigh on stocks, the central bank’s 25-basis-point increase had been widely expected.  Fed officials broadly agreed on the need to raise rates at least twice more next year, but some traders viewed Fed Chairman Kevin Warsh’s postmeeting conference as toning down the hawkishness.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a ...",
       "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-over-two-trillion-202256731.html",
