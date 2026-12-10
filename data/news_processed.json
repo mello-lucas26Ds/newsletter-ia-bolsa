@@ -1,11 +1,151 @@
 {
   "meta": {
     "versao": "1.0",
-    "data": "2026-12-09",
-    "total_noticias": 98,
-    "gerado_em": "2026-12-09T15:54:59.614867"
+    "data": "2026-12-10",
+    "total_noticias": 86,
+    "gerado_em": "2026-12-10T00:36:39.700605"
   },
   "noticias": [
+    {
+      "titulo": "Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a ...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-over-two-trillion-202256731.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-09",
+      "resumo": "Rival AMD (AMD:NASDAQ) trades at 28x forward earnings and chipmaker TSMC (TSM:NYSE) Nvidia's revenue rose 103% to $115. 8 billion.  Analysts expect normalized.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-09",
+      "resumo": "Yahoo Finance\n\n# Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027\n\nUS stocks trimmed losses to close above the flat line on Wednesday as investors digested the Federal Reserve's decision to hike interest rates by 25 basis points and comments from Fed Chairman Kevin Warsh's press conference. \n\nThe Dow Jones Industrial Average (^DJI) was little changed, while the S&P 500 (^GSPC) climbed just above the flat line.  The tech-heavy Nasdaq Composite (^IXIC) rose 0.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-08",
+      "resumo": "# Samsung to acquire Modexus Solutions for $14. 5 billion in AI cooling push\n*   Samsung has agreed to acquire a 100% stake in Modexus Solutions for approximately $14. 5 billion.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Tesla, SpaceX call off merger over disagreements on valuation | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+      "fonte": "techcrunch.com",
+      "data": "2026-12-07",
+      "resumo": "“The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including, among other things, with respect to valuation.  Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved, and the engagements of advisors to the Tesla Special Committee have been terminated,” the filing read. \n\nReports of a merger between the two companies started circulating earlier this year, and gained momentum after xAI merged with SpaceX in February.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-08",
+      "resumo": "Yahoo Finance\n\n# Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus\n\nUS stocks edged higher on Tuesday as investors looked ahead to Wednesday's Federal Reserve interest rate decision, while gains in software stocks offset declines in the chip sector. \n\nThe Dow Jones Industrial Average (^DJI) climbed 0. 6%, while the S&P 500 (^GSPC) rose nearly 0.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "fonte": "techcrunch.com",
+      "data": "2026-12-07",
+      "resumo": "While being grilled by lawmakers last week, Nvidia CEO Jensen Huang memorably explained that a hidden deal between his firm and the Chinese government wasn’t “a secret — it’s a non-public agreement. ”\n\nNow, that non-public agreement is attracting new scrutiny because of its connection to possible export control violations by the US chip designer. \n\nIn 2020, Nvidia wanted to buy Mellanox, an Israeli firm that built ultrafast networking equipment to connect GPU servers under a standard called Infiniband.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse | The 10-Point for Dec. 9 - WSJ",
+      "url": "https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f",
+      "fonte": "wsj.com",
+      "data": "2026-12-09",
+      "resumo": "#### 1.  FROM MY DESK\n\nThe market is masking its AI pain. \n\nOn its surface, the S&P 500 has appeared remarkably resilient in the face of a bruising selloff by some of its largest technology companies—the firms that powered the bull market for much of the last four years.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Chainalysis Buys AI Agent Payments Startup Gen Labs in Reported $100 Million Deal",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/chainalysis-buys-ai-agent-payments-041000246.html?fr=sycsrp_catchall",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-08",
+      "resumo": "CryptoProwl\n\n# Chainalysis Buys AI Agent Payments Startup Gen Labs in Reported $100 Million Deal\n\nBlockchain analytics firm Chainalysis said Monday it has acquired Gen Labs, an Israeli startup developing crypto payment infrastructure for AI agents, in an all-stock deal estimated at approximately $100 million. \n\nThe acquisition expands Chainalysis' presence in one of crypto's fastest-growing sectors.  AI agents are increasingly using stablecoins to independently pay for goods and services without requiring human approval for every transaction, creating new challenges for detecting fraud and illicit payments.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "C3.ai, Inc. (AI) Stock Price, News, Quote & History",
+      "url": "https://finance.yahoo.com/quote/AI",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-09",
+      "resumo": "C3. ai reported $53. 2 million in fiscal second-quarter revenue, down 29% year over year, and withdrew its fiscal 2027 outlook.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports",
+      "url": "https://tech.yahoo.com/ai/articles/nvidia-openai-microsoft-form-consortium-173107793.html",
+      "fonte": "tech.yahoo.com",
+      "data": "2026-12-07",
+      "resumo": "# Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports\nThe Adopt AI International Summit in Paris\n\nDec 7 (Reuters) - Nvidia, Microsoft and OpenAI are forming a consortium ‌to help users exchange data between ‌different artificial intelligence agents, Bloomberg News reported ​on Monday. \n\n• The move comes as tech companies race to build AI agents that can carry out multi-step tasks, ‌but often ⁠work in isolation, with standards such as Anthropic's Model Context ⁠Protocol and Google's Agent2Agent emerging to help bridge them\n\n• The companies have ​issued a ​letter inviting ​others to join, ‌though AI software makers can improve compatibility through an application programming interface without joining, according to the report [. ] • Productivity startup Notion is also part of ‌the group, which is ​committing to expand ​support for ​new and existing standards that ‌let data and context ​be shared ​across agents, the report added\n\n• Nvidia, Microsoft, OpenAI and Notion did not ​immediately respond ‌to Reuters' requests for comment\n\n(Reporting ​by Prathik Jayaprakash in Bengaluru; Editing ​by Jonathan Ananda).",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-8-221103315.html",
@@ -427,20 +567,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html?fr=sycsrp_catchall",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "Yahoo Finance\n\n# Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink\n\nUS stocks were mixed Wednesday as investors reflected on the life and legacy of Berkshire Hathaway (BRK-B, BRK-A) frontman Warren Buffett, who died on Tuesday at age 96, as well as market concerns around AI and a looming Fed rate hike. \n\nThe Dow Jones Industrial Average (^DJI) rose 0. 6% as the S&P 500 (^GSPC) held steady.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
       "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
       "fonte": "finance.yahoo.com",
@@ -460,20 +586,6 @@
       "fonte": "finance.yahoo.com",
       "data": "2026-12-07",
       "resumo": "- Broadcom, the heavyweight: At $34. 9B in expected quarterly revenue, it is the largest tech print of the week.  Investors will likely focus on AI-related demand commentary and guidance, not just the headline beat.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Anthropic’s Rapid $500 Billion Rally Shows Leadership Potential - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/anthropic-s-rapid-500-billion-rally-shows-leadership-potential",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-02",
-      "resumo": "# Anthropic’s Rapid $500 Billion Rally Shows Leadership Potential\n\nAnthropic signage during the company's IPO at the Nasdaq MarketSite in New York on Nov.  19. \n\nPhotographer: John Lamparski/Bloomberg\n\n## Takeaways by Bloomberg AI\n\nAfter a rocky start in the stock market, Wall Street got a sense of Anthropic PBC’s potential for driving scorching gains as the shares soared more than 30% in just three sessions following the US Thanksgiving holiday.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -530,20 +642,6 @@
       "fonte": "finance.yahoo.com",
       "data": "2026-12-06",
       "resumo": "On Friday, the tech-heavy Nasdaq (^IXIC) continued to sell off, sparked by a report on AI lab OpenAI's (OPAI. PVT) revenue growth targets.  Shares of AI chip heavyweight Nvidia (NVDA) also came under pressure following heated congressional hearings involving CEO Jensen Huang this past week.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Blackstone Trust Plans $720M CMBS for Amazon Data Centers",
-      "url": "https://finance.yahoo.com/real-estate/articles/blackstone-trust-plans-720m-cmbs-171825326.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "People with knowledge of the deal told Bloomberg it is early, and terms and timing could change.  Morgan Stanley is running it. \n\n### The Collateral\n\nThe REIT went public in May to buy data centers under long-term hyperscaler leases.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -735,54 +833,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Nasdaq US Technology Hardware a (^NQUSB101020LMT) charts, data and news – Yahoo Finance",
-      "url": "https://uk.finance.yahoo.com/quote/%5ENQUSB101020LMT/community",
-      "fonte": "uk.finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "# Nasdaq US Technology Hardware a (^NQUSB101020LMT) charts, data and news – Yahoo Finance\n\nNasdaq GIDS • USD\n\nRegular market price: 18,993. 42 -305. 62 (-1.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Digital Realty Trust, Inc. (DLR) Stock Price, News, Quote & History - Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DLR",
       "fonte": "finance.yahoo.com",
       "data": "2026-12-04",
       "resumo": "Digital Realty Trust, Inc.  brings companies and data together by delivering the full spectrum of data center, colocation and interconnection solutions.  Platform DIGITAL, the company's global data center platform, provides customers with a secure data meeting place and a proven Pervasive Datacenter Architecture (PDx) solution methodology for powering innovation, from cloud and digital transformation to emerging technologies like artificial intelligence (AI), and efficiently managing Data Gravity challenges.",
       "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Meta Nears Deal to Lease AI Chips From Google-Blackstone Venture - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-02",
-      "resumo": "EXCLUSIVE\n\n# Meta Nears Deal to Lease AI Chips From Google-Blackstone Venture\n\n## Takeaways by Bloomberg AI\n\nMeta Platforms Inc.  is nearing a deal to rent artificial intelligence chips from Crux AI, the computing company backed by Blackstone Inc.  and Google parent Alphabet Inc.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Ambani's Jio takes aim at the US enterprise AI market in $480M venture with Accenture | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
-      "fonte": "techcrunch.com",
-      "data": "2026-12-02",
-      "resumo": "Accenture is the latest U. S.  technology company to partner with Reliance to build AI products.",
-      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"
@@ -825,20 +881,6 @@
       "data": "2026-12-05",
       "resumo": "Our AI stock portfolio is beating the S&P 500 by 118%.  forecast approximately $34. 8 billion in quarterly revenue, including $21.",
       "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "AI Partnership Altering The Investment Case For Palantir Stock (PLTR)?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-partnership-altering-investment-case-191518013.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "Simply Wall St. \n\n# AI Partnership Altering The Investment Case For Palantir Stock (PLTR). \n\n- Palantir Technologies secured a multi-year AI software partnership with pharmaceutical manufacturer F.",
-      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
@@ -917,40 +959,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center",
-      "url": "https://finance.yahoo.com/real-estate/articles/blackstone-plans-720-million-cmbs-003937953.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "Listed in May, Blackstone Digital Infrastructure Trust is a REIT set up to acquire data centers with long-term lease contracts with hyperscalers.  Last month it bought a 75% stake in two joint ventures with Amazon Web Services in a transaction valued at roughly $5 billion.  The portfolio includes 13 newly built data center shells across two campuses in northern Indiana and Mississippi, which Amazon will lease back for an initial 12 years, with options to extend the leases.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "OpenAI's Revenue Shortfall Exposes Major Risk for AI Stocks",
       "url": "https://finance.yahoo.com/technology/ai/articles/openais-revenue-shortfall-exposes-major-162504898.html",
       "fonte": "finance.yahoo.com",
       "data": "2026-12-04",
       "resumo": "If revenue growth remains sluggish, OpenAI could eventually face pressure to reconsider the pace of its infrastructure investments.  The report has already rattled broader technology markets, with Nasdaq-100 futures falling approximately 1. 75% Friday morning.",
       "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/blackstone-plans-720-million-cmbs-for-amazon-leased-data-center",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-02",
-      "resumo": "EXCLUSIVE\n\n# Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center\n\nBlackstone Inc. ’s Digital Infrastructure Trust is planning to raise about $720 million via the commercial mortgage-backed securities market to help finance its acquisition of a majority stake in a portfolio of data centers leased to Amazon. com Inc.",
-      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"
@@ -1141,20 +1155,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "AI debt selloff exposes growing divide in financing its growth - Reuters",
-      "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/",
-      "fonte": "reuters.com",
-      "data": "2026-12-02",
-      "resumo": "\"There are risks throughout the credit ecosystem, but they are more pronounced in some parts relative to others. \"\n\nData centers are deemed riskiest, given their heavy upfront investments in land and equipment and revenue streams from leases due to begin much later, putting individual projects and new-age AI-based cloud firms, or neoclouds, ​that own or build multiple data centers, such as CoreWeave (CRWV. O), in the cross-hairs of bond bears.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027",
       "url": "https://finance.yahoo.com/markets/stocks/articles/super-semiconductor-stock-obliterating-nvidia-103902578.html",
       "fonte": "finance.yahoo.com",
@@ -1183,20 +1183,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Brazil stocks lower at close of trade; Bovespa down 0.93% By Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-093-5062447",
-      "fonte": "investing.com",
-      "data": "2026-12-02",
-      "resumo": "The worst performers of the session were Magazine Luiza SA (BVMF:MGLU3), which fell 9. 80% or 1. 18 points to trade at 10.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Global X Data Center & Digital Infrastructure ETF (DTCR) Stock Price, News, Quote & History - Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DTCR",
       "fonte": "finance.yahoo.com",
@@ -1217,160 +1203,6 @@
       "data": "2026-12-03",
       "resumo": "<. --THE END-->\n\n- Marvell Isn't Just Riding the AI Boom—It's Connecting the Pieces That Matter\n\nMarvell Technology (NASDAQ:MRVL) and Lumentum executives defended their proposed combination at a UBS event, arguing that bringing together Marvell's semiconductor technology and Lumentum's photonics capabilities would position the companies to capture growing demand for artificial intelligence connectivity. \n\nMarvell Chairman and CEO Matt Murphy said the transaction is aimed at opportunities in scale-up and scale-in connectivity, where customers are making technology decisions now.",
       "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "B3 Hoje: Mercado de Ações do Brasil - Investing.com",
-      "url": "https://br.investing.com/equities/brazil",
-      "fonte": "br.investing.com",
-      "data": "2026-12-02",
-      "resumo": "Confira as cotações das ações negociadas na B3 hoje.  Clique nas ações individualmente e fique atualizado com os dados de agora das empresas listadas na B3, a bolsa de valores brasileira.  As ações brasileiras são apresentadas de acordo com os índices que compõem, como Ibovespa, Brasil Amplo, IBrX 50, IBrX 100, Governança Corporativa, Sustentabilidade Empresarial e mais.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Tech firms extend rally but AI trade jolted by remarks on Huang",
-      "url": "https://uk.finance.yahoo.com/news/tech-firms-extend-rally-ai-024809894.html",
-      "fonte": "uk.finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "However, the upbeat mood was clouded after a top Republican lawmaker accused Huang of \"willful blindness\" to national security following the marathon closed-door session. \n\nThe comments from Brian Mast, chairman of the House Foreign Affairs Committee, were echoed by John Moolenaar, the Republican chairman of the House select committee on China when he said Huang had been \"very naive about the Chinese Communist Party\". \n\nThe remarks added a fresh sense of uncertainty about the AI boom among investors and dented already-shaky confidence.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "EY-Parthenon rolls out AI agents for M&A advisory work",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ey-parthenon-rolls-ai-agents-205713221.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "### Dive Insight:\n\nThe announcement comes as AI is playing a growing role in both driving M&A activity and transforming the dealmaking process itself. \n\nEY-Parthenon is not alone among consulting firms deploying AI capabilities in the deal market.  Deloitte launched an AI-enabled platform in September designed to support the deal lifecycle, from strategy and due diligence through integration.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "This Artificial Intelligence (AI) Stock Is the Key to the AI Trade, According to Jim Cramer (Hint: It's Not Nvidia)",
-      "url": "https://finance.yahoo.com/technology/ai/articles/artificial-intelligence-ai-stock-key-103502901.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "While Nvidia is arguably the most direct beneficiary of these investments, rising capital expenditures (capex) are also creating lucrative opportunities for memory chip manufacturers, networking equipment specialists, energy providers, and utilities. \n\nAgainst this backdrop, Nvidia's earnings reports can serve as a proxy for the overall health of the broader AI economy.  Accelerating demand for its graphics processing units (GPUs) reinforces the investment thesis surrounding companies operating throughout the AI infrastructure supply chain.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Does TSMC Have “One of the Best Moats of All Time”? Its Gross Margin Is the Test",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/does-tsmc-one-best-moats-203548437.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "TIKR\n\n# Does TSMC Have “One of the Best Moats of All Time”.  Its Gross Margin Is the Test\n\n## Key Takeaways\n\n- A popular r/ValueInvesting post says TSMC's gross margin rose from 54% in 2023 to 66% even with its costlier Arizona fabs, and TIKR's figures back both numbers. \n- TSMC gets paid whether Nvidia, AMD or a cloud giant's own chip wins, and its 66.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "S&P 500 and Nasdaq Composite Slip as AI Rebound Stalls - WSJ",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-ai-rebound-stalls-cb21804f",
-      "fonte": "wsj.com",
-      "data": "2026-12-02",
-      "resumo": "U. S.  stocks finished mixed as the rebound in artificial-intelligence bets stalled.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-after-a-2-trillion-rebound-as-washington-scrutiny-builds-alphacheck-144328031.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "There's a big rebound at stake.  From the chip sector's closing low on Friday, Nov.  20, through Tuesday's close, Nvidia added about $750 billion in market value.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Infor Financial Group Bets on AI, Veteran Bankers for Global Expansion - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/wall-street-veterans-lean-on-ai-for-canadian-infor-s-global-push",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-02",
-      "resumo": "EXCLUSIVE\n\nBanking\n\n# Wall Street Veterans Lean on AI for Canadian Infor’s Global Push\n\n## Takeaways by Bloomberg AI\n\nInfor Financial Group is working on an international expansion that will see its investment bankers fan out from the Americas to Australia, but don’t expect the Canadian firm to start signing office leases or go on a hiring spree. \n\nThe Toronto-based company is betting that artificial intelligence and a network of veteran financiers will allow it to compete for deals on the cheap.  IFG Global Advisors will start with 12 new partners across Canada, the US, the UK, Israel, the Caribbean and Africa, and is in talks to add more in Europe and Australia.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia (NVDA) Stock Fell Again — and It's Fallen by 34% Over the Past 3 Months. Is It Finally a Bargain?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-stock-fell-again-102902377.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "Truth be told, even after a steep rise over many years, Nvidia's stock wasn't that overvalued three months ago.  It's clearly a lot cheaper now.  Is it a buy.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Tech firms extend rally but AI trade jolted by remarks on Huang",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "The remarks added a fresh sense of uncertainty about the AI boom among investors and dented already-shaky confidence. \n\nAll three main indexes on Wall Street rallied again, led by the Nasdaq's 1. 3 percent jump, as Nvidia and other chip giants including Micron, AMD and Broadcom surged.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Thales Alenia Space, Cisco announce orbit AI partnership",
-      "url": "https://finance.yahoo.com/technology/ai/articles/thales-alenia-space-cisco-announce-063313188.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-02",
-      "resumo": "Dec 2 (Reuters) - Thales Alenia Space, a joint venture of Thales and Leonardo, and US group Cisco have partnered to develop infrastructure for processing.",
-      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"

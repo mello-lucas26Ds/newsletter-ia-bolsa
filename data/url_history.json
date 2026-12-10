@@ -1,36 +1,4 @@
 {
-  "https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html": {
-    "hash": "5d898c0e4e3c8af0207ef3957f3b2105",
-    "visto_em": "2026-12-02"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html": {
-    "hash": "1de0dd61edeb482aeb5fd6885db36775",
-    "visto_em": "2026-12-02"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-watch-200834604.html": {
-    "hash": "03825e6d4267fdb31405150eb927ae35",
-    "visto_em": "2026-12-02"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html": {
-    "hash": "5d21a019feab1083bc478fdc283e4eae",
-    "visto_em": "2026-12-02"
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-01/dealmakers-notch-best-november-since-99-on-tech-mega-m-a": {
-    "hash": "2c84d2d8d2588021fc5b3f2045f99816",
-    "visto_em": "2026-12-02"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/marvell-salesforce-face-major-ai-171142966.html": {
-    "hash": "fb68037d410a97586847dbf364688b6b",
-    "visto_em": "2026-12-02"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/intuit-expands-ai-reach-partnerships-175500954.html": {
-    "hash": "a571dd836ac682bd23b3b60548a49824",
-    "visto_em": "2026-12-02"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/thales-alenia-space-cisco-announce-063313188.html": {
-    "hash": "84dd0ee6aff8d63e68389eb33b7918e0",
-    "visto_em": "2026-12-02"
-  },
   "https://uk.finance.yahoo.com/news/tech-firms-extend-rally-ai-024809894.html": {
     "hash": "ad7f3032490b3f3429d9d49dea3d2742",
     "visto_em": "2026-12-03"
@@ -470,5 +438,45 @@
   "https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/": {
     "hash": "f866015a13406ca9dcfa86e428661e39",
     "visto_em": "2026-12-09"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-over-two-trillion-202256731.html": {
+    "hash": "0905919f6773a11aa9de21c339958817",
+    "visto_em": "2026-12-10"
+  },
+  "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html": {
+    "hash": "d8dad8e627e6b29d31d360294686236f",
+    "visto_em": "2026-12-10"
+  },
+  "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html": {
+    "hash": "4d3d2ea9a830ce972bffc2eb13766c68",
+    "visto_em": "2026-12-10"
+  },
+  "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation": {
+    "hash": "30f68b04daef8aaadda5c4d728a7cac9",
+    "visto_em": "2026-12-10"
+  },
+  "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html": {
+    "hash": "b30d7134974b3ed102740f155cfab4d5",
+    "visto_em": "2026-12-10"
+  },
+  "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up": {
+    "hash": "7ef210ecd0bd92ab7ab999f05f8bc3c1",
+    "visto_em": "2026-12-10"
+  },
+  "https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f": {
+    "hash": "8e30fedd699c661cd02ba5f809e01d31",
+    "visto_em": "2026-12-10"
+  },
+  "https://finance.yahoo.com/markets/crypto/articles/chainalysis-buys-ai-agent-payments-041000246.html?fr=sycsrp_catchall": {
+    "hash": "f4e47902f44aaa8ea3839b42bb1565c3",
+    "visto_em": "2026-12-10"
+  },
+  "https://finance.yahoo.com/quote/AI": {
+    "hash": "ccce391294f6284fe23088d470e7bd79",
+    "visto_em": "2026-12-10"
+  },
+  "https://tech.yahoo.com/ai/articles/nvidia-openai-microsoft-form-consortium-173107793.html": {
+    "hash": "baf79aa34cad4e68221a25d59ce9accd",
+    "visto_em": "2026-12-10"
   }
 }

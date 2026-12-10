@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "versao": "1.0",
+    "data": "2026-12-10",
+    "total_noticias": 10,
+    "gerado_em": "2026-12-10T00:36:39.698867"
+  },
+  "noticias": [
+    {
+      "titulo": "Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a ...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-over-two-trillion-202256731.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-09",
+      "resumo": "Rival AMD (AMD:NASDAQ) trades at 28x forward earnings and chipmaker TSMC (TSM:NYSE) Nvidia's revenue rose 103% to $115. 8 billion.  Analysts expect normalized.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-09",
+      "resumo": "Yahoo Finance\n\n# Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027\n\nUS stocks trimmed losses to close above the flat line on Wednesday as investors digested the Federal Reserve's decision to hike interest rates by 25 basis points and comments from Fed Chairman Kevin Warsh's press conference. \n\nThe Dow Jones Industrial Average (^DJI) was little changed, while the S&P 500 (^GSPC) climbed just above the flat line.  The tech-heavy Nasdaq Composite (^IXIC) rose 0.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-08",
+      "resumo": "# Samsung to acquire Modexus Solutions for $14. 5 billion in AI cooling push\n*   Samsung has agreed to acquire a 100% stake in Modexus Solutions for approximately $14. 5 billion.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Tesla, SpaceX call off merger over disagreements on valuation | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+      "fonte": "techcrunch.com",
+      "data": "2026-12-07",
+      "resumo": "“The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including, among other things, with respect to valuation.  Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved, and the engagements of advisors to the Tesla Special Committee have been terminated,” the filing read. \n\nReports of a merger between the two companies started circulating earlier this year, and gained momentum after xAI merged with SpaceX in February.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-08",
+      "resumo": "Yahoo Finance\n\n# Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus\n\nUS stocks edged higher on Tuesday as investors looked ahead to Wednesday's Federal Reserve interest rate decision, while gains in software stocks offset declines in the chip sector. \n\nThe Dow Jones Industrial Average (^DJI) climbed 0. 6%, while the S&P 500 (^GSPC) rose nearly 0.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "fonte": "techcrunch.com",
+      "data": "2026-12-07",
+      "resumo": "While being grilled by lawmakers last week, Nvidia CEO Jensen Huang memorably explained that a hidden deal between his firm and the Chinese government wasn’t “a secret — it’s a non-public agreement. ”\n\nNow, that non-public agreement is attracting new scrutiny because of its connection to possible export control violations by the US chip designer. \n\nIn 2020, Nvidia wanted to buy Mellanox, an Israeli firm that built ultrafast networking equipment to connect GPU servers under a standard called Infiniband.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse | The 10-Point for Dec. 9 - WSJ",
+      "url": "https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f",
+      "fonte": "wsj.com",
+      "data": "2026-12-09",
+      "resumo": "#### 1.  FROM MY DESK\n\nThe market is masking its AI pain. \n\nOn its surface, the S&P 500 has appeared remarkably resilient in the face of a bruising selloff by some of its largest technology companies—the firms that powered the bull market for much of the last four years.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Chainalysis Buys AI Agent Payments Startup Gen Labs in Reported $100 Million Deal",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/chainalysis-buys-ai-agent-payments-041000246.html?fr=sycsrp_catchall",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-08",
+      "resumo": "CryptoProwl\n\n# Chainalysis Buys AI Agent Payments Startup Gen Labs in Reported $100 Million Deal\n\nBlockchain analytics firm Chainalysis said Monday it has acquired Gen Labs, an Israeli startup developing crypto payment infrastructure for AI agents, in an all-stock deal estimated at approximately $100 million. \n\nThe acquisition expands Chainalysis' presence in one of crypto's fastest-growing sectors.  AI agents are increasingly using stablecoins to independently pay for goods and services without requiring human approval for every transaction, creating new challenges for detecting fraud and illicit payments.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "C3.ai, Inc. (AI) Stock Price, News, Quote & History",
+      "url": "https://finance.yahoo.com/quote/AI",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-09",
+      "resumo": "C3. ai reported $53. 2 million in fiscal second-quarter revenue, down 29% year over year, and withdrew its fiscal 2027 outlook.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports",
+      "url": "https://tech.yahoo.com/ai/articles/nvidia-openai-microsoft-form-consortium-173107793.html",
+      "fonte": "tech.yahoo.com",
+      "data": "2026-12-07",
+      "resumo": "# Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports\nThe Adopt AI International Summit in Paris\n\nDec 7 (Reuters) - Nvidia, Microsoft and OpenAI are forming a consortium ‌to help users exchange data between ‌different artificial intelligence agents, Bloomberg News reported ​on Monday. \n\n• The move comes as tech companies race to build AI agents that can carry out multi-step tasks, ‌but often ⁠work in isolation, with standards such as Anthropic's Model Context ⁠Protocol and Google's Agent2Agent emerging to help bridge them\n\n• The companies have ​issued a ​letter inviting ​others to join, ‌though AI software makers can improve compatibility through an application programming interface without joining, according to the report [. ] • Productivity startup Notion is also part of ‌the group, which is ​committing to expand ​support for ​new and existing standards that ‌let data and context ​be shared ​across agents, the report added\n\n• Nvidia, Microsoft, OpenAI and Notion did not ​immediately respond ‌to Reuters' requests for comment\n\n(Reporting ​by Prathik Jayaprakash in Bengaluru; Editing ​by Jonathan Ananda).",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    }
+  ]
+}
