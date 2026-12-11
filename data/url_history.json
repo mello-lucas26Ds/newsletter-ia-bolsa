@@ -1,64 +1,4 @@
 {
-  "https://uk.finance.yahoo.com/news/tech-firms-extend-rally-ai-024809894.html": {
-    "hash": "ad7f3032490b3f3429d9d49dea3d2742",
-    "visto_em": "2026-12-03"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/ey-parthenon-rolls-ai-agents-205713221.html": {
-    "hash": "6677c4744c73967f4019cef119728859",
-    "visto_em": "2026-12-03"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/artificial-intelligence-ai-stock-key-103502901.html": {
-    "hash": "9cfb592d4a1ecdd5edaf2b0ab50bbf53",
-    "visto_em": "2026-12-03"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/nvidia-vs-taiwan-semiconductor-better-205001974.html": {
-    "hash": "2c1297cc0541a980498e2c43f5a6dc4c",
-    "visto_em": "2026-12-03"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/does-tsmc-one-best-moats-203548437.html": {
-    "hash": "936fb91d47fae96e6fe92ea495539914",
-    "visto_em": "2026-12-03"
-  },
-  "https://finance.yahoo.com/technology/article/4-years-after-chatgpt-deutsche-bank-sees-warning-signs-for-ai-stocks-223023178.html": {
-    "hash": "e5f39fdab1d97d2d17bb0beb177e2392",
-    "visto_em": "2026-12-03"
-  },
-  "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-ai-rebound-stalls-cb21804f": {
-    "hash": "2d93db4958e46f9945619bc29daff277",
-    "visto_em": "2026-12-03"
-  },
-  "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-after-a-2-trillion-rebound-as-washington-scrutiny-builds-alphacheck-144328031.html": {
-    "hash": "1cbc44a646b27bfb2399c48e8da1148a",
-    "visto_em": "2026-12-03"
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-02/wall-street-veterans-lean-on-ai-for-canadian-infor-s-global-push": {
-    "hash": "b3a3536649a9b10581d40b827560350b",
-    "visto_em": "2026-12-03"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-stock-fell-again-102902377.html": {
-    "hash": "bf30c36b0ec7af496841932d0cbdd01a",
-    "visto_em": "2026-12-03"
-  },
-  "https://finance.yahoo.com/quote/DTCR": {
-    "hash": "53a1bdaae9389aa097cdeac98b47d45a",
-    "visto_em": "2026-12-03"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/marvell-technology-defends-lumentum-deal-011257423.html": {
-    "hash": "4025de8f878c0af646572772aa79c8fc",
-    "visto_em": "2026-12-03"
-  },
-  "https://seekingalpha.com/symbol/TSM": {
-    "hash": "2d652732c403d489562bf17ec87f1d7e",
-    "visto_em": "2026-12-03"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/prediction-end-rally-driven-3-132502276.html": {
-    "hash": "38e6473f1443cce6de73c7e648d0e183",
-    "visto_em": "2026-12-03"
-  },
-  "https://br.investing.com/equities/brazil": {
-    "hash": "a4c2b0f653961d162e68606b54f5434a",
-    "visto_em": "2026-12-03"
-  },
   "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html": {
     "hash": "a445b607732f488342e3b290b9fd1bcf",
     "visto_em": "2026-12-04"
@@ -518,5 +458,45 @@
   "https://www.wsj.com/finance/stocks/asian-stock-markets-rise-post-fed-as-ai-gains-cff3033f": {
     "hash": "5d2b47687f6833b37ae4e2e7a2719a3d",
     "visto_em": "2026-12-10"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/c3-ai-ai-q2-earnings-133003710.html": {
+    "hash": "59f1fd698c38a0ca4fabce0ee4c9df60",
+    "visto_em": "2026-12-11"
+  },
+  "https://www.investing.com/news/transcripts/marvell-at-barclays-tech-conference-merger-bets-on-ai-optics-93CH-5077068": {
+    "hash": "b019cc1b3995c0004294ff983c214c42",
+    "visto_em": "2026-12-11"
+  },
+  "https://ca.finance.yahoo.com/news/crwv-nbis-iren-compared-scale-135259590.html": {
+    "hash": "e5d900f5f08854ed55bcaf0617cbf59a",
+    "visto_em": "2026-12-11"
+  },
+  "https://www.investing.com/news/transcripts/workday-at-barclays-tech-conference-ai-push-reshapes-growth-model-93CH-5080046": {
+    "hash": "516fb887b108981b07057f618a7627b5",
+    "visto_em": "2026-12-11"
+  },
+  "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html": {
+    "hash": "5c7270717519091cfbe7128df053ae6b",
+    "visto_em": "2026-12-11"
+  },
+  "https://www.reuters.com/business/aerospace-defense/us-defense-tech-boom-heads-shakeout-startups-fight-pentagon-dollars-2026-12-07": {
+    "hash": "4037e93e02d3707931256c5fbfcc0b3e",
+    "visto_em": "2026-12-11"
+  },
+  "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html": {
+    "hash": "29eb6880e860ac4b0af4d50747891809",
+    "visto_em": "2026-12-11"
+  },
+  "https://www.benzinga.com/markets/tech/26/12/64026441/whats-going-on-with-nvidia-stock-thursday-7": {
+    "hash": "1fa9378a6e004f1183cc155b816a143c",
+    "visto_em": "2026-12-11"
+  },
+  "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-009-5077313": {
+    "hash": "42117ac40e4f6ff3d231e76be4ee6380",
+    "visto_em": "2026-12-11"
+  },
+  "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html": {
+    "hash": "93cc23ba97dd0552ccf6bb56d11ee9f1",
+    "visto_em": "2026-12-11"
   }
 }
