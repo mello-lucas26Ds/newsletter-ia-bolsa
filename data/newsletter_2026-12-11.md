@@ -1,160 +1,164 @@
 # Newsletter IA Bolsa — 2026-12-11
 
-**Gerado em:** 11/12/2026 03:02
+**Gerado em:** 11/12/2026 18:58
 **Total:** 10 noticias
 **Fonte dos dados:** Tavily API + Groq AI
 
 ---
 
-## 1. C3.ai (AI) Q2 Earnings: How Key Metrics Compare to Wall Street Estimates
-
-**Fonte:** finance.yahoo.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-# C3. ai (AI) Q2 Earnings: How Key Metrics Compare to Wall Street Estimates
-C3. ai, Inc.
-
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/c3-ai-ai-q2-earnings-133003710.html)
-
----
-
-## 2. Marvell at Barclays tech conference: merger bets on ai optics By Investing.com
-
-**Fonte:** investing.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-On Wednesday, 09 December 2026, Marvell Technology (MRVL) used the Barclays 24th Annual Global Technology Conference to defend its newly announced merger with Lumentum and to argue that demand tied to artificial intelligence infrastructure still has room to run.  Executives said the deal gives the combined company a broader role in optical and semiconductor systems, even as they acknowledged investor worries about the durability of AI spending and the recent slide in market sentiment.  [.
-
-[Ler noticia completa](https://www.investing.com/news/transcripts/marvell-at-barclays-tech-conference-merger-bets-on-ai-optics-93CH-5077068)
-
----
-
-## 3. CRWV, NBIS and IREN compared: scale, margins and risk across three AI infrastructure plays
-
-**Fonte:** ca.finance.yahoo.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-# CRWV, NBIS and IREN compared: scale, margins and risk across three AI infrastructure plays
-Investing. com -- The trio looks similar on the surface, but the risk engines differ:
-- CoreWeave Inc (CRWV) is the
-scale-and-debt story. 
-- Nebius Group NV (NBIS) has the
-strongest current margins, but the richest valuation.
-
-[Ler noticia completa](https://ca.finance.yahoo.com/news/crwv-nbis-iren-compared-scale-135259590.html)
-
----
-
-## 4. Workday at Barclays tech conference: AI push reshapes growth model By Investing.com
-
-**Fonte:** investing.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-# AI strategy and monetization
-He said the shift from traditional licensing to Flex Credits is a major change for the company and for customers.  Workday is still building the internal sales and customer-success skills needed for that model, he said. 
-
-Bhusri also said Workday’s Data Cloud is the fastest-selling new product the company has launched in a long time, even though it has been in the market for only one quarter.
-
-[Ler noticia completa](https://www.investing.com/news/transcripts/workday-at-barclays-tech-conference-ai-push-reshapes-growth-model-93CH-5080046)
-
----
-
-## 5. TSMC’s November sales jump as AI chip demand stays strong - CNBC
+## 1. Nasdaq rallies 1%, but stocks still head for losing week after brutal sell-off: Live updates
 
 **Fonte:** cnbc.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-In this article
+# Nasdaq rallies 1%, but stocks still head for losing week after brutal sell-off: Live updates
+The tech-heavy index was up 1. 2%, while the S&P 500 added 0. 7%.
 
-Taiwan Semiconductor Manufacturing Co.  on Thursday reported November revenue of 561. 91 billion New Taiwan dollars ($17 billion), up 63.
-
-[Ler noticia completa](https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html)
-
----
-
-## 6. US defense tech boom heads for shakeout as startups fight ...
-
-**Fonte:** reuters.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-Shield AI agreed in November to acquire radar manufacturer Echodyne in a deal valued at up to $5. 3 billion..
-
-[Ler noticia completa](https://www.reuters.com/business/aerospace-defense/us-defense-tech-boom-heads-shakeout-startups-fight-pentagon-dollars-2026-12-07)
+[Ler noticia completa](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html)
 
 ---
 
-## 7. Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns
+## 2. Financial Stocks Bet on AI: Can it Drive Profitability in 2027?
 
 **Fonte:** finance.yahoo.com  
-**Sentimento:** 🔴 BEARISH  
+**Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-Yahoo Finance
+# Financial Stocks Bet on AI: Can it Drive Profitability in 2027. 
+## Stock to Consider
+Management acknowledged during the third-quarter 2026 earnings call that AI-related computing costs could offset some productivity gains.  Nevertheless, while ongoing technology investments may restrain near-term margin expansion, JPMorgan's scale and diversified operations offer ample scope to absorb rising business volumes without a corresponding increase in expenses.
 
-# Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns
-
-US stocks tanked on Thursday as investors weighed sticky inflation and the latest jitters surrounding the artificial intelligence boom. 
-
-The Dow Jones Industrial Average (^DJI) dropped by 3. 1%, or over 1,500 points, while the S&P 500 (^GSPC) declined 2.
-
-[Ler noticia completa](https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html)
+[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/financial-stocks-bet-ai-drive-151000052.html)
 
 ---
 
-## 8. What's Going On With NVIDIA Stock Thursday? - Benzinga
+## 3. TSMC Just Delivered Welcome News for Nvidia Stock Investors
 
-**Fonte:** benzinga.com  
-**Sentimento:** ⚪ NEUTRAL  
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-$91. 21-2. 37%
+Oops, something went wrong
 
-NVDANVIDIA Corp
+Crypto
+AI
 
-$132.
+### U. S.  markets close in 2h 2m
 
-[Ler noticia completa](https://www.benzinga.com/markets/tech/26/12/64026441/whats-going-on-with-nvidia-stock-thursday-7)
+GuruFocus.
+
+[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/tsmc-just-delivered-welcome-news-164346265.html)
 
 ---
 
-## 9. Brazil stocks higher at close of trade; Bovespa up 0.09% By Investing.com
+## 4. Up to +55% upside: Ahead of earnings next week, these AI-picks are growing fast By Investing.com
 
 **Fonte:** investing.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-Investing. com – Brazil stocks were higher after the close on Wednesday, as gains in the Real Estate, Consumption and Public Utilities sectors led shares higher. 
+However, heavy data-center capital expenditures ($28 billion in Q1 alone, driving -$5 billion in free cash flow) alongside November’s broader AI sector selloff, the cancellation of a $7 billion Tencent chip-leasing deal, and concentration concerns around major AI customers have pushed the stock down 24. 6% over the past month.  Yet despite the pullback, Wall Street remains overwhelmingly constructive—with Guggenheim reiterating a Buy and a $400 target on December 10, and Citi maintaining a $270 target.
 
-At the close in Sao Paulo, the Bovespa added 0.
-
-[Ler noticia completa](https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-009-5077313)
+[Ler noticia completa](https://www.investing.com/news/stock-market-news/up-to-548-upside-these-aipicks-are-growing-fast-ahead-of-earnings-next-week-5081398)
 
 ---
 
-## 10. Nvidia files delayed 10-Q report after missing last week’s deadline - CNBC
+## 5. Stock Market Midday, Dec. 11: Tech Shares Show Signs of ...
 
-**Fonte:** cnbc.com  
+**Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Meta Platforms (NASDAQ:META) jumped 5. 56% this morning following institutional endorsements of its AI products.  Micron Technology (NASDAQ:MU) climbed over 7%.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-11-174129034.html)
+
+---
+
+## 6. Robo.ai's Neurovia AI Signs Strategic Partnership with Cross Point Targeting a US$90 Million Commercial Opportunity in the UAE
+
+**Fonte:** finance.yahoo.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-Nvidia typically publishes its quarterly filing alongside its earnings and showed revenue more than doubling on a year-over-year basis.  But this year, Nvidia's earnings were on November 17, days after its CEO Jensen Huang had resigned following news that he'd had an affair with a subordinate and a woman who worked for an Nvidia customer that is alleged to have smuggled chips to China.  Nvidia said at the time it planned to file the report "in the coming weeks.
+# Robo. ai's Neurovia AI Signs Strategic Partnership with Cross Point Targeting a US$90 Million Commercial Opportunity in the UAE
 
-[Ler noticia completa](https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html)
+Agreement at GITEX GLOBAL 2026 aims to accelerate adoption of NeuroStream across large-scale surveillance and critical infrastructure networks. 
+
+DUBAI, UAE, Dec.
+
+[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/robo-ais-neurovia-ai-signs-131900280.html)
+
+---
+
+## 7. Palantir Technologies Showcases New AI Partnerships and Real-World Uses at Conference
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# Palantir Technologies Showcases New AI Partnerships and Real-World Uses at Conference
+## Key Points
+- Interested in Palantir Technologies Inc.  Here are five stocks we like better. 
+- Palantir expanded its AI partnerships with Thinking Machines Lab models now available on AIP, and customers can post-train models using their own data while retaining control of model weights and training workflows.
+
+[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/palantir-technologies-showcases-ai-partnerships-031207622.html)
+
+---
+
+## 8. NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance
+
+**Fonte:** au.finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance
+## Earnings
+| Date | Actual | Estimate | Fiscal quarter | Calendar quarter | Difference | Surprise pct | Period end date | Reported date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 4Q2025 | 1. 62 | 1. 54 | 4Q2026 | 4Q2025 | 0.
+
+[Ler noticia completa](https://au.finance.yahoo.com/quote/NVDA)
+
+---
+
+## 9. Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# Not Nvidia.  Not Broadcom.  This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.
+
+[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-artificial-222002792.html)
+
+---
+
+## 10. TSMC: What A 50% Nvidia Cut Would Really Do To The Stock (NYSE:TSM) | Seeking Alpha
+
+**Fonte:** seekingalpha.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Taiwan Semiconductor Manufacturing Company (TSMC) headquarters in Silicon Valley
+
+Sundry Photography/iStock Editorial via Getty Images
+
+Back in early November, I argued that Taiwan Semiconductor Manufacturing Company Limited, aka TSMC (TSM), was too cheap for what was coming. 
+
+But so far, the stock has moved the other way, and as far.
+
+[Ler noticia completa](https://seekingalpha.com/article/4976698-tsmc-what-a-50-percent-nvidia-cut-would-really-do-to-the-stock)
 
 ---
