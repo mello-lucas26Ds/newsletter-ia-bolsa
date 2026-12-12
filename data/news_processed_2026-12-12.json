@@ -3,29 +3,15 @@
     "versao": "1.0",
     "data": "2026-12-12",
     "total_noticias": 10,
-    "gerado_em": "2026-12-12T03:02:42.281396"
+    "gerado_em": "2026-12-12T17:42:13.437751"
   },
   "noticias": [
     {
-      "titulo": "This week’s earnings: AI infrastructure wins while consumer and software guidance disappoints",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/week-earnings-ai-infrastructure-wins-210615811.html",
+      "titulo": "The AI Race Is Creating Three Very Different Opportunities for Nvidia, TSMC, and Micron",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-race-creating-three-very-164756410.html",
       "fonte": "finance.yahoo.com",
       "data": "2026-12-11",
-      "resumo": "# This week’s earnings: AI infrastructure wins while consumer and software guidance disappoints\nInvesting. com\n\n4 min read\n* SNPS -1. 94%\n* AVGO +8.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "NVIDIA (NVDA) Stock Price, Quote, News & History | Benzinga",
-      "url": "https://www.benzinga.com/quote/NVDA",
-      "fonte": "benzinga.com",
-      "data": "2026-12-08",
-      "resumo": "Other companies in NVIDIA’s space includes: Taiwan Semiconductor Manufacturing Co Ltd (NYSE:TSM), Broadcom Inc (NASDAQ:AVGO), SK hynix Inc (NASDAQ:SKHY), Micron Technology Inc (NASDAQ:MU) and Advanced Micro Devices Inc (NASDAQ:AMD). \n\nNVIDIA has a consensus price target of $241. 22.",
+      "resumo": "# The AI Race Is Creating Three Very Different Opportunities for Nvidia, TSMC, and Micron\n## Quick Read\n- NVIDIA has fallen 33% this year despite 103% revenue growth, trading at just 8x fiscal 2028 earnings, so $200 would need only a 12x multiple. \n- Micron's revenue jumped 379% with an 87% gross margin, and over 75% of fiscal 2027 shipments are already committed. \n- TSMC expects to more than double 2nm capacity in 2027, and $450 would value the stock at 19x earnings, below the market average.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -35,54 +21,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Which AI data center stocks are best positioned to outperform into 2027?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-data-center-stocks-best-141852478.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-11",
-      "resumo": "# Which AI data center stocks are best positioned to outperform into 2027. \nInvesting. com -- Data center names are mixed after a rough stretch.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "TSMC Just Delivered Welcome News for Nvidia Stock Investors",
-      "url": "https://uk.finance.yahoo.com/news/tsmc-just-delivered-welcome-news-164346265.html",
-      "fonte": "uk.finance.yahoo.com",
-      "data": "2026-12-11",
-      "resumo": "Something went wrong\n\n### UK markets closed\n\nGuruFocus. com\n\n# TSMC Just Delivered Welcome News for Nvidia Stock Investors\n\nThis article first appeared on GuruFocus. \n\nTaiwan Semiconductor Manufacturing (NYSE:TSM) just delivered a reassuring signal for AI stock investors worried that the infrastructure spending boom could be losing momentum.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment - WSJ",
-      "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-slide-as-ai-worries-hawkish-fed-drag-on-sentiment-f81f817b",
-      "fonte": "wsj.com",
-      "data": "2026-12-10",
-      "resumo": "ET\n\nNasdaq futures led declines for U. S.  indexes as investors digested competing signals around the health of the artificial-intelligence trade and the Federal Reserve’s hawkish tilt.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nasdaq 100 Futures Fall as Nscale’s Cash Crunch Hits Sentiment - Bloomberg.com",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
+      "titulo": "Nvidia’s Hugging Face Deal Is Looking Increasingly Awkward - Bloomberg",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-11/nvidia-s-hugging-face-deal-is-looking-increasingly-awkward",
       "fonte": "bloomberg.com",
-      "data": "2026-12-10",
-      "resumo": "# Nasdaq 100 Futures Slide as Nscale’s Cash Crunch Hits Sentiment\n\n## Takeaways by Bloomberg AI\n\nUS stock futures tumbled on renewed jitters around the outlook for artificial intelligence after Nscale Plc’s decision to pause construction on a crucial data center project that will support Anthropic PBC. \n\nContracts on the technology-heavy Nasdaq 100 slid 1. 3% by 3:35 a.",
-      "sentimento": "bearish",
+      "data": "2026-12-11",
+      "resumo": ", Columnist\n\n# Nvidia’s Hugging Face Deal Is Looking Increasingly Awkward\n\nThe Jensen Huang affair scandal is complicating a deal. \n\nPhotographer: Jim Watson/AFP/Getty Images\n\n## Takeaways by Bloomberg AI\n\nHaving found himself accused of failing to prevent China from getting ahold of the best American technology, for his next trick, Nvidia Corp.  Chief Executive Officer Jensen Huang wants to become the leading global distributor of Chinese-made AI.",
+      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"
@@ -91,12 +35,26 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Nvidia Sinks 7% on Delayed 10-Q as Filing Faults Management’s “Tone at the Top”",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html?fr=sycsrp_catchall",
+      "titulo": "Blackstone Digital Infrastructure Trust Inc, BXDC:NYQ profile ...",
+      "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=BXDC%3ANYQ",
+      "fonte": "markets.ft.com",
+      "data": "2026-12-09",
+      "resumo": "About the company Blackstone Digital Infrastructure Trust Inc.  is focused on acquiring and owning mission-critical data center assets.  The Company intends to qualify as a real estate investment trust (REIT).",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Global X Data Center & Digital Infrastructure ETF (DTCR)",
+      "url": "https://finance.yahoo.com/quote/DTCR",
       "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "# Nvidia Sinks 7% on Delayed 10-Q as Filing Faults Management’s “Tone at the Top”\n## Key Takeaways\n- Nvidia fell 7% after missing its 10-Q deadline and disclosing a material weakness in its internal controls. \n- The filing faults management's \"tone at the top,\" but Nvidia says its past results stand. \n- AMD fell about as much on AI-spending worries, though the accounting problem is Nvidia's alone.",
-      "sentimento": "bullish",
+      "data": "2026-12-11",
+      "resumo": "DTCR had $1. 6 billion in assets and a 1. 06% distribution yield as of December 12.",
+      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"
@@ -105,11 +63,25 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "U.S. stock futures dip on AI funding fears; CPI data awaited - Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878",
-      "fonte": "investing.com",
+      "titulo": "Digital Core REIT, DCRU:SES profile - FT.com",
+      "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=DCRU%3ASES",
+      "fonte": "markets.ft.com",
+      "data": "2026-12-11",
+      "resumo": "Digital Core REIT is a Singapore-based pure-play data center real estate investment Trust (REIT).  Its geographical segments include North America, EMEA, and APAC.  The Company owns and operates a global data center portfolio.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Toppoint Holdings Shares Surge Overnight on $40 Million AI Acquisition - Toppoint Holdings (AMEX:TOPP) - Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64022560/toppoint-holdings-shares-surge-ai-acquisition",
+      "fonte": "benzinga.com",
       "data": "2026-12-10",
-      "resumo": "7,258. 07\n\n▲+0. 99(+0.",
+      "resumo": "Toppoint Holdings Inc.  (NYSE:TOPP) shares jumped 79. 57% to $0.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -119,11 +91,25 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "More inflation data, AI earnings next week as hopes of a year-end rally dim - CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
+      "titulo": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-08",
+      "resumo": "AI\n\n# Samsung to Buy Modexus for $14. 5 Billion in Data Center Push\n\n## Takeaways by Bloomberg AI\n\nSamsung Electronics Co.  has agreed to acquire cooling-systems maker Modexus Solutions Inc.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift? - CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
       "fonte": "cnbc.com",
       "data": "2026-12-11",
-      "resumo": "Micron also remains a favorite among analysts.  This week, Citi analyst Atif Malik cut his price target on the stock to $1,000 from $1,300 as investors become less willing to buy in spite of strong earnings.  He did maintain his buy rating, as contractual pricing protects the memory maker's earnings even as spot prices for DRAM and NAND weaken.",
+      "resumo": "Market strategists haven't turned their back completely on the AI growth proposition, but they're broadening their focus.  \"As was the case last year, we see greater opportunity in reasonably value-oriented companies (the AI adopters) than in the AI producers,\" Vanguard wrote in a summary of its 2027 economic and market outlook. \n\nDe Longis recommends rebalancing towards low-volatility stocks and dividend-growing stocks.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -133,12 +119,26 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Blue Owl Said to Shelve $25 Billion Sale of Stack Data Centers",
-      "url": "https://finance.yahoo.com/technology/articles/blue-owl-said-shelve-25-090941699.html",
+      "titulo": "Nscale and Anyscale call off $1.65bn acquisition deal",
+      "url": "https://finance.yahoo.com/news/nscale-anyscale-call-off-1-132657917.html?fr=sycsrp_catchall",
       "fonte": "finance.yahoo.com",
       "data": "2026-12-10",
-      "resumo": "# Blue Owl Said to Shelve $25 Billion Sale of Stack Data Centers\n(Bloomberg) -- Blue Owl Capital Inc.  is shelving a planned sale of Stack Infrastructure Inc. 's Asia Pacific data centers, a deal that was set to fetch a price tag of $20 billion to $25 billion including debt, people with knowledge of the matter said.",
+      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets closed\n\nVerdict\n\n# Nscale and Anyscale call off $1.",
       "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "IREN Stock Extends Downtrend as AI Data Center Financing Concerns Mount: What’s Happening? - IREN (NASDAQ - Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64088456/iren-stock-extends-downtrend-as-ai-data-center-financing-concerns-mount-whats-happening",
+      "fonte": "benzinga.com",
+      "data": "2026-12-11",
+      "resumo": "The weakness reflects broader investor concerns about the cost and financial sustainability of large-scale AI infrastructure projects, with specialized cloud providers facing questions about funding availability, borrowing costs and execution timelines. \n\n## AI Infrastructure Financing Concerns Weigh On IREN\n\nThe latest pressure follows reports that Nvidia-backed Nscale temporarily paused construction at its West Virginia data-center campus because financing had not yet been secured. \n\nNvidia also warned that some specialized AI cloud providers could face financing constraints and project delays.",
+      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
