@@ -1,11 +1,137 @@
 {
   "meta": {
     "versao": "1.0",
-    "data": "2026-12-12",
-    "total_noticias": 104,
-    "gerado_em": "2026-12-12T17:42:13.439732"
+    "data": "2026-12-13",
+    "total_noticias": 107,
+    "gerado_em": "2026-12-13T01:49:16.109346"
   },
   "noticias": [
+    {
+      "titulo": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/2-no-brainer-ai-stocks-110502926.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-12",
+      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets closed\n\nMotley Fool\n\n# 2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027\n\nArtificial intelligence (AI) has been the major stock market story for several years, and this has continued into 2026.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC just sent a loud message about AI chip demand",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-just-sent-loud-message-171700109.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-11",
+      "resumo": "# TSMC just sent a loud message about AI chip demand\nTaiwan Semiconductor Manufacturing Co.  (TSM) manufactures the processors that Nvidia, Apple, AMD, and Broadcom design and sell.  That makes its monthly sales report an early read on AI spending.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-enter-nasdaq-100-coreweave-014333648.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-12",
+      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets closed\n\nBloomberg\n\n# Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle\n\n(Bloomberg) -- Anthropic PBC and four other companies are set to join the Nasdaq 100 during the index's annual reconstitution, the benchmark's overseer said Friday.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Revenue Cools in November, Still Up 64% on Year",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-revenue-cools-november-still-145906051.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-10",
+      "resumo": "# TSMC Revenue Cools in November, Still Up 64% on Year\nThis article first appeared on GuruFocus. \n\nTaiwan Semiconductor Manufacturing Co.  (NYSE:TSM) slipped 1.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing - CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-11",
+      "resumo": "That site is part of more than $100 billion in potential contract value Nscale has inked.  But that future income is looking less certain amid recent troubles at the company and wider market uncertainty. \n\nNeoclouds have been swept up in an AI selloff in recent months, as investors fret about high interest rates and the sustainability of spending on the technology.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Brazil stocks lower at close of trade; Bovespa down 0.12% By Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-012-5082602",
+      "fonte": "investing.com",
+      "data": "2026-12-11",
+      "resumo": "Investing. com – Brazil stocks were lower after the close on Friday, as losses in the Basic Materials, Telecoms and Industrials sectors led shares lower. \n\nAt the close in Sao Paulo, the Bovespa lost 0.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "CCTV Script 11/12/26 - CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/cctv-script-111226.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-11",
+      "resumo": "Industry insiders noted in interviews with CNBC that current financing pressures in the AI sector are not spreading indiscriminately across the board, but are instead concentrated among emerging cloud computing providers with lower credit ratings.  Beyond Federal Reserve rate hikes driving up borrowing costs and making investors more selective toward high risk projects, markets have also begun reassessing the profitability outlook for compute ventures.  As compute supply gradually comes online and leasing market dynamics evolve, some compute rental rates have started to pull back.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Friday, December 11, 2026: Cramer says this is the best builder to meet data center demand - CNBC",
+      "url": "https://www.cnbc.com/investingclub/video/2026/12/11/friday-december-11-2026-cramer-says-this-is-the-best-builder-to-meet-data-center-demand.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-11",
+      "resumo": "Friday, December 11, 2026: Cramer says this is the best builder to meet data center demand\n\nGo behind the scenes with Jim Cramer and Jeff Marks of the CNBC Investing Club as they talk candidly about the market's biggest headlines, analyst calls and holdings in the Charitable Trust—and see up close how they decide when, and if, to take action on stocks..",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "The sell-off in these stocks may have gone too far after market’s steep pullback - CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-12",
+      "resumo": "The S & P 500 has just posted a negative week , but some stocks with the worst weekly performances may be showing signs that the selling is overdone.  Equities broadly declined on Monday, led by tech stocks , after Tesla and SpaceX called off merger talks .  Then, equities tumbled on Thursday , fueled by concerns about financing the artificial intelligence build-out, after the Federal Reserve hiked rates the day before and privately-owned Nscale paused development of a West Virginia data center campus in order to secure proper funding for the project.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "The AI Race Is Creating Three Very Different Opportunities for Nvidia, TSMC, and Micron",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ai-race-creating-three-very-164756410.html",
@@ -861,20 +987,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Digital Realty Trust (DLR) Stock Could Be 44% Undervalued After AI Data Center Growth News",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/digital-realty-trust-dlr-stock-071631574.html?fr=sycsrp_catchall",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-05",
-      "resumo": "# Digital Realty Trust (DLR) Stock Could Be 44% Undervalued After AI Data Center Growth News\n## Trading disclosure\nDigital Realty Trust has ridden the data center build out theme to steady gains over recent years, and the question now is whether the current share price still lines up with the cash the business can generate.  With investors focused on AI infrastructure and cloud demand, the stock's recent path raises a clear valuation puzzle around its cash flows rather than just its story. \n\nOver the past 3 years the stock has returned 37.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/artificial-intelligence-ai-stocks-rally-110002179.html",
       "fonte": "finance.yahoo.com",
@@ -1379,82 +1491,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "In AI Tug of War, US Bond Investors Gain Ground - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-05",
-      "resumo": "Bonds\n\n# In AI Tug of War, US Bond Investors Gain Ground\n\n## Takeaways by Bloomberg AI\n\nAfter a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market. \n\nWall Street analysts expect tech companies to borrow less in the US corporate bond market in 2027 than they did this year, offering relief to credit investors who have been inundated with blockbuster deals, many of which ended up being money-losing.  The shift could be a positive for the companies’ US bond spreads next year, and could be one of the most important factors for investor performance in high-grade company debt.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom - Bloomberg",
       "url": "https://www.bloomberg.com/news/features/2026-12-06/ai-stock-boom-drives-macro-hedge-funds-equity-exposure-to-35-billion",
       "fonte": "bloomberg.com",
       "data": "2026-12-07",
       "resumo": "EXCLUSIVE\n\nThe Big Take\n\n# Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom\n\nMacro funds that normally offer investors returns that aren’t correlated with equity markets are increasingly exposed to tech stocks. \n\nAs markets waited last week for Nvidia Corp.  Chief Executive Officer Jensen Huang’s public hearings before the US Congress, they were sideswiped by a new worry over artificial intelligence.",
       "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
-      "url": "https://finance.yahoo.com",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-05",
-      "resumo": "33.    News • 3 days ago The legendary investor built Berkshire Hathaway into one of the world's most valuable companies\n34.    News • 3 days ago Marvell Technology stock slumped after narrowly beating Q3 estimates\n35.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "TSMC Is Down 26% From Its October High, but C.C. Wei Doesn’t Have “Any More Wafers to Share”",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-down-26-october-high-153633114.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-05",
-      "resumo": "Most of the drop came from other companies' news and fears about AI spending.  TSMC's one setback of its own, a US rule on Chinese chip designers, touches only part of a market that was 5% of its third-quarter revenue. \n\nCEO C.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Investing.com's stocks to watch in the week ahead",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-162944338.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-05",
-      "resumo": "Our AI stock portfolio is beating the S&P 500 by 118%.  forecast approximately $34. 8 billion in quarterly revenue, including $21.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-no-real-rival-133502005.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-05",
-      "resumo": "TSMC did not confirm the figures when an analyst asked on the call, though Wei called its pricing \"very strategic. \" Third-quarter gross margin was 66. 4%, up from 59.",
-      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
