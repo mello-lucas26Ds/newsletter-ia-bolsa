@@ -2,10 +2,80 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-13",
-    "total_noticias": 107,
-    "gerado_em": "2026-12-13T01:49:16.109346"
+    "total_noticias": 112,
+    "gerado_em": "2026-12-13T16:59:16.627029"
   },
   "noticias": [
+    {
+      "titulo": "Forget 1% Tech Yields: 4 Stocks Quietly Collecting \"AI Rent\" From Data Centers in 2027.",
+      "url": "https://finance.yahoo.com/real-estate/articles/forget-1-tech-yields-4-182402847.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-12",
+      "resumo": "# Forget 1% Tech Yields: 4 Stocks Quietly Collecting \"AI Rent\" From Data Centers in 2027. \nImage source: Getty Images. \n\n## The data center pure plays\n\nEquinix (NASDAQ:EQIX) and Digital Realty (NYSE:DLR) are pure-play data center REITs.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "NVDA Stock Price | NVIDIA Corp. Stock Quote (U.S.: Nasdaq) | MarketWatch",
+      "url": "https://www.marketwatch.com/investing/stock/nvda",
+      "fonte": "marketwatch.com",
+      "data": "2026-12-09",
+      "resumo": "# NVIDIA Corp. \n## Recently Viewed Tickers\n### Overview\nMore Content\n*   Overview\n*   Profile\n*   Charts\n*   Financials\n*   Historical Quotes\n*   Analyst Estimates\n*   Options\n*   Premium Tools\n## NVDA Overview\n\n## Key Data\n*   Open$129. 96\n*   Day Range 128.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "UnitedHealth Bets on AI to Reshape Litigation | The Morning Download for Dec. 10 - WSJ",
+      "url": "https://www.wsj.com/cio-journal/unitedhealth-bets-on-ai-to-reshape-litigation-4f4748a6?eafs_enabled=false",
+      "fonte": "wsj.com",
+      "data": "2026-12-10",
+      "resumo": "Good morning.  Healthcare giant UnitedHealth Group, which has one of the industry’s largest legal departments, is bringing AI to its litigation team.  The company signed a multiyear agreement with legal AI startup Syllo to roll out an AI agent across its litigation group.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "‘We Should All Be Worried:’ Over 200 Experts Slam Anthropic, OpenAI Over Cryptography Restrictions - Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64104423/we-should-all-be-worried-over-200-experts-slam-anthropic-openai-over-cryptography-restrictions",
+      "fonte": "benzinga.com",
+      "data": "2026-12-13",
+      "resumo": "_Photo courtesy: Shutterstock_\n\nWhich Stocks Are Analysts Recommending Now. \n_Benzinga Edge_ gives you instant access to major analyst upgrades, downgrades, and price targets.  Sort by accuracy, upside potential, and more.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI is changing how shoppers find gifts this holiday season - CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-13",
+      "resumo": "\"Our opportunity is to make sure that we are investing in discovery because it's going to help our core business, and it's going to help us to be more effective with the language learning models and showing up higher ranked as an option for consumers to shop,\" Spring told CNBC. \n\nSimilarly, Gap CEO Richard Dickson told CNBC last month that the company aims to learn how customers are finding and shopping its brands, including through AI, and making its products \"increasingly discoverable. \"\n\nLowe's, which has its own chatbot called Mylow, saw 2 million conversations through its AI agent over Black Friday weekend, according to chief information and AI officer Seemantini Godbole.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
       "url": "https://finance.yahoo.com/markets/stocks/articles/2-no-brainer-ai-stocks-110502926.html",

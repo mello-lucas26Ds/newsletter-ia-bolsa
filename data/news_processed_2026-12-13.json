@@ -2,16 +2,16 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-13",
-    "total_noticias": 9,
-    "gerado_em": "2026-12-13T01:49:16.107970"
+    "total_noticias": 5,
+    "gerado_em": "2026-12-13T16:59:16.625643"
   },
   "noticias": [
     {
-      "titulo": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/2-no-brainer-ai-stocks-110502926.html",
+      "titulo": "Forget 1% Tech Yields: 4 Stocks Quietly Collecting \"AI Rent\" From Data Centers in 2027.",
+      "url": "https://finance.yahoo.com/real-estate/articles/forget-1-tech-yields-4-182402847.html",
       "fonte": "finance.yahoo.com",
       "data": "2026-12-12",
-      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets closed\n\nMotley Fool\n\n# 2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027\n\nArtificial intelligence (AI) has been the major stock market story for several years, and this has continued into 2026.",
+      "resumo": "# Forget 1% Tech Yields: 4 Stocks Quietly Collecting \"AI Rent\" From Data Centers in 2027. \nImage source: Getty Images. \n\n## The data center pure plays\n\nEquinix (NASDAQ:EQIX) and Digital Realty (NYSE:DLR) are pure-play data center REITs.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -21,11 +21,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "TSMC just sent a loud message about AI chip demand",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-just-sent-loud-message-171700109.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-11",
-      "resumo": "# TSMC just sent a loud message about AI chip demand\nTaiwan Semiconductor Manufacturing Co.  (TSM) manufactures the processors that Nvidia, Apple, AMD, and Broadcom design and sell.  That makes its monthly sales report an early read on AI spending.",
+      "titulo": "NVDA Stock Price | NVIDIA Corp. Stock Quote (U.S.: Nasdaq) | MarketWatch",
+      "url": "https://www.marketwatch.com/investing/stock/nvda",
+      "fonte": "marketwatch.com",
+      "data": "2026-12-09",
+      "resumo": "# NVIDIA Corp. \n## Recently Viewed Tickers\n### Overview\nMore Content\n*   Overview\n*   Profile\n*   Charts\n*   Financials\n*   Historical Quotes\n*   Analyst Estimates\n*   Options\n*   Premium Tools\n## NVDA Overview\n\n## Key Data\n*   Open$129. 96\n*   Day Range 128.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -35,25 +35,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-enter-nasdaq-100-coreweave-014333648.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-12",
-      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets closed\n\nBloomberg\n\n# Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle\n\n(Bloomberg) -- Anthropic PBC and four other companies are set to join the Nasdaq 100 during the index's annual reconstitution, the benchmark's overseer said Friday.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "TSMC Revenue Cools in November, Still Up 64% on Year",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-revenue-cools-november-still-145906051.html",
-      "fonte": "finance.yahoo.com",
+      "titulo": "UnitedHealth Bets on AI to Reshape Litigation | The Morning Download for Dec. 10 - WSJ",
+      "url": "https://www.wsj.com/cio-journal/unitedhealth-bets-on-ai-to-reshape-litigation-4f4748a6?eafs_enabled=false",
+      "fonte": "wsj.com",
       "data": "2026-12-10",
-      "resumo": "# TSMC Revenue Cools in November, Still Up 64% on Year\nThis article first appeared on GuruFocus. \n\nTaiwan Semiconductor Manufacturing Co.  (NYSE:TSM) slipped 1.",
+      "resumo": "Good morning.  Healthcare giant UnitedHealth Group, which has one of the industry’s largest legal departments, is bringing AI to its litigation team.  The company signed a multiyear agreement with legal AI startup Syllo to roll out an AI agent across its litigation group.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -63,11 +49,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing - CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-11",
-      "resumo": "That site is part of more than $100 billion in potential contract value Nscale has inked.  But that future income is looking less certain amid recent troubles at the company and wider market uncertainty. \n\nNeoclouds have been swept up in an AI selloff in recent months, as investors fret about high interest rates and the sustainability of spending on the technology.",
+      "titulo": "‘We Should All Be Worried:’ Over 200 Experts Slam Anthropic, OpenAI Over Cryptography Restrictions - Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64104423/we-should-all-be-worried-over-200-experts-slam-anthropic-openai-over-cryptography-restrictions",
+      "fonte": "benzinga.com",
+      "data": "2026-12-13",
+      "resumo": "_Photo courtesy: Shutterstock_\n\nWhich Stocks Are Analysts Recommending Now. \n_Benzinga Edge_ gives you instant access to major analyst upgrades, downgrades, and price targets.  Sort by accuracy, upside potential, and more.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -77,54 +63,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Brazil stocks lower at close of trade; Bovespa down 0.12% By Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-012-5082602",
-      "fonte": "investing.com",
-      "data": "2026-12-11",
-      "resumo": "Investing. com – Brazil stocks were lower after the close on Friday, as losses in the Basic Materials, Telecoms and Industrials sectors led shares lower. \n\nAt the close in Sao Paulo, the Bovespa lost 0.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "CCTV Script 11/12/26 - CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/cctv-script-111226.html",
+      "titulo": "AI is changing how shoppers find gifts this holiday season - CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
       "fonte": "cnbc.com",
-      "data": "2026-12-11",
-      "resumo": "Industry insiders noted in interviews with CNBC that current financing pressures in the AI sector are not spreading indiscriminately across the board, but are instead concentrated among emerging cloud computing providers with lower credit ratings.  Beyond Federal Reserve rate hikes driving up borrowing costs and making investors more selective toward high risk projects, markets have also begun reassessing the profitability outlook for compute ventures.  As compute supply gradually comes online and leasing market dynamics evolve, some compute rental rates have started to pull back.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Friday, December 11, 2026: Cramer says this is the best builder to meet data center demand - CNBC",
-      "url": "https://www.cnbc.com/investingclub/video/2026/12/11/friday-december-11-2026-cramer-says-this-is-the-best-builder-to-meet-data-center-demand.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-11",
-      "resumo": "Friday, December 11, 2026: Cramer says this is the best builder to meet data center demand\n\nGo behind the scenes with Jim Cramer and Jeff Marks of the CNBC Investing Club as they talk candidly about the market's biggest headlines, analyst calls and holdings in the Charitable Trust—and see up close how they decide when, and if, to take action on stocks..",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "The sell-off in these stocks may have gone too far after market’s steep pullback - CNBC",
-      "url": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-12",
-      "resumo": "The S & P 500 has just posted a negative week , but some stocks with the worst weekly performances may be showing signs that the selling is overdone.  Equities broadly declined on Monday, led by tech stocks , after Tesla and SpaceX called off merger talks .  Then, equities tumbled on Thursday , fueled by concerns about financing the artificial intelligence build-out, after the Federal Reserve hiked rates the day before and privately-owned Nscale paused development of a West Virginia data center campus in order to secure proper funding for the project.",
-      "sentimento": "bearish",
+      "data": "2026-12-13",
+      "resumo": "\"Our opportunity is to make sure that we are investing in discovery because it's going to help our core business, and it's going to help us to be more effective with the language learning models and showing up higher ranked as an option for consumers to shop,\" Spring told CNBC. \n\nSimilarly, Gap CEO Richard Dickson told CNBC last month that the company aims to learn how customers are finding and shopping its brands, including through AI, and making its products \"increasingly discoverable. \"\n\nLowe's, which has its own chatbot called Mylow, saw 2 million conversations through its AI agent over Black Friday weekend, according to chief information and AI officer Seemantini Godbole.",
+      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
