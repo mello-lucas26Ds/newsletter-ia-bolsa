@@ -1,56 +1,4 @@
 {
-  "https://finance.yahoo.com/quote/DLR": {
-    "hash": "16028d2485d4cd5e55f9843baf8d4882",
-    "visto_em": "2026-12-06"
-  },
-  "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0?eafs_enabled=false": {
-    "hash": "ae6ee8445a32c5cfcf52fd2f1e642cfa",
-    "visto_em": "2026-12-06"
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture": {
-    "hash": "bbfe50be313ebe6cbf1ad610d2e3a3a5",
-    "visto_em": "2026-12-06"
-  },
-  "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture": {
-    "hash": "c3842c5a070e0ff6b3bb33b9174f404a",
-    "visto_em": "2026-12-06"
-  },
-  "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst": {
-    "hash": "db66c6088c6c558f87ab762d74d9e0b7",
-    "visto_em": "2026-12-06"
-  },
-  "https://finance.yahoo.com": {
-    "hash": "f6b3109369663658d8fbdb3950be5aa1",
-    "visto_em": "2026-12-06"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-002633603.html": {
-    "hash": "4a36fce5b8087ae45f11b606ab0d501d",
-    "visto_em": "2026-12-06"
-  },
-  "https://finance.yahoo.com/real-estate/articles/want-2-900-passive-income-201749455.html": {
-    "hash": "e856dbb75c67979018fce4f56b4ecd59",
-    "visto_em": "2026-12-06"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/fpt-partners-cohere-advance-sovereign-142900440.html": {
-    "hash": "ae8d748ab7cab318ffb526047ca28515",
-    "visto_em": "2026-12-06"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/tech-mahindra-google-cloud-expand-105600678.html": {
-    "hash": "10df6a8520d7505c8dd9ea794b5365a6",
-    "visto_em": "2026-12-06"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html": {
-    "hash": "9e5ef807d7b46548eba44fcd2c9196e9",
-    "visto_em": "2026-12-06"
-  },
-  "https://finance.yahoo.com/quote/EWZ": {
-    "hash": "fa447ea4726095a6ae9c67073e4bd7f7",
-    "visto_em": "2026-12-06"
-  },
-  "https://uk.finance.yahoo.com/quote/%5ENQUSB101020LMT/community": {
-    "hash": "3e1f97ce7c26e377981485c00cc064c9",
-    "visto_em": "2026-12-06"
-  },
   "https://finance.yahoo.com/markets/article/the-bubble-is-not-bursting-its-deflating-making-sense-of-a-volatile-ai-trade-190139914.html": {
     "hash": "7189f022ee8c0840353f0045ce8379c9",
     "visto_em": "2026-12-07"
@@ -538,5 +486,29 @@
   "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html": {
     "hash": "02c99e7335befd5365cfb6c3a1816552",
     "visto_em": "2026-12-13"
+  },
+  "https://finance.yahoo.com": {
+    "hash": "98d7bbe3e7d6fc9f1b5b8d552beb0630",
+    "visto_em": "2026-12-14"
+  },
+  "https://finance.yahoo.com/healthcare/articles/abbvie-abbv-getting-ai-drug-202100328.html": {
+    "hash": "ac831707f45f70b0a6457863c5fa58bd",
+    "visto_em": "2026-12-14"
+  },
+  "https://www.investing.com/indices/nq-100-technology-sector": {
+    "hash": "581755772ac827e0e667da1e6f7b4820",
+    "visto_em": "2026-12-14"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum": {
+    "hash": "7a5cf10861246e0034a42605419154f6",
+    "visto_em": "2026-12-14"
+  },
+  "https://www.benzinga.com/trading-ideas/movers/26/12/64049773/nebius-stock-plummets-as-nscale-pauses-west-virginia-data-center": {
+    "hash": "9af763fd3530deee308dcf70156f843a",
+    "visto_em": "2026-12-14"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/delayed-nvidia-10-q-finally-220046083.html?fr=sycsrp_catchall": {
+    "hash": "011d58044b87bc2b225fd691a94ce5a0",
+    "visto_em": "2026-12-14"
   }
 }

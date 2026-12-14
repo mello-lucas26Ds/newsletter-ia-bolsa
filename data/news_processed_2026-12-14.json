@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "versao": "1.0",
+    "data": "2026-12-14",
+    "total_noticias": 6,
+    "gerado_em": "2026-12-14T01:34:44.219076"
+  },
+  "noticias": [
+    {
+      "titulo": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
+      "url": "https://finance.yahoo.com",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-07",
+      "resumo": "# Trending Tickers\nToday\n7.    News • 7 hours ago Wall Street's new overnight session got a real workout from Nvidia's late-filing news\n8.    News • 8 hours ago Tesla shares fell premarket after the companies failed to agree on terms, including valuation\n9.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "What Is AbbVie (ABBV) Getting From Its New AI Drug Discovery Partnership?",
+      "url": "https://finance.yahoo.com/healthcare/articles/abbvie-abbv-getting-ai-drug-202100328.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-11",
+      "resumo": "# What Is AbbVie (ABBV) Getting From Its New AI Drug Discovery Partnership. \n## What this AbbVie–Latent Labs AI deal really tests in the Narrative\nAbbVie's Narrative is built on the idea that deep immunology and neuroscience franchises, backed by heavy R&D and deal-making, can keep replacing aging blockbusters.  This AI partnership goes directly at that execution claim.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "NQ 100 Technology Sector Index Today (NDXT) - Investing.com",
+      "url": "https://www.investing.com/indices/nq-100-technology-sector",
+      "fonte": "investing.com",
+      "data": "2026-12-11",
+      "resumo": "Sell\n| Name | Last | Prev.  | High | Low | Chg.  % | Vol.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC’s Revenue Jumps 64% in Sign of Strong AI Demand Momentum",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-10",
+      "resumo": "Taiwan Semiconductor Manufacturing Co.  reported a 64% increase in November sales on the back of robust demand for AI computing power..",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nebius Stock Plummets as Nscale Pauses West Virginia Data Center - Nebius Group (NASDAQ:NBIS) - Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64049773/nebius-stock-plummets-as-nscale-pauses-west-virginia-data-center",
+      "fonte": "benzinga.com",
+      "data": "2026-12-10",
+      "resumo": "Nebius Group NV (NASDAQ:NBIS) shares are slipping Thursday as AI cloud services providers slide after Nscale paused a West Virginia campus project.  Here’s what you should know. \n- Nebius Group stock is among today’s weakest performers.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Delayed Nvidia 10-Q Is Finally In: What It Shows and How Stock Reacted",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/delayed-nvidia-10-q-finally-220046083.html?fr=sycsrp_catchall",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-09",
+      "resumo": "# Delayed Nvidia 10-Q Is Finally In: What It Shows and How Stock Reacted\nNvidia filed its delayed quarterly report on Wednesday, less than 50 minutes before its final deadline.  The report warns of possible export fines and says three US agencies are investigating.  A separate filing the same hour says CEO Jensen Huang broke company rules.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    }
+  ]
+}
