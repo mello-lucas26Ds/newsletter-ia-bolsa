@@ -3,15 +3,15 @@
     "versao": "1.0",
     "data": "2026-12-14",
     "total_noticias": 6,
-    "gerado_em": "2026-12-14T01:34:44.219076"
+    "gerado_em": "2026-12-14T18:26:50.271202"
   },
   "noticias": [
     {
-      "titulo": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
-      "url": "https://finance.yahoo.com",
+      "titulo": "Stock market today: Dow, S&P 500, Nasdaq edge higher with Oracle earnings, AI trade in focus",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
       "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "# Trending Tickers\nToday\n7.    News • 7 hours ago Wall Street's new overnight session got a real workout from Nvidia's late-filing news\n8.    News • 8 hours ago Tesla shares fell premarket after the companies failed to agree on terms, including valuation\n9.",
+      "data": "2026-12-14",
+      "resumo": "# Stock market today: Dow, S&P 500, Nasdaq edge higher with Oracle earnings, AI trade in focus\n## Trading disclosure\n### Dow Jones Industrial Average (^DJI)\nAs of 10:31:37 AM EST.  Market Open. \n\n^DJI^GSPC ^IXIC \n\nMarkets will get another litmus test of the AI trade as Oracle reports earnings Monday after the market close.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -21,11 +21,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "What Is AbbVie (ABBV) Getting From Its New AI Drug Discovery Partnership?",
-      "url": "https://finance.yahoo.com/healthcare/articles/abbvie-abbv-getting-ai-drug-202100328.html",
+      "titulo": "Digital Realty Trust, Inc. (DLR) Stock Price, News, Quote & History - Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DLR",
       "fonte": "finance.yahoo.com",
-      "data": "2026-12-11",
-      "resumo": "# What Is AbbVie (ABBV) Getting From Its New AI Drug Discovery Partnership. \n## What this AbbVie–Latent Labs AI deal really tests in the Narrative\nAbbVie's Narrative is built on the idea that deep immunology and neuroscience franchises, backed by heavy R&D and deal-making, can keep replacing aging blockbusters.  This AI partnership goes directly at that execution claim.",
+      "data": "2026-12-14",
+      "resumo": "# Digital Realty Trust, Inc.  (DLR)\n## What's happening with DLR. \nDigital Realty secured a $600 million commitment from APG for stabilized hyperscale data centers.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -35,54 +35,54 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "NQ 100 Technology Sector Index Today (NDXT) - Investing.com",
-      "url": "https://www.investing.com/indices/nq-100-technology-sector",
-      "fonte": "investing.com",
-      "data": "2026-12-11",
-      "resumo": "Sell\n| Name | Last | Prev.  | High | Low | Chg.  % | Vol.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "TSMC’s Revenue Jumps 64% in Sign of Strong AI Demand Momentum",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-10",
-      "resumo": "Taiwan Semiconductor Manufacturing Co.  reported a 64% increase in November sales on the back of robust demand for AI computing power..",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nebius Stock Plummets as Nscale Pauses West Virginia Data Center - Nebius Group (NASDAQ:NBIS) - Benzinga",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64049773/nebius-stock-plummets-as-nscale-pauses-west-virginia-data-center",
-      "fonte": "benzinga.com",
-      "data": "2026-12-10",
-      "resumo": "Nebius Group NV (NASDAQ:NBIS) shares are slipping Thursday as AI cloud services providers slide after Nscale paused a West Virginia campus project.  Here’s what you should know. \n- Nebius Group stock is among today’s weakest performers.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Delayed Nvidia 10-Q Is Finally In: What It Shows and How Stock Reacted",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/delayed-nvidia-10-q-finally-220046083.html?fr=sycsrp_catchall",
+      "titulo": "Five Key Market Events This Week: AI Stocks, Technology Earnings, Central Bank Decisions and US Inflation",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/five-key-market-events-week-112244376.html",
       "fonte": "finance.yahoo.com",
-      "data": "2026-12-09",
-      "resumo": "# Delayed Nvidia 10-Q Is Finally In: What It Shows and How Stock Reacted\nNvidia filed its delayed quarterly report on Wednesday, less than 50 minutes before its final deadline.  The report warns of possible export fines and says three US agencies are investigating.  A separate filing the same hour says CEO Jensen Huang broke company rules.",
+      "data": "2026-12-14",
+      "resumo": "# Five Key Market Events This Week: AI Stocks, Technology Earnings, Central Bank Decisions and US Inflation\n## Trading disclosure\nThe S&P 500 faces the possibility of recording declines in October, November and December for the first time in its history, according to Bloomberg News.  Although US equities have historically performed well towards the end of the year, concerns surrounding AI investment and tighter monetary policy continue to weigh on sentiment. \n\n## 1.",
       "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock futures rise following a losing week for traders: Live updates",
+      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-13",
+      "resumo": "# Stock futures rise following a losing week for traders: Live updates\nMichael M.  Santiago | Getty Images News | Getty Images\n\nU. S.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Itaú Unibanco (BOVESPA:ITUB4) Stock Fair Value Edges Lower After Analyst Target Cuts",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ita-unibanco-bovespa-itub4-stock-200454675.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-13",
+      "resumo": "Sign in\n2.  1.  Stocks \n      1.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "What Banco Bradesco Investors Missed Before The Fall",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/banco-bradesco-investors-missed-fall-091004211.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-12",
+      "resumo": "Simply Wall St. \n\n# What Banco Bradesco Investors Missed Before The Fall\n\nBanco Bradesco just offered investors a puzzling picture.  Recent quarterly numbers showed higher revenue, higher profit, and a fatter net margin, yet the share chart told a very different story.",
+      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"

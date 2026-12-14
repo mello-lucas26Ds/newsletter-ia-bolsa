@@ -2,10 +2,94 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-14",
-    "total_noticias": 114,
-    "gerado_em": "2026-12-14T01:34:44.221235"
+    "total_noticias": 120,
+    "gerado_em": "2026-12-14T18:26:50.273001"
   },
   "noticias": [
+    {
+      "titulo": "Stock market today: Dow, S&P 500, Nasdaq edge higher with Oracle earnings, AI trade in focus",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-14",
+      "resumo": "# Stock market today: Dow, S&P 500, Nasdaq edge higher with Oracle earnings, AI trade in focus\n## Trading disclosure\n### Dow Jones Industrial Average (^DJI)\nAs of 10:31:37 AM EST.  Market Open. \n\n^DJI^GSPC ^IXIC \n\nMarkets will get another litmus test of the AI trade as Oracle reports earnings Monday after the market close.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Digital Realty Trust, Inc. (DLR) Stock Price, News, Quote & History - Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DLR",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-14",
+      "resumo": "# Digital Realty Trust, Inc.  (DLR)\n## What's happening with DLR. \nDigital Realty secured a $600 million commitment from APG for stabilized hyperscale data centers.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Five Key Market Events This Week: AI Stocks, Technology Earnings, Central Bank Decisions and US Inflation",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/five-key-market-events-week-112244376.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-14",
+      "resumo": "# Five Key Market Events This Week: AI Stocks, Technology Earnings, Central Bank Decisions and US Inflation\n## Trading disclosure\nThe S&P 500 faces the possibility of recording declines in October, November and December for the first time in its history, according to Bloomberg News.  Although US equities have historically performed well towards the end of the year, concerns surrounding AI investment and tighter monetary policy continue to weigh on sentiment. \n\n## 1.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock futures rise following a losing week for traders: Live updates",
+      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-13",
+      "resumo": "# Stock futures rise following a losing week for traders: Live updates\nMichael M.  Santiago | Getty Images News | Getty Images\n\nU. S.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Itaú Unibanco (BOVESPA:ITUB4) Stock Fair Value Edges Lower After Analyst Target Cuts",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ita-unibanco-bovespa-itub4-stock-200454675.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-13",
+      "resumo": "Sign in\n2.  1.  Stocks \n      1.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "What Banco Bradesco Investors Missed Before The Fall",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/banco-bradesco-investors-missed-fall-091004211.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-12",
+      "resumo": "Simply Wall St. \n\n# What Banco Bradesco Investors Missed Before The Fall\n\nBanco Bradesco just offered investors a puzzling picture.  Recent quarterly numbers showed higher revenue, higher profit, and a fatter net margin, yet the share chart told a very different story.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
       "url": "https://finance.yahoo.com",

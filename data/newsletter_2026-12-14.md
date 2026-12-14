@@ -1,94 +1,107 @@
 # Newsletter IA Bolsa — 2026-12-14
 
-**Gerado em:** 14/12/2026 01:34
+**Gerado em:** 14/12/2026 18:26
 **Total:** 6 noticias
 **Fonte dos dados:** Tavily API + Groq AI
 
 ---
 
-## 1. Yahoo Finance - Stock Market Live, Quotes, Business & Finance News
+## 1. Stock market today: Dow, S&P 500, Nasdaq edge higher with Oracle earnings, AI trade in focus
 
 **Fonte:** finance.yahoo.com  
 **Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# Trending Tickers
-Today
-7.    News • 7 hours ago Wall Street's new overnight session got a real workout from Nvidia's late-filing news
-8.    News • 8 hours ago Tesla shares fell premarket after the companies failed to agree on terms, including valuation
-9.
+# Stock market today: Dow, S&P 500, Nasdaq edge higher with Oracle earnings, AI trade in focus
+## Trading disclosure
+### Dow Jones Industrial Average (^DJI)
+As of 10:31:37 AM EST.  Market Open. 
 
-[Ler noticia completa](https://finance.yahoo.com)
+^DJI^GSPC ^IXIC 
+
+Markets will get another litmus test of the AI trade as Oracle reports earnings Monday after the market close.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html)
 
 ---
 
-## 2. What Is AbbVie (ABBV) Getting From Its New AI Drug Discovery Partnership?
+## 2. Digital Realty Trust, Inc. (DLR) Stock Price, News, Quote & History - Yahoo Finance
 
 **Fonte:** finance.yahoo.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# What Is AbbVie (ABBV) Getting From Its New AI Drug Discovery Partnership. 
-## What this AbbVie–Latent Labs AI deal really tests in the Narrative
-AbbVie's Narrative is built on the idea that deep immunology and neuroscience franchises, backed by heavy R&D and deal-making, can keep replacing aging blockbusters.  This AI partnership goes directly at that execution claim.
+# Digital Realty Trust, Inc.  (DLR)
+## What's happening with DLR. 
+Digital Realty secured a $600 million commitment from APG for stabilized hyperscale data centers.
 
-[Ler noticia completa](https://finance.yahoo.com/healthcare/articles/abbvie-abbv-getting-ai-drug-202100328.html)
-
----
-
-## 3. NQ 100 Technology Sector Index Today (NDXT) - Investing.com
-
-**Fonte:** investing.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-Sell
-| Name | Last | Prev.  | High | Low | Chg.  % | Vol.
-
-[Ler noticia completa](https://www.investing.com/indices/nq-100-technology-sector)
+[Ler noticia completa](https://finance.yahoo.com/quote/DLR)
 
 ---
 
-## 4. TSMC’s Revenue Jumps 64% in Sign of Strong AI Demand Momentum
-
-**Fonte:** bloomberg.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-Taiwan Semiconductor Manufacturing Co.  reported a 64% increase in November sales on the back of robust demand for AI computing power..
-
-[Ler noticia completa](https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum)
-
----
-
-## 5. Nebius Stock Plummets as Nscale Pauses West Virginia Data Center - Nebius Group (NASDAQ:NBIS) - Benzinga
-
-**Fonte:** benzinga.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-Nebius Group NV (NASDAQ:NBIS) shares are slipping Thursday as AI cloud services providers slide after Nscale paused a West Virginia campus project.  Here’s what you should know. 
-- Nebius Group stock is among today’s weakest performers.
-
-[Ler noticia completa](https://www.benzinga.com/trading-ideas/movers/26/12/64049773/nebius-stock-plummets-as-nscale-pauses-west-virginia-data-center)
-
----
-
-## 6. Delayed Nvidia 10-Q Is Finally In: What It Shows and How Stock Reacted
+## 3. Five Key Market Events This Week: AI Stocks, Technology Earnings, Central Bank Decisions and US Inflation
 
 **Fonte:** finance.yahoo.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# Delayed Nvidia 10-Q Is Finally In: What It Shows and How Stock Reacted
-Nvidia filed its delayed quarterly report on Wednesday, less than 50 minutes before its final deadline.  The report warns of possible export fines and says three US agencies are investigating.  A separate filing the same hour says CEO Jensen Huang broke company rules.
+# Five Key Market Events This Week: AI Stocks, Technology Earnings, Central Bank Decisions and US Inflation
+## Trading disclosure
+The S&P 500 faces the possibility of recording declines in October, November and December for the first time in its history, according to Bloomberg News.  Although US equities have historically performed well towards the end of the year, concerns surrounding AI investment and tighter monetary policy continue to weigh on sentiment. 
 
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/delayed-nvidia-10-q-finally-220046083.html?fr=sycsrp_catchall)
+## 1.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/five-key-market-events-week-112244376.html)
+
+---
+
+## 4. Stock futures rise following a losing week for traders: Live updates
+
+**Fonte:** cnbc.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# Stock futures rise following a losing week for traders: Live updates
+Michael M.  Santiago | Getty Images News | Getty Images
+
+U. S.
+
+[Ler noticia completa](https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html)
+
+---
+
+## 5. Itaú Unibanco (BOVESPA:ITUB4) Stock Fair Value Edges Lower After Analyst Target Cuts
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Sign in
+2.  1.  Stocks 
+      1.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/ita-unibanco-bovespa-itub4-stock-200454675.html)
+
+---
+
+## 6. What Banco Bradesco Investors Missed Before The Fall
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Simply Wall St. 
+
+# What Banco Bradesco Investors Missed Before The Fall
+
+Banco Bradesco just offered investors a puzzling picture.  Recent quarterly numbers showed higher revenue, higher profit, and a fatter net margin, yet the share chart told a very different story.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/banco-bradesco-investors-missed-fall-091004211.html)
 
 ---
