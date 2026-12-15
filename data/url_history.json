@@ -1,84 +1,4 @@
 {
-  "https://finance.yahoo.com/markets/article/the-bubble-is-not-bursting-its-deflating-making-sense-of-a-volatile-ai-trade-190139914.html": {
-    "hash": "7189f022ee8c0840353f0045ce8379c9",
-    "visto_em": "2026-12-07"
-  },
-  "https://finance.yahoo.com/real-estate/articles/blackstone-trust-plans-720m-cmbs-171825326.html": {
-    "hash": "10a7a5ede24e144b5b714f92a000be81",
-    "visto_em": "2026-12-07"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/ai-chip-pullback-risks-stocks-053446954.html": {
-    "hash": "f2d92c1e5ec62d41cc89b7a989d5f4e0",
-    "visto_em": "2026-12-07"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/tsmc-breaks-even-just-25-041724085.html": {
-    "hash": "cbe5497e03de8e738b2d40b268bc669e",
-    "visto_em": "2026-12-07"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/artificial-intelligence-stocks-crashing-investors-175802408.html": {
-    "hash": "2de6cfaeda2885d30b017271ef112d7a",
-    "visto_em": "2026-12-07"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/4-ai-stocks-id-buying-114302557.html": {
-    "hash": "2ab49dd75164c964a474a466df7b280c",
-    "visto_em": "2026-12-07"
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-07/samsung-s-15-billion-deal-sprinkles-year-end-magic-on-korea-m-a": {
-    "hash": "5009cc2ba38d58278a1cb529260455b1",
-    "visto_em": "2026-12-07"
-  },
-  "https://finance.yahoo.com/quote/NVDA": {
-    "hash": "5dcc7cc76b84e1ad2f76be6857d293a9",
-    "visto_em": "2026-12-07"
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly": {
-    "hash": "0b3e19deae202275929d8f5123e858e1",
-    "visto_em": "2026-12-07"
-  },
-  "https://www.bloomberg.com/news/features/2026-12-06/ai-stock-boom-drives-macro-hedge-funds-equity-exposure-to-35-billion": {
-    "hash": "c949143ef332e93025015d01ac122ec7",
-    "visto_em": "2026-12-07"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-shift-23-hour-025352212.html": {
-    "hash": "9ddf66a38326efc75ed60ac1836cfde2",
-    "visto_em": "2026-12-07"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/damos-acquires-truehorizon-ai-drive-113000386.html": {
-    "hash": "5a5a539ce22fe5c189c11e006fd4a5d0",
-    "visto_em": "2026-12-07"
-  },
-  "https://finance.yahoo.com/technology/article/jpmorgan-the-ai-supercycle-remains-intact-despite-the-sell-off-in-ai-stocks-202516943.html": {
-    "hash": "5bb0684da0809c0ff429055ee9d1fc4f",
-    "visto_em": "2026-12-07"
-  },
-  "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html?fr=sycsrp_catchall": {
-    "hash": "1bd5318a981b62fc0372abad4cc39608",
-    "visto_em": "2026-12-07"
-  },
-  "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html": {
-    "hash": "81d3ba7c42495e23132d750b8d0cc1a6",
-    "visto_em": "2026-12-07"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-week-212238792.html": {
-    "hash": "0ad173097cafb14ac0e69aca8c3e9a7e",
-    "visto_em": "2026-12-07"
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-02/anthropic-s-rapid-500-billion-rally-shows-leadership-potential": {
-    "hash": "136a91c905554fc4e5c7792119a70d26",
-    "visto_em": "2026-12-07"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/ai-trade-unwind-crowns-one-165927949.html": {
-    "hash": "89e2df5dc44008c5df33c873423af7c5",
-    "visto_em": "2026-12-07"
-  },
-  "https://finance.yahoo.com/video/beyond-nvidia-where-ai-boom-071113427.html": {
-    "hash": "9d9896755873a32d501277eec9db49e5",
-    "visto_em": "2026-12-07"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/nvidia-vera-rubin-rollout-puts-155636359.html": {
-    "hash": "fcc6c0f6f03a5e5c2b563a7ed8dd060e",
-    "visto_em": "2026-12-07"
-  },
   "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-rise-ai-trade-095100337.html": {
     "hash": "0cafeb39cd6470e68ccf9f33b15c3dfc",
     "visto_em": "2026-12-08"
@@ -534,5 +454,45 @@
   "https://finance.yahoo.com/markets/stocks/articles/banco-bradesco-investors-missed-fall-091004211.html": {
     "hash": "3adf21949ef83149e8d10d77884bd31f",
     "visto_em": "2026-12-14"
+  },
+  "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html": {
+    "hash": "92d831c973c7871854799afa609049c3",
+    "visto_em": "2026-12-15"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-week-dec-211121578.html": {
+    "hash": "6a6730ac45bae57ffe505cda6969781f",
+    "visto_em": "2026-12-15"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-14/hrtg-acquires-29-billion-energy-infrastructure-investor-eig": {
+    "hash": "f49d42b40ae7526497c639537fa01c5d",
+    "visto_em": "2026-12-15"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-rise-1-08-165837373.html": {
+    "hash": "79785abe75811afe2a00cb79484d360a",
+    "visto_em": "2026-12-15"
+  },
+  "https://finance.yahoo.com/quote/NVDA": {
+    "hash": "cadb98a7dc5e4b272f4b3981093d1c1f",
+    "visto_em": "2026-12-15"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html": {
+    "hash": "671680750fa1508e9afc955ee1afb23c",
+    "visto_em": "2026-12-15"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/bank-america-sends-chilling-warning-162621427.html": {
+    "hash": "6b4bb6206a6843eb01ad306df5895b65",
+    "visto_em": "2026-12-15"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-46-no-012002531.html": {
+    "hash": "6852a885b8cc8518ed95fd1bf187b955",
+    "visto_em": "2026-12-15"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/nasdaq-sell-off-history-says-190502005.html": {
+    "hash": "e41acbba5cc12cc6f60c05a6de300c2f",
+    "visto_em": "2026-12-15"
+  },
+  "https://www.ft.com/content/28a8f10a-e0d0-45af-b111-14c6f3314020": {
+    "hash": "29ba96002591ef65571316f51ae22f2b",
+    "visto_em": "2026-12-15"
   }
 }

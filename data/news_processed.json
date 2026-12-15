@@ -1,11 +1,151 @@
 {
   "meta": {
     "versao": "1.0",
-    "data": "2026-12-14",
-    "total_noticias": 120,
-    "gerado_em": "2026-12-14T18:26:50.273001"
+    "data": "2026-12-15",
+    "total_noticias": 104,
+    "gerado_em": "2026-12-15T07:22:42.474183"
   },
   "noticias": [
+    {
+      "titulo": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-14",
+      "resumo": "# AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says\n## The next boom\n“We could see fewer data center builds initiated in 2031 than in 2027 because the need for additional capacity might diminish,” he said.  “But the second- and third-order effects could be very positive for economic growth. ”\n\nJust as it has ripped through the stock and debt markets, the AI boom has been a driving force in mergers.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Key earnings reports for the week of Dec 14–18, 2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-week-dec-211121578.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-14",
+      "resumo": "# Key earnings reports for the week of Dec 14–18, 2026\n## Trading disclosure\nOur AI stock portfolio is beating the S&P 500 by 118%.  Discover the stocks we're buying and the opportunities we're watching next.  Exclusive for Yahoo.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "HRTG Partners to Acquire $29 Billion Energy Investor EIG in AI-Driven Deal - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/hrtg-acquires-29-billion-energy-infrastructure-investor-eig",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-14",
+      "resumo": "# HRTG Acquires $29 Billion Energy Infrastructure Investor EIG\nHRTG Partners, formerly the wealth-management arm of venture firm Sequoia Capital, agreed to buy energy investor EIG Partners as artificial intelligence fuels boom times for power financiers. \n\nThe transaction announced Monday knits together a firm that has invested in electricity producers and gas pipelines with one associated with Silicon Valley’s deepest pockets.  The deal values EIG at $1 billion to $1.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Stocks Rise 1.08% After Record November Revenue Jumps 63.5%",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-rise-1-08-165837373.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-14",
+      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets open in 7h 8m\n\nGuruFocus.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/NVDA",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-15",
+      "resumo": "# NVIDIA Corporation (NVDA)\n## NVIDIA Corporation Overview Semiconductors / Technology\nIt has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver.  It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms.  NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-14",
+      "resumo": "# U. S.  stock futures rise as Wall St nurses weekly losses on AI, rate jitters\nInvesting.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Bank of America Sends a Chilling Warning to Nvidia Stock Investors",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-sends-chilling-warning-162621427.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-14",
+      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets open in 7h 8m\n\nGuruFocus.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-46-no-012002531.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-15",
+      "resumo": "# Nvidia Stock Is Down 46%.  Is It a No-Brainer Buy at $127 or a Value Trap. \n## Nvidia's growth story is still strong\nDuring the third quarter of fiscal 2027 (ended Oct.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nasdaq Sell-Off: History Says This Is the Best Investing Move to Make Going Into 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-sell-off-history-says-190502005.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-14",
+      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets open in 7h 8m\n\nMotley Fool\n\n# Nasdaq Sell-Off: History Says This Is the Best Investing Move to Make Going Into 2027\n\n## Trading disclosure\n\nThe above button links to Coinbase.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Masa Son's AI stress test",
+      "url": "https://www.ft.com/content/28a8f10a-e0d0-45af-b111-14c6f3314020",
+      "fonte": "ft.com",
+      "data": "2026-12-15",
+      "resumo": "EIG, one of the pioneering energy private equity firms, on Monday announced it has agreed to be acquired by HRTG Partners, the firm formerly called Sequoia.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Stock market today: Dow, S&P 500, Nasdaq edge higher with Oracle earnings, AI trade in focus",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
@@ -82,20 +222,6 @@
       "fonte": "finance.yahoo.com",
       "data": "2026-12-12",
       "resumo": "Simply Wall St. \n\n# What Banco Bradesco Investors Missed Before The Fall\n\nBanco Bradesco just offered investors a puzzling picture.  Recent quarterly numbers showed higher revenue, higher profit, and a fatter net margin, yet the share chart told a very different story.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
-      "url": "https://finance.yahoo.com",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "# Trending Tickers\nToday\n7.    News • 7 hours ago Wall Street's new overnight session got a real workout from Nvidia's late-filing news\n8.    News • 8 hours ago Tesla shares fell premarket after the companies failed to agree on terms, including valuation\n9.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -595,20 +721,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Nvidia Sinks 7% on Delayed 10-Q as Filing Faults Management’s “Tone at the Top”",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html?fr=sycsrp_catchall",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "# Nvidia Sinks 7% on Delayed 10-Q as Filing Faults Management’s “Tone at the Top”\n## Key Takeaways\n- Nvidia fell 7% after missing its 10-Q deadline and disclosing a material weakness in its internal controls. \n- The filing faults management's \"tone at the top,\" but Nvidia says its past results stand. \n- AMD fell about as much on AI-spending worries, though the accounting problem is Nvidia's alone.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "U.S. stock futures dip on AI funding fears; CPI data awaited - Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878",
       "fonte": "investing.com",
@@ -755,20 +867,6 @@
       "data": "2026-12-10",
       "resumo": "# NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance\n## Earnings\n| Date | Actual | Estimate | Fiscal quarter | Calendar quarter | Difference | Surprise pct | Period end date | Reported date |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 4Q2025 | 1. 62 | 1. 54 | 4Q2026 | 4Q2025 | 0.",
       "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-artificial-222002792.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "# Not Nvidia.  Not Broadcom.  This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
-      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
@@ -959,20 +1057,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Nasdaq, S&P 500 futures fall on AI concerns before Fed meet; Tesla slides",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "# Nasdaq, S&P 500 futures fall on AI concerns before Fed meet; Tesla slides\nNvidia lost 4. 7%, after a 7. 8% drop in the previous session, as the AI bellwether delayed its 10-Q filing and admitted that senior management had left the chipmaker without effective internal controls.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom",
       "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-sales-jump-nearly-64-111047840.html",
       "fonte": "finance.yahoo.com",
@@ -1113,40 +1197,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Tesla, SpaceX call off merger over disagreements on valuation | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
-      "fonte": "techcrunch.com",
-      "data": "2026-12-07",
-      "resumo": "“The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including, among other things, with respect to valuation.  Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved, and the engagements of advisors to the Tesla Special Committee have been terminated,” the filing read. \n\nReports of a merger between the two companies started circulating earlier this year, and gained momentum after xAI merged with SpaceX in February.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
       "fonte": "finance.yahoo.com",
       "data": "2026-12-08",
       "resumo": "Yahoo Finance\n\n# Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus\n\nUS stocks edged higher on Tuesday as investors looked ahead to Wednesday's Federal Reserve interest rate decision, while gains in software stocks offset declines in the chip sector. \n\nThe Dow Jones Industrial Average (^DJI) climbed 0. 6%, while the S&P 500 (^GSPC) rose nearly 0.",
       "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
-      "fonte": "techcrunch.com",
-      "data": "2026-12-07",
-      "resumo": "While being grilled by lawmakers last week, Nvidia CEO Jensen Huang memorably explained that a hidden deal between his firm and the Chinese government wasn’t “a secret — it’s a non-public agreement. ”\n\nNow, that non-public agreement is attracting new scrutiny because of its connection to possible export control violations by the US chip designer. \n\nIn 2020, Nvidia wanted to buy Mellanox, an Israeli firm that built ultrafast networking equipment to connect GPU servers under a standard called Infiniband.",
-      "sentimento": "bearish",
       "tags": [
         "AI",
         "Market"
@@ -1188,20 +1244,6 @@
       "fonte": "finance.yahoo.com",
       "data": "2026-12-09",
       "resumo": "C3. ai reported $53. 2 million in fiscal second-quarter revenue, down 29% year over year, and withdrew its fiscal 2027 outlook.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports",
-      "url": "https://tech.yahoo.com/ai/articles/nvidia-openai-microsoft-form-consortium-173107793.html",
-      "fonte": "tech.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "# Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports\nThe Adopt AI International Summit in Paris\n\nDec 7 (Reuters) - Nvidia, Microsoft and OpenAI are forming a consortium ‌to help users exchange data between ‌different artificial intelligence agents, Bloomberg News reported ​on Monday. \n\n• The move comes as tech companies race to build AI agents that can carry out multi-step tasks, ‌but often ⁠work in isolation, with standards such as Anthropic's Model Context ⁠Protocol and Google's Agent2Agent emerging to help bridge them\n\n• The companies have ​issued a ​letter inviting ​others to join, ‌though AI software makers can improve compatibility through an application programming interface without joining, according to the report [. ] • Productivity startup Notion is also part of ‌the group, which is ​committing to expand ​support for ​new and existing standards that ‌let data and context ​be shared ​across agents, the report added\n\n• Nvidia, Microsoft, OpenAI and Notion did not ​immediately respond ‌to Reuters' requests for comment\n\n(Reporting ​by Prathik Jayaprakash in Bengaluru; Editing ​by Jonathan Ananda).",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -1267,40 +1309,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse - Reuters",
-      "url": "https://www.reuters.com/legal/transactional/tesla-faces-pressure-prove-cybercab-optimus-plans-after-spacex-deal-collapse-2026-12-07/",
-      "fonte": "reuters.com",
-      "data": "2026-12-07",
-      "resumo": "Combining the two companies would ​make it easier to finance and coordinate shared AI ambitions, from data centers to driverless vehicles and robots, analysts said.  But hopes of a combination may also have supported Tesla's valuation, and ​the two special committees could not agree on a price. \n\nFor now, Tesla must justify its valuation on its own, with an aging car lineup and bets ⁠that are yet to pay off.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "TSMC Stocks Fall 4.91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5.07%",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-4-91-184553424.html",
       "fonte": "finance.yahoo.com",
       "data": "2026-12-08",
       "resumo": "# TSMC Stocks Fall 4. 91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5. 07%\nThis article first appeared on GuruFocus.",
       "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Advanced Micro Devices Inc. (AMD) Stock Price Today - The Wall Street Journal",
-      "url": "https://www.wsj.com/market-data/stock/amd",
-      "fonte": "wsj.com",
-      "data": "2026-12-07",
-      "resumo": "AMD • U. S. : Nasdaq\n\n$410.",
-      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
@@ -1365,20 +1379,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI ...",
-      "url": "https://www.reuters.com/legal/transactional/view-tesla-spacex-end-merger-talks-2026-12-07",
-      "fonte": "reuters.com",
-      "data": "2026-12-07",
-      "resumo": "Tesla ended merger talks with SpaceX on Monday after the companies failed to agree on terms including valuation, fast-track his AI ambitions.  ​xAI business..",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "The next big trade may have nothing to do with AI",
       "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html",
       "fonte": "finance.yahoo.com",
@@ -1407,20 +1407,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-225328092.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "# Stock Market Today, Dec.  7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses\n## How the markets moved today\nThe S&P 500 (SNPINDEX:^GSPC) closed at 7,222, down 1. 02%, while Nasdaq Composite (NASDAQINDEX:^IXIC) closed at 23,826, down 1.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Asia stocks rise cautiously as AI jitters persist; RBA holds rates - Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-jitters-persist-investors-await-rba-decision-5072386",
       "fonte": "investing.com",
@@ -1435,54 +1421,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Nvidia Stock Looks Cheap, Earnings Outlook ‘Exceptionally Strong’ — So Why Did This Investor Back Off? - - Benzinga",
-      "url": "https://www.benzinga.com/news/26/12/63922307/nvidia-stock-looks-cheap-earnings-outlook-exceptionally-strong-so-why-did-this-investor-back-off",
-      "fonte": "benzinga.com",
-      "data": "2026-12-07",
-      "resumo": "Bessemer Trust, which oversees $250 billion in assets, said on Dec.  4 that Nvidia’s (NASDAQ:NVDA) earnings outlook is \"exceptionally strong\" and its valuation \"undemanding. \" Still, its portfolio managers had already cut Nvidia’s weight in certain portfolios, bringing it closer to the stock’s weight in the indexes they track.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Wall Street falls as AI jitters deepen, Nasdaq leads losses ahead of Fed decision - Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
-      "fonte": "investing.com",
-      "data": "2026-12-07",
-      "resumo": "TSLA-10. 91%\n\nIXIC-1. 50%\n\nSPCX-1.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Nasdaq Futures Rise as AI Trade Steadies",
       "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-rise-ai-trade-095100337.html",
       "fonte": "finance.yahoo.com",
       "data": "2026-12-08",
       "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets open in 35m\n\nThe Wall Street Journal\n\n# Nasdaq Futures Rise as AI Trade Steadies\n\n## Trading disclosure\n\nThe above button links to Coinbase.",
       "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "TSMC Falls 4% on Nvidia’s Taiwan Shipment Review: Strategist Says Taiwan Is “In the Firing Line”",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-falls-4-nvidia-taiwan-151949339.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "# TSMC Falls 4% on Nvidia’s Taiwan Shipment Review: Strategist Says Taiwan Is “In the Firing Line”\n## Key Takeaways\n- TSMC fell 4% after Nvidia said it is reviewing some chip shipments in Taiwan. \n- Investors are pricing in Taiwan risk, though TSMC's outlook hasn't changed. \n- Analysts expect TSMC's normalized EPS to climb from $17.",
-      "sentimento": "bearish",
       "tags": [
         "AI",
         "Market"
@@ -1511,174 +1455,6 @@
       "data": "2026-12-08",
       "resumo": "# After the November AI Sell-Off, Here's What History Says the Nasdaq Will Do in 2027\nAfter riding AI momentum for the past few years, November was a bit of a reality check for AI stocks and the tech-heavy Nasdaq Composite (NASDAQINDEX:^IXIC) index.  It finished the month down 3. 8%, its worst November since 2008.",
       "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "TSMC Stocks Fall 5.22% as Nvidia's Taiwan Shipment Review Hits Taipei",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-5-22-174809760.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "# TSMC Stocks Fall 5. 22% as Nvidia's Taiwan Shipment Review Hits Taipei\nThis article first appeared on GuruFocus. \n\nTaiwan Semiconductor Manufacturing (NYSE:TSM) American depositary shares fell 5.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "# U. S.  stock index futures rise on Nvidia relief; Fed rate hike in focus\nInvesting.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia, Microsoft and OpenAI partner to enhance AI agents: report | Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4680126-nvidia-microsoft-and-openai-partner-to-enhance-ai-agents-report",
-      "fonte": "seekingalpha.com",
-      "data": "2026-12-07",
-      "resumo": "AI workflow concept.  Artificial intelligence agent software nodes - AI technology.  3d illustration\n\nSashkinw\n\nNvidia (NVDA), Microsoft (MSFT) and OpenAI (OPENAI) are partnering with the productivity startup Notion to enhance AI agents by allowing them to share more data and context with each other, according to Bloomberg.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-shift-23-hour-025352212.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "46.    News • 5 days ago The legendary investor built Berkshire Hathaway into one of the world's most valuable companies\n47.    News • 5 days ago Marvell Technology stock slumped after narrowly beating Q3 estimates\n48.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Damos acquires TrueHorizon AI to drive the future of AI-powered commerce",
-      "url": "https://finance.yahoo.com/technology/ai/articles/damos-acquires-truehorizon-ai-drive-113000386.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "WHITEFISH, Mont. , Dec.  7, 2026 /CNW/ -- Datmos, a North American leader in commerce technology, data, artificial intelligence and digital experiences, and U.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks",
-      "url": "https://finance.yahoo.com/technology/article/jpmorgan-the-ai-supercycle-remains-intact-despite-the-sell-off-in-ai-stocks-202516943.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "In other words, the demand pipeline is enormous.  JPMorgan believes the real constraint isn't a lack of customers who want AI.  It's the industry's ability to build enough computing capacity to serve them.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Key earnings reports to watch this week: Broadcom, Adobe and more",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-week-212238792.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "- Broadcom, the heavyweight: At $34. 9B in expected quarterly revenue, it is the largest tech print of the week.  Investors will likely focus on AI-related demand commentary and guidance, not just the headline beat.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "AI Trade Unwind Crowns One Winning Sector Just Like the 2000 Dot-Com Bust Did",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-trade-unwind-crowns-one-165927949.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "Tech's losses kept growing after that.  From March 2000 to October 2002, the Nasdaq 100 fund lost 83%. \n\nOne market signal has seen two very different endings.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "AI chip pullback risks: the stocks most exposed to further downside",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-chip-pullback-risks-stocks-053446954.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "# AI chip pullback risks: the stocks most exposed to further downside\n\nInvesting. com -- Artificial intelligence stocks faced a major reckoning in October and November, as a widening scandal at Nvidia, fears of more U. S.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "TSMC Breaks Even at Just 25% Utilization and Has an “Enormous Advantage,” per SemiAnalysis. Time to Buy?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-breaks-even-just-25-041724085.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-07",
-      "resumo": "### A Lot Would Have to Go Wrong\n\nThe worries are real: a Nov.  19 US rule requires a license before TSMC makes chips at 16nm and below for Chinese designers, and investors fear AI spending is close to a peak.  But most of the slide came from other companies' news, and China was just 5% of TSMC's third-quarter revenue.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Samsung’s $15 Billion Deal Sprinkles Year-End Magic on Korea M&A - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/samsung-s-15-billion-deal-sprinkles-year-end-magic-on-korea-m-a",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-07",
-      "resumo": "# Samsung’s $15 Billion Deal Sprinkles Year-End Magic on Korea M&A\n\n## Takeaways by Bloomberg AI\n\nSouth Korea’s biggest company is poised to cut its biggest-ever deal, sprinkling some stardust on dealmakers as 2026 draws to a close. \n\nSamsung Electronics Co.  is in advanced talks to acquire Wisconsin-based Modexus Solutions Inc.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom - Bloomberg",
-      "url": "https://www.bloomberg.com/news/features/2026-12-06/ai-stock-boom-drives-macro-hedge-funds-equity-exposure-to-35-billion",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-07",
-      "resumo": "EXCLUSIVE\n\nThe Big Take\n\n# Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom\n\nMacro funds that normally offer investors returns that aren’t correlated with equity markets are increasingly exposed to tech stocks. \n\nAs markets waited last week for Nvidia Corp.  Chief Executive Officer Jensen Huang’s public hearings before the US Congress, they were sideswiped by a new worry over artificial intelligence.",
-      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"
