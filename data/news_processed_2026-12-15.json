@@ -3,15 +3,85 @@
     "versao": "1.0",
     "data": "2026-12-15",
     "total_noticias": 10,
-    "gerado_em": "2026-12-15T07:22:42.472522"
+    "gerado_em": "2026-12-15T22:35:45.247514"
   },
   "noticias": [
     {
-      "titulo": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "titulo": "Oracle’s make-or-break moment: Can earnings save its stock and the AI trade?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-break-moment-earnings-save-120815736.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-14",
+      "resumo": "# Oracle’s make-or-break moment: Can earnings save its stock and the AI trade. \n## Trading disclosure\nOur AI stock portfolio is beating the S&P 500 by 118%.  Discover the stocks we're buying and the opportunities we're watching next.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/got-1-000-3-magnificent-000102805.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-15",
+      "resumo": "# Got $1,000.  3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030. \n## 1.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Cloudflare Lands Record $8.6 Billion AI Deal With Mystery Customer",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-lands-record-8-6-001310769.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-15",
+      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets closed\n\nMarketBeat\n\n# Cloudflare Lands Record $8.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Why Cloudflare's $8.6B AI deal will be 'good for them'",
+      "url": "https://finance.yahoo.com/video/why-cloudflares-86b-ai-deal-will-be-good-for-them-141033939.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-15",
+      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets closed\n\nYahoo Finance Video\n\n# Why Cloudflare's $8.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Cloudflare stock jumps after landing an $8.6B AI deal, its biggest ever",
+      "url": "https://finance.yahoo.com/markets/stocks/article/cloudflare-stock-jumps-after-landing-an-86b-ai-deal-its-biggest-ever-154118466.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-15",
+      "resumo": "# Cloudflare stock jumps after landing an $8. 6B AI deal, its biggest ever\n## Trading disclosure\nThe cloud services and cybersecurity company rose 7% on Tuesday morning after announcing that it had entered into a seven-year agreement worth more than $8. 6 billion with an unnamed US-based AI lab.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says - CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
       "fonte": "cnbc.com",
       "data": "2026-12-14",
-      "resumo": "# AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says\n## The next boom\n“We could see fewer data center builds initiated in 2031 than in 2027 because the need for additional capacity might diminish,” he said.  “But the second- and third-order effects could be very positive for economic growth. ”\n\nJust as it has ripped through the stock and debt markets, the AI boom has been a driving force in mergers.",
+      "resumo": "In this article\n\nNvidia could help the Philadelphia Semiconductor Index find a bottom by cutting its revenue forecast, Aadil Ebrahim, head of equities at Klay Group, told CNBC. \n\nAs the most prominent chipmaker, Nvidia could help reset expectations for the broader sector by lowering its forecast, he said.  The SOX index, a barometer for chip stocks, closed Friday about 37% below its June 22 peak.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -21,39 +91,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Key earnings reports for the week of Dec 14–18, 2026",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-week-dec-211121578.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-14",
-      "resumo": "# Key earnings reports for the week of Dec 14–18, 2026\n## Trading disclosure\nOur AI stock portfolio is beating the S&P 500 by 118%.  Discover the stocks we're buying and the opportunities we're watching next.  Exclusive for Yahoo.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "HRTG Partners to Acquire $29 Billion Energy Investor EIG in AI-Driven Deal - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/hrtg-acquires-29-billion-energy-infrastructure-investor-eig",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-14",
-      "resumo": "# HRTG Acquires $29 Billion Energy Infrastructure Investor EIG\nHRTG Partners, formerly the wealth-management arm of venture firm Sequoia Capital, agreed to buy energy investor EIG Partners as artificial intelligence fuels boom times for power financiers. \n\nThe transaction announced Monday knits together a firm that has invested in electricity producers and gas pipelines with one associated with Silicon Valley’s deepest pockets.  The deal values EIG at $1 billion to $1.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "TSMC Stocks Rise 1.08% After Record November Revenue Jumps 63.5%",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-rise-1-08-165837373.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-14",
-      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets open in 7h 8m\n\nGuruFocus.",
+      "titulo": "Nvidia: Sell Rating Is Gone, And So Is The Aura Of Invincibility (NASDAQ:NVDA) - Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4978049-nvidia-sell-rating-is-gone-and-so-is-the-aura-of-invincibility",
+      "fonte": "seekingalpha.com",
+      "data": "2026-12-15",
+      "resumo": "## Summary\n* I no longer rate Nvidia Corporation a Sell after its steep decline, but uncertainty and downside risk prevent a Buy rating. \n* NVDA trades at 13. 7 times earnings; mid-to-high single-digit free cash flow growth supports fair value, though a bearish scenario implies $50–$100.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -63,81 +105,39 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/NVDA",
+      "titulo": "Nvidia needs to lower 2027 guidance to reset expectations: Klay Group - CNBC",
+      "url": "https://www.cnbc.com/video/2026/12/14/nvidia-needs-to-lower-2027-guidance-to-reset-expectations-klay-group.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-14",
+      "resumo": "watch now\n\n# Nvidia needs to lower 2027 guidance to reset expectations: Klay Group\n\nKlay Group's Aadil Ebrahim says Nvidia shares could fall at first if the company cuts its outlook, though lower expectations could eventually help the stock find a floor.  He also says AMD, Google and Broadcom could get more chipmaking capacity if Nvidia pulls back. \n\n04:23\n\n19 minutes ago.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "I'm Buying 3 AI Stocks That The OpenAI Scare Left On Sale",
+      "url": "https://seekingalpha.com/article/4977704-im-buying-3-ai-stocks-that-openai-scare-left-on-sale",
+      "fonte": "seekingalpha.com",
+      "data": "2026-12-14",
+      "resumo": "# I'm Buying 3 AI Stocks That The OpenAI Scare Left On Sale\n## Summary\n*   Buy Broadcom, Celestica, and Coherent across three AI infrastructure bottlenecks, while remaining neutral on broad tech. \n*   Custom AI chip demand exceeds supply: AVGO reported 245% quarterly AI revenue growth and projects $125 billion in fiscal 2027 AI revenue. \n*   Price targets are $460 for AVGO, $258 for CLS, and $300 for COHR; AVGO offers the most certainty, while CLS warrants a smaller position.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Wall Street's Favorite AI Stocks for 2027, and the 1 I'd Skip",
+      "url": "https://finance.yahoo.com/technology/ai/articles/wall-streets-favorite-ai-stocks-182402246.html?fr=sycsrp_catchall",
       "fonte": "finance.yahoo.com",
       "data": "2026-12-15",
-      "resumo": "# NVIDIA Corporation (NVDA)\n## NVIDIA Corporation Overview Semiconductors / Technology\nIt has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver.  It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms.  NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-14",
-      "resumo": "# U. S.  stock futures rise as Wall St nurses weekly losses on AI, rate jitters\nInvesting.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Bank of America Sends a Chilling Warning to Nvidia Stock Investors",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-sends-chilling-warning-162621427.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-14",
-      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets open in 7h 8m\n\nGuruFocus.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-46-no-012002531.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-15",
-      "resumo": "# Nvidia Stock Is Down 46%.  Is It a No-Brainer Buy at $127 or a Value Trap. \n## Nvidia's growth story is still strong\nDuring the third quarter of fiscal 2027 (ended Oct.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nasdaq Sell-Off: History Says This Is the Best Investing Move to Make Going Into 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-sell-off-history-says-190502005.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-14",
-      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets open in 7h 8m\n\nMotley Fool\n\n# Nasdaq Sell-Off: History Says This Is the Best Investing Move to Make Going Into 2027\n\n## Trading disclosure\n\nThe above button links to Coinbase.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Masa Son's AI stress test",
-      "url": "https://www.ft.com/content/28a8f10a-e0d0-45af-b111-14c6f3314020",
-      "fonte": "ft.com",
-      "data": "2026-12-15",
-      "resumo": "EIG, one of the pioneering energy private equity firms, on Monday announced it has agreed to be acquired by HRTG Partners, the firm formerly called Sequoia.",
+      "resumo": "# Wall Street's Favorite AI Stocks for 2027, and the 1 I'd Skip\n## Two cloud landlords Wall Street can't quit\nAlphabet is the most complete AI stack on my list because it makes the chips, models, and products people actually use.  Google Cloud revenue more than doubled to $30. 7 billion, the Gemini app reached 1 billion users, and search query growth hit its fastest pace in five years.",
       "sentimento": "neutral",
       "tags": [
         "AI",

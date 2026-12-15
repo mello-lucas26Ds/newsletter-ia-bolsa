@@ -1,178 +1,180 @@
 # Newsletter IA Bolsa — 2026-12-15
 
-**Gerado em:** 15/12/2026 07:22
+**Gerado em:** 15/12/2026 22:35
 **Total:** 10 noticias
 **Fonte dos dados:** Tavily API + Groq AI
 
 ---
 
-## 1. AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says
+## 1. Oracle’s make-or-break moment: Can earnings save its stock and the AI trade?
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# Oracle’s make-or-break moment: Can earnings save its stock and the AI trade. 
+## Trading disclosure
+Our AI stock portfolio is beating the S&P 500 by 118%.  Discover the stocks we're buying and the opportunities we're watching next.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/oracle-break-moment-earnings-save-120815736.html)
+
+---
+
+## 2. Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030.
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# Got $1,000.  3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030. 
+## 1.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/got-1-000-3-magnificent-000102805.html)
+
+---
+
+## 3. Cloudflare Lands Record $8.6 Billion AI Deal With Mystery Customer
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Oops, something went wrong
+
+Crypto
+AI
+
+### U. S.  markets closed
+
+MarketBeat
+
+# Cloudflare Lands Record $8.
+
+[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/cloudflare-lands-record-8-6-001310769.html)
+
+---
+
+## 4. Why Cloudflare's $8.6B AI deal will be 'good for them'
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Oops, something went wrong
+
+Crypto
+AI
+
+### U. S.  markets closed
+
+Yahoo Finance Video
+
+# Why Cloudflare's $8.
+
+[Ler noticia completa](https://finance.yahoo.com/video/why-cloudflares-86b-ai-deal-will-be-good-for-them-141033939.html)
+
+---
+
+## 5. Cloudflare stock jumps after landing an $8.6B AI deal, its biggest ever
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🟢 BULLISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# Cloudflare stock jumps after landing an $8. 6B AI deal, its biggest ever
+## Trading disclosure
+The cloud services and cybersecurity company rose 7% on Tuesday morning after announcing that it had entered into a seven-year agreement worth more than $8. 6 billion with an unnamed US-based AI lab.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/article/cloudflare-stock-jumps-after-landing-an-86b-ai-deal-its-biggest-ever-154118466.html)
+
+---
+
+## 6. Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says - CNBC
 
 **Fonte:** cnbc.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says
-## The next boom
-“We could see fewer data center builds initiated in 2031 than in 2027 because the need for additional capacity might diminish,” he said.  “But the second- and third-order effects could be very positive for economic growth. ”
+In this article
 
-Just as it has ripped through the stock and debt markets, the AI boom has been a driving force in mergers.
+Nvidia could help the Philadelphia Semiconductor Index find a bottom by cutting its revenue forecast, Aadil Ebrahim, head of equities at Klay Group, told CNBC. 
 
-[Ler noticia completa](https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html)
+As the most prominent chipmaker, Nvidia could help reset expectations for the broader sector by lowering its forecast, he said.  The SOX index, a barometer for chip stocks, closed Friday about 37% below its June 22 peak.
 
----
-
-## 2. Key earnings reports for the week of Dec 14–18, 2026
-
-**Fonte:** finance.yahoo.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-# Key earnings reports for the week of Dec 14–18, 2026
-## Trading disclosure
-Our AI stock portfolio is beating the S&P 500 by 118%.  Discover the stocks we're buying and the opportunities we're watching next.  Exclusive for Yahoo.
-
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-week-dec-211121578.html)
+[Ler noticia completa](https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html)
 
 ---
 
-## 3. HRTG Partners to Acquire $29 Billion Energy Investor EIG in AI-Driven Deal - Bloomberg
+## 7. Nvidia: Sell Rating Is Gone, And So Is The Aura Of Invincibility (NASDAQ:NVDA) - Seeking Alpha
 
-**Fonte:** bloomberg.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-# HRTG Acquires $29 Billion Energy Infrastructure Investor EIG
-HRTG Partners, formerly the wealth-management arm of venture firm Sequoia Capital, agreed to buy energy investor EIG Partners as artificial intelligence fuels boom times for power financiers. 
-
-The transaction announced Monday knits together a firm that has invested in electricity producers and gas pipelines with one associated with Silicon Valley’s deepest pockets.  The deal values EIG at $1 billion to $1.
-
-[Ler noticia completa](https://www.bloomberg.com/news/articles/2026-12-14/hrtg-acquires-29-billion-energy-infrastructure-investor-eig)
-
----
-
-## 4. TSMC Stocks Rise 1.08% After Record November Revenue Jumps 63.5%
-
-**Fonte:** finance.yahoo.com  
+**Fonte:** seekingalpha.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-Oops, something went wrong
+## Summary
+* I no longer rate Nvidia Corporation a Sell after its steep decline, but uncertainty and downside risk prevent a Buy rating. 
+* NVDA trades at 13. 7 times earnings; mid-to-high single-digit free cash flow growth supports fair value, though a bearish scenario implies $50–$100.
 
-Crypto
-AI
-
-### U. S.  markets open in 7h 8m
-
-GuruFocus.
-
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-rise-1-08-165837373.html)
+[Ler noticia completa](https://seekingalpha.com/article/4978049-nvidia-sell-rating-is-gone-and-so-is-the-aura-of-invincibility)
 
 ---
 
-## 5. NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo Finance
+## 8. Nvidia needs to lower 2027 guidance to reset expectations: Klay Group - CNBC
 
-**Fonte:** finance.yahoo.com  
+**Fonte:** cnbc.com  
+**Sentimento:** 🔴 BEARISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+watch now
+
+# Nvidia needs to lower 2027 guidance to reset expectations: Klay Group
+
+Klay Group's Aadil Ebrahim says Nvidia shares could fall at first if the company cuts its outlook, though lower expectations could eventually help the stock find a floor.  He also says AMD, Google and Broadcom could get more chipmaking capacity if Nvidia pulls back. 
+
+04:23
+
+19 minutes ago.
+
+[Ler noticia completa](https://www.cnbc.com/video/2026/12/14/nvidia-needs-to-lower-2027-guidance-to-reset-expectations-klay-group.html)
+
+---
+
+## 9. I'm Buying 3 AI Stocks That The OpenAI Scare Left On Sale
+
+**Fonte:** seekingalpha.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# NVIDIA Corporation (NVDA)
-## NVIDIA Corporation Overview Semiconductors / Technology
-It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver.  It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms.  NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.
+# I'm Buying 3 AI Stocks That The OpenAI Scare Left On Sale
+## Summary
+*   Buy Broadcom, Celestica, and Coherent across three AI infrastructure bottlenecks, while remaining neutral on broad tech. 
+*   Custom AI chip demand exceeds supply: AVGO reported 245% quarterly AI revenue growth and projects $125 billion in fiscal 2027 AI revenue. 
+*   Price targets are $460 for AVGO, $258 for CLS, and $300 for COHR; AVGO offers the most certainty, while CLS warrants a smaller position.
 
-[Ler noticia completa](https://finance.yahoo.com/quote/NVDA)
+[Ler noticia completa](https://seekingalpha.com/article/4977704-im-buying-3-ai-stocks-that-openai-scare-left-on-sale)
 
 ---
 
-## 6. U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters
+## 10. Wall Street's Favorite AI Stocks for 2027, and the 1 I'd Skip
 
 **Fonte:** finance.yahoo.com  
 **Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# U. S.  stock futures rise as Wall St nurses weekly losses on AI, rate jitters
-Investing.
+# Wall Street's Favorite AI Stocks for 2027, and the 1 I'd Skip
+## Two cloud landlords Wall Street can't quit
+Alphabet is the most complete AI stack on my list because it makes the chips, models, and products people actually use.  Google Cloud revenue more than doubled to $30. 7 billion, the Gemini app reached 1 billion users, and search query growth hit its fastest pace in five years.
 
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html)
-
----
-
-## 7. Bank of America Sends a Chilling Warning to Nvidia Stock Investors
-
-**Fonte:** finance.yahoo.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-Oops, something went wrong
-
-Crypto
-AI
-
-### U. S.  markets open in 7h 8m
-
-GuruFocus.
-
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/bank-america-sends-chilling-warning-162621427.html)
-
----
-
-## 8. Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?
-
-**Fonte:** finance.yahoo.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-# Nvidia Stock Is Down 46%.  Is It a No-Brainer Buy at $127 or a Value Trap. 
-## Nvidia's growth story is still strong
-During the third quarter of fiscal 2027 (ended Oct.
-
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-46-no-012002531.html)
-
----
-
-## 9. Nasdaq Sell-Off: History Says This Is the Best Investing Move to Make Going Into 2027
-
-**Fonte:** finance.yahoo.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-Oops, something went wrong
-
-Crypto
-AI
-
-### U. S.  markets open in 7h 8m
-
-Motley Fool
-
-# Nasdaq Sell-Off: History Says This Is the Best Investing Move to Make Going Into 2027
-
-## Trading disclosure
-
-The above button links to Coinbase.
-
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/nasdaq-sell-off-history-says-190502005.html)
-
----
-
-## 10. Masa Son's AI stress test
-
-**Fonte:** ft.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-EIG, one of the pioneering energy private equity firms, on Monday announced it has agreed to be acquired by HRTG Partners, the firm formerly called Sequoia.
-
-[Ler noticia completa](https://www.ft.com/content/28a8f10a-e0d0-45af-b111-14c6f3314020)
+[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/wall-streets-favorite-ai-stocks-182402246.html?fr=sycsrp_catchall)
 
 ---

@@ -494,5 +494,45 @@
   "https://www.ft.com/content/28a8f10a-e0d0-45af-b111-14c6f3314020": {
     "hash": "29ba96002591ef65571316f51ae22f2b",
     "visto_em": "2026-12-15"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/oracle-break-moment-earnings-save-120815736.html": {
+    "hash": "9a028e0e7a5f0fdb840e43b3311f60e0",
+    "visto_em": "2026-12-15"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/got-1-000-3-magnificent-000102805.html": {
+    "hash": "f6bcfe6da781d364d7687061f4b2c1f4",
+    "visto_em": "2026-12-15"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/cloudflare-lands-record-8-6-001310769.html": {
+    "hash": "2691fd5d19273dccb0c94033ee4b9ebd",
+    "visto_em": "2026-12-15"
+  },
+  "https://finance.yahoo.com/video/why-cloudflares-86b-ai-deal-will-be-good-for-them-141033939.html": {
+    "hash": "3d2ac699022659b2848ec81b40b0de20",
+    "visto_em": "2026-12-15"
+  },
+  "https://finance.yahoo.com/markets/stocks/article/cloudflare-stock-jumps-after-landing-an-86b-ai-deal-its-biggest-ever-154118466.html": {
+    "hash": "04399b69583552a96749413346334856",
+    "visto_em": "2026-12-15"
+  },
+  "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html": {
+    "hash": "de1e52e11b0dab7e6d969aa38c0f22e7",
+    "visto_em": "2026-12-15"
+  },
+  "https://seekingalpha.com/article/4978049-nvidia-sell-rating-is-gone-and-so-is-the-aura-of-invincibility": {
+    "hash": "a51e6cbcb85746578ad994c498ff17fa",
+    "visto_em": "2026-12-15"
+  },
+  "https://www.cnbc.com/video/2026/12/14/nvidia-needs-to-lower-2027-guidance-to-reset-expectations-klay-group.html": {
+    "hash": "e4576948a9a559e271c7942c678f4193",
+    "visto_em": "2026-12-15"
+  },
+  "https://seekingalpha.com/article/4977704-im-buying-3-ai-stocks-that-openai-scare-left-on-sale": {
+    "hash": "78032ace5f18bdbf0e04413ce1ca3e12",
+    "visto_em": "2026-12-15"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/wall-streets-favorite-ai-stocks-182402246.html?fr=sycsrp_catchall": {
+    "hash": "34d0a2a156596979dee3bb30f8b4bdf2",
+    "visto_em": "2026-12-15"
   }
 }
