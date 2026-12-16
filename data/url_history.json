@@ -1,76 +1,4 @@
 {
-  "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-rise-ai-trade-095100337.html": {
-    "hash": "0cafeb39cd6470e68ccf9f33b15c3dfc",
-    "visto_em": "2026-12-08"
-  },
-  "https://www.investing.com/equities/c3-ai-inc-earnings": {
-    "hash": "434209cf8b74b4067fe2681bd7f9d0fb",
-    "visto_em": "2026-12-08"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/tsmc-falls-4-nvidia-taiwan-151949339.html": {
-    "hash": "e53dd8bda39d4e1199137139ceb6d605",
-    "visto_em": "2026-12-08"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/morningstar-says-7-ai-stocks-092102240.html": {
-    "hash": "695f2fdab648c1f67ec8b8012ff576b8",
-    "visto_em": "2026-12-08"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/november-ai-sell-off-heres-080502960.html": {
-    "hash": "802cd7a6a0f6d7cae24d8a9b0accfd7f",
-    "visto_em": "2026-12-08"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-5-22-174809760.html": {
-    "hash": "bb1448c76254987f0a600fa4afceca40",
-    "visto_em": "2026-12-08"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html": {
-    "hash": "3d1f09700ae131adbdd717bdb4f40fd7",
-    "visto_em": "2026-12-08"
-  },
-  "https://seekingalpha.com/news/4680126-nvidia-microsoft-and-openai-partner-to-enhance-ai-agents-report": {
-    "hash": "90641eff7d7c047e29f7541fdaed0ec1",
-    "visto_em": "2026-12-08"
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap": {
-    "hash": "b186165726e32def0ebfef6446c6972e",
-    "visto_em": "2026-12-08"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/db-partners-alphasense-ai-drive-141800703.html": {
-    "hash": "b484ed264b453a3591a1a2e98df65d14",
-    "visto_em": "2026-12-08"
-  },
-  "https://m.economictimes.com/tech/technology/us-defense-tech-boom-heads-for-shakeout-as-startups-fight-for-pentagon-dollars/articleshow/136546491.cms": {
-    "hash": "993830538784080056e030b5a7acfe5d",
-    "visto_em": "2026-12-08"
-  },
-  "https://www.reuters.com/legal/transactional/view-tesla-spacex-end-merger-talks-2026-12-07": {
-    "hash": "8cd62e33308abf27b6d18756fac51513",
-    "visto_em": "2026-12-08"
-  },
-  "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html": {
-    "hash": "8bd04999c35aed1248a7923a8589dea5",
-    "visto_em": "2026-12-08"
-  },
-  "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates": {
-    "hash": "6137b7ecff9ef18fb3dd992e977f33df",
-    "visto_em": "2026-12-08"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-225328092.html": {
-    "hash": "5d8b7291c0231442ec207ac823173f71",
-    "visto_em": "2026-12-08"
-  },
-  "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-jitters-persist-investors-await-rba-decision-5072386": {
-    "hash": "97a2f8b76b5075885e83c60ea2bc70bb",
-    "visto_em": "2026-12-08"
-  },
-  "https://www.benzinga.com/news/26/12/63922307/nvidia-stock-looks-cheap-earnings-outlook-exceptionally-strong-so-why-did-this-investor-back-off": {
-    "hash": "3993a0a8aedab69f368a466c18c79971",
-    "visto_em": "2026-12-08"
-  },
-  "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805": {
-    "hash": "52019e6982c1d54d0ad75ba184df0c3b",
-    "visto_em": "2026-12-08"
-  },
   "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-8-221103315.html": {
     "hash": "1f15f006cf42e66c4b702f3e849dbac2",
     "visto_em": "2026-12-09"
@@ -534,5 +462,45 @@
   "https://finance.yahoo.com/technology/ai/articles/wall-streets-favorite-ai-stocks-182402246.html?fr=sycsrp_catchall": {
     "hash": "34d0a2a156596979dee3bb30f8b4bdf2",
     "visto_em": "2026-12-15"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/tsmc-just-11-november-sales-130747823.html": {
+    "hash": "2df2bbf4935b652f8adc932abdcd9103",
+    "visto_em": "2026-12-16"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/3-best-artificial-intelligence-ai-215201436.html": {
+    "hash": "ebfd10459a68b53f6bf78d6b4b6b35d5",
+    "visto_em": "2026-12-16"
+  },
+  "https://uk.finance.yahoo.com/news/tsmc-stocks-fall-1-21-185734818.html": {
+    "hash": "850e08053e603178f7d42c85492894b1",
+    "visto_em": "2026-12-16"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/ingram-micro-expands-partnership-google-140000370.html": {
+    "hash": "899e7f570f58d94294bc8dc5b889e091",
+    "visto_em": "2026-12-16"
+  },
+  "https://seekingalpha.com/article/4977761-2027-tech-sector-outlook-this-is-the-time-to-buy-ai": {
+    "hash": "0477ccef77c7cb762644f11310044470",
+    "visto_em": "2026-12-16"
+  },
+  "https://www.ft.com/content/847bf540-6066-4970-a1ce-6e5ccb2ce775?syn-25a6b1a6=1": {
+    "hash": "d13f02f04e54a867ba51b198d9cdc047",
+    "visto_em": "2026-12-16"
+  },
+  "https://seekingalpha.com/news/4682531-new-york-times-expands-google-partnership-to-include-ai-content-deal": {
+    "hash": "9f43b8cdd1b20b0fb8c0b1afe6839fb1",
+    "visto_em": "2026-12-16"
+  },
+  "https://br.investing.com/indices/bovespa-historical-data": {
+    "hash": "afb9a7631f6977083d0ae6e477279132",
+    "visto_em": "2026-12-16"
+  },
+  "https://valor.globo.com/financas/noticia/2026/12/11/ibovespa-avanca-com-alivio-no-petroleo-e-nos-juros-futuros-petrobras-cai-mais-de-2percent.ghtml": {
+    "hash": "43b06af8e2fc8ed97fa4fc399677a5db",
+    "visto_em": "2026-12-16"
+  },
+  "https://www.moneytimes.com.br/cotacao/ibov": {
+    "hash": "b6942d23024d8421777346ca520a498e",
+    "visto_em": "2026-12-16"
   }
 }
