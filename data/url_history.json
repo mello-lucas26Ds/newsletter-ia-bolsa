@@ -502,5 +502,25 @@
   "https://www.moneytimes.com.br/cotacao/ibov": {
     "hash": "b6942d23024d8421777346ca520a498e",
     "visto_em": "2026-12-16"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year": {
+    "hash": "fe9ab37a3fa1a12c7a22c6decf629a5e",
+    "visto_em": "2026-12-16"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/private-equity-exit-pressure-ai-160000689.html": {
+    "hash": "ddc78059d155ddce902136c96d607329",
+    "visto_em": "2026-12-16"
+  },
+  "https://au.finance.yahoo.com/news/tsmc-stocks-fall-1-21-185734818.html": {
+    "hash": "1a4a4a4a114ae93503d0239b3edd22f4",
+    "visto_em": "2026-12-16"
+  },
+  "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8": {
+    "hash": "992524032e47c028fb1d7581e0d33952",
+    "visto_em": "2026-12-16"
+  },
+  "https://seekingalpha.com/article/4978096-the-ai-selloff-has-gone-too-far-3-top-stocks-to-buy": {
+    "hash": "e623355fb957083488ccb703c0c15041",
+    "visto_em": "2026-12-16"
   }
 }

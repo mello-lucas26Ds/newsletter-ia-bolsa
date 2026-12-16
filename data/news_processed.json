@@ -2,10 +2,80 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-16",
-    "total_noticias": 105,
-    "gerado_em": "2026-12-16T04:40:14.991723"
+    "total_noticias": 110,
+    "gerado_em": "2026-12-16T19:47:43.974451"
   },
   "noticias": [
+    {
+      "titulo": "AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-16",
+      "resumo": "EXCLUSIVE\n\nDeals\n\n# AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year\n\nWall Street came to the cusp of a dealmaking record in 2026, after another year of blockbuster M&A tied to the rapid and still largely unchecked rise of artificial intelligence. \n\nFrom the megamergers of Marvell Technology Inc.  and Lumentum Holdings Inc.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Private Equity Exit Pressure, AI Disruption, and Rising Borrowing Costs to Shape 2027 M&A Market, Datasite Reports",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/private-equity-exit-pressure-ai-160000689.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-15",
+      "resumo": "# Private Equity Exit Pressure, AI Disruption, and Rising Borrowing Costs to Shape 2027 M&A Market, Datasite Reports\nMINNEAPOLIS, Dec.  15, 2026 (GLOBE NEWSWIRE) -- Private equity firms face mounting pressure to sell thousands of aging investments in 2027 as elevated borrowing costs, artificial intelligence (AI) disruption, and political uncertainty reshape the mergers and acquisitions (M&A) market.  This is according to findings from Deal Drivers: Americas 2027 Outlook, a new report from Datasite, the essential infrastructure and intelligence platform for M&A.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares",
+      "url": "https://au.finance.yahoo.com/news/tsmc-stocks-fall-1-21-185734818.html",
+      "fonte": "au.finance.yahoo.com",
+      "data": "2026-12-15",
+      "resumo": "Something went wrong\n\n### Australia markets open in 3h 13m\n\nGuruFocus. com\n\n# TSMC Stocks Fall 1. 21% as Nvidia China Shipment Report Hits Taiwan Chip Shares\n\nThis article first appeared on GuruFocus.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Dow, Nasdaq Erase 2026 Gains Amid Inflation and AI Anxiety",
+      "url": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8",
+      "fonte": "wsj.com",
+      "data": "2026-12-15",
+      "resumo": "The Dow and Nasdaq lost all their gains for 2026 as investors are closing the year out with anxiety around artificial-intelligence and inflation..",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "The AI Selloff Has Gone Too Far: 3 Top Stocks To Buy - Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4978096-the-ai-selloff-has-gone-too-far-3-top-stocks-to-buy",
+      "fonte": "seekingalpha.com",
+      "data": "2026-12-15",
+      "resumo": "* We highlight three Strong Buy-rated stocks offering complementary exposure to sustained AI infrastructure spending across memory, advanced processors, and computing and networking. \n* Looking for a portfolio of ideas like this one.  Members of Alpha Picks get exclusive access to our subscriber-only portfolios.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "TSMC Is Up Just 11% in a Year as November Sales Jumped 63.5%. Time to Load Up?",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-just-11-november-sales-130747823.html",
