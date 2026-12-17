@@ -1,11 +1,151 @@
 {
   "meta": {
     "versao": "1.0",
-    "data": "2026-12-16",
-    "total_noticias": 110,
-    "gerado_em": "2026-12-16T19:47:43.974451"
+    "data": "2026-12-17",
+    "total_noticias": 103,
+    "gerado_em": "2026-12-17T09:13:53.131204"
   },
   "noticias": [
+    {
+      "titulo": "NVIDIA Corporation, NVDA:NSQ profile - FT.com",
+      "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=NVDA%3ANSQ",
+      "fonte": "markets.ft.com",
+      "data": "2026-12-15",
+      "resumo": "# About the company\nIts technology stack includes the foundational NVIDIA CUDA development platform that runs on all NVIDIA GPUs, as well as hundreds of domain-specific software libraries, frameworks, algorithms, software development kits (SDKs), and application programming interfaces (APIs).  Its platforms address four markets, which include Data Center, Gaming, Professional Visualization, and Automotive. \n- Revenue in USD (TTM)361.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock Market Today: Dow, Nasdaq Futures Rise; Oracle Earnings in Focus— Live Updates - WSJ",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026",
+      "fonte": "wsj.com",
+      "data": "2026-12-15",
+      "resumo": "Dec.  15, 2026 at 7:52am ET\n\n# Stock Market Today: Oracle Earnings Give Stock Futures a Lift\n\n## Results reassured on AI compute demand from Big Tech\n\nStock futures are rising, fueled by a strong report card from Oracle. \n\nAfter the U.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead - CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-16",
+      "resumo": "\"The case for U. K.  equity exposure within a balanced portfolio is not lost, given the scope for share price gains, thanks to earnings and dividend growth over time,\" he said.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "More Americans Are Raiding 401(k) Piggy Banks - WSJ",
+      "url": "https://www.wsj.com/finance/investing/more-americans-are-raiding-401-k-piggy-banks-95061655",
+      "fonte": "wsj.com",
+      "data": "2026-12-15",
+      "resumo": "Investors liked what they heard from Oracle Monday afternoon.  The AI “hyperscaler,” whose officially investment-grade debt has traded like junk recently, said it is fully-funded through 2030 and wouldn’t need to raise fresh capital for now.  The report helped send stock futures higher overnight by calming overall AI-financing fears.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Jim Cramer's top 10 things to watch in the stock market Tuesday - CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-15",
+      "resumo": "When Microsoft ended its GPU rental agreement , Oracle was recontracted them at a 12% premium within hours.  Free cash flow was negative $24 billion, but burn should moderate from here.  Shares linked to OpenAI.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+      "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
+      "fonte": "ft.com",
+      "data": "2026-12-16",
+      "resumo": "# Popular Searches\n*   US\nSections\n    *   US Home\n    *   US Economy\n    *   US Companies\n    *   US Politics & Policy\nMost Read\n    *   ‘The pure Trump show’: US rebuffs Ukraine in fractious G20 summit\n    *   Alleged conman inserted himself into US-Iran talks\n    *   Why strongmen are so weak abroad\n    *   Top Fed official warns of threat to financial stability from AI boom\n    *   Howard Lutnick: Trump’s hard-charging dealmaker in the hot seat over Nvidia\n*   Companies\nSections\n    *   Companies Home\n    *   Energy\n    *   Financials\n    *   Health\n    *   Industrials\n    *   Media\n    *   Professional Services\n    *   Retail & Consumer\n    *   Tech Sector\n    *   Telecoms\n    *   Transport\nMost Read [. ] *   Ex-Lloyd’s CEO sues for £10mn over cycling brain injury\n    *   BBC told to move HQ out of London as part of new funding deal\n    *   Every UK household to pay £150 levy to fund the BBC\n    *   The battle to end Eurostar’s monopoly\n    *   Argentine ‘WWIII refuge’ owners buy one of country’s largest estates\n*   Tech\nSections\n    *   Tech Home\n    *   Artificial intelligence\n    *   Semiconductors\n    *   Cyber Security\n    *   Social Media\nMost Read\n    *   Top Fed official warns of threat to financial stability from AI boom\n    *   Nvidia stock halves from October’s record high\n    *   OpenAI’s Skydive hailed as new breakthrough in consumer AI\n    *   Bootleggers sell access to Anthropic’s Claude in China\n    *   Nvidia executive takes on duties of employee Huang had affair with [. ] \n# > Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal\n## Top sections\n*   Home\n*   WorldShow more World \n    *   Middle East war\n    *   Global Economy\n    *   UK\n    *   US\n    *   China\n    *   Africa\n    *   Asia Pacific\n    *   Emerging Markets\n    *   Europe\n    *   War in Ukraine\n    *   Americas\n    *   Middle East & North Africa\n*   USShow more US \n    *   US Economy\n    *   US Companies\n    *   US Politics & Policy\n*   CompaniesShow more Companies \n    *   Energy\n    *   Financials\n    *   Health\n    *   Industrials\n    *   Media\n    *   Professional Services\n    *   Retail & Consumer\n    *   Tech Sector\n    *   Telecoms\n    *   Transport\n*   TechShow more Tech \n    *   Artificial intelligence\n    *   Semiconductors\n    *   Cyber Security\n    *   Social Media.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Advanced Micro Devices, Inc. (AMD) Earnings Dates & Report ...",
+      "url": "https://seekingalpha.com/symbol/AMD/earnings",
+      "fonte": "seekingalpha.com",
+      "data": "2026-12-17",
+      "resumo": "Advanced Micro Devices, Inc.  (AMD) earnings report: revenue, EPS, surprise, history, news and analysis..",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Taiwan Semiconductor Manufacturing Company Limited (TSM) Stock Price, News, Quote & History - Yahoo Finance",
+      "url": "https://ca.finance.yahoo.com/quote/TSM",
+      "fonte": "ca.finance.yahoo.com",
+      "data": "2026-12-16",
+      "resumo": "# Taiwan Semiconductor Manufacturing Company Limited (TSM) Stock Price, News, Quote & History - Yahoo Finance\n## Earnings\n| Date | Actual | Estimate | Fiscal quarter | Calendar quarter | Difference | Surprise pct | Period end date | Reported date |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 4Q2025 | 3. 14 | 2. 98 | 4Q2025 | 4Q2025 | 0.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Ibovespa perde os 164 mil pontos com tombo da Vale, em dia de aversão a risco em NY | Finanças | Valor Econômico",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/14/ibovespa-perde-os-164-mil-pontos-com-tombo-da-vale-em-dia-de-aversao-a-risco-em-ny.ghtml",
+      "fonte": "valor.globo.com",
+      "data": "2026-12-14",
+      "resumo": "# Ibovespa perde os 164 mil pontos com tombo da Vale, em dia de aversão a risco em NY\n## Frustração com as medidas de ajuste fiscal manteve a cautela entre os investidores, em um pregão de liquidez reduzida pela proximidade do fim do ano\n\nBruna Furlani\n\nAtualizado\n\nB3 bolsa ações mercados Ibovespa\n\nA queda de mais de 4% das ações da Vale, acompanhada do recuo de outras blue chips, empurrou o Ibovespa para o campo negativo nesta segunda-feira, ampliando a desvalorização do índice pela terceira sessão consecutiva.  A frustração com as medidas de ajuste fiscal manteve a cautela entre os investidores, em um pregão de liquidez reduzida pela proximidade do fim do ano.  [.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh - Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-5088818",
+      "fonte": "investing.com",
+      "data": "2026-12-16",
+      "resumo": "+3. 61\n\n+1. 00%\n\nAMZN\n\n250.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year - Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year",
@@ -166,20 +306,6 @@
       "fonte": "seekingalpha.com",
       "data": "2026-12-15",
       "resumo": "# New York Times expands Google partnership to include AI content deal\nTraffic Going Past New York Times Building in New York City\n\nAnne Czichos/iStock Editorial via Getty Images\n\nThe New York Times Company (NYT) on Monday said it has expanded its commercial relationship with Google (GOOG) to include an agreement allowing the technology company to use licensed content from the newspaper in its artificial intelligence\n\n## Recommended For You\n\n## Follow us\n\n## Download our app\n\nQR code to download the Seeking Alpha mobile app\n\nScan the QR code to download the mobile app.  [. ] \n\n## Account\n\n## Subscriptions\n\n## Investing Groups\n\n## Learn\n\n## Stock Analysis\n\n## Stock Screener\n\n## ETFs & Funds\n\n## Dividends\n\n## Analysis by Sector\n\n## Stock Comparison Tools\n\n## Top Indexes\n\n## Market Outlook\n\n## Market Data\n\n## Market News\n\n## News by Sector\n\n## Earnings\n\n## Contact us\n\n© 2026 Seeking Alpha.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Ibovespa (IBOV) Histórico de Cotações - Investing.com",
-      "url": "https://br.investing.com/indices/bovespa-historical-data",
-      "fonte": "br.investing.com",
-      "data": "2026-12-09",
-      "resumo": "B3\n\nMoeda em BRL\n\n165. 566\n\n-2. 546(-1,51%)\n\nFechado·\n\nVar.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -637,40 +763,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Delayed Nvidia 10-Q Is Finally In: What It Shows and How Stock Reacted",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/delayed-nvidia-10-q-finally-220046083.html?fr=sycsrp_catchall",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-09",
-      "resumo": "# Delayed Nvidia 10-Q Is Finally In: What It Shows and How Stock Reacted\nNvidia filed its delayed quarterly report on Wednesday, less than 50 minutes before its final deadline.  The report warns of possible export fines and says three US agencies are investigating.  A separate filing the same hour says CEO Jensen Huang broke company rules.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Forget 1% Tech Yields: 4 Stocks Quietly Collecting \"AI Rent\" From Data Centers in 2027.",
       "url": "https://finance.yahoo.com/real-estate/articles/forget-1-tech-yields-4-182402847.html",
       "fonte": "finance.yahoo.com",
       "data": "2026-12-12",
       "resumo": "# Forget 1% Tech Yields: 4 Stocks Quietly Collecting \"AI Rent\" From Data Centers in 2027. \nImage source: Getty Images. \n\n## The data center pure plays\n\nEquinix (NASDAQ:EQIX) and Digital Realty (NYSE:DLR) are pure-play data center REITs.",
       "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "NVDA Stock Price | NVIDIA Corp. Stock Quote (U.S.: Nasdaq) | MarketWatch",
-      "url": "https://www.marketwatch.com/investing/stock/nvda",
-      "fonte": "marketwatch.com",
-      "data": "2026-12-09",
-      "resumo": "# NVIDIA Corp. \n## Recently Viewed Tickers\n### Overview\nMore Content\n*   Overview\n*   Profile\n*   Charts\n*   Financials\n*   Historical Quotes\n*   Analyst Estimates\n*   Options\n*   Premium Tools\n## NVDA Overview\n\n## Key Data\n*   Open$129. 96\n*   Day Range 128.",
-      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"
@@ -866,20 +964,6 @@
       "fonte": "bloomberg.com",
       "data": "2026-12-11",
       "resumo": ", Columnist\n\n# Nvidia’s Hugging Face Deal Is Looking Increasingly Awkward\n\nThe Jensen Huang affair scandal is complicating a deal. \n\nPhotographer: Jim Watson/AFP/Getty Images\n\n## Takeaways by Bloomberg AI\n\nHaving found himself accused of failing to prevent China from getting ahold of the best American technology, for his next trick, Nvidia Corp.  Chief Executive Officer Jensen Huang wants to become the leading global distributor of Chinese-made AI.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Blackstone Digital Infrastructure Trust Inc, BXDC:NYQ profile ...",
-      "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=BXDC%3ANYQ",
-      "fonte": "markets.ft.com",
-      "data": "2026-12-09",
-      "resumo": "About the company Blackstone Digital Infrastructure Trust Inc.  is focused on acquiring and owning mission-critical data center assets.  The Company intends to qualify as a real estate investment trust (REIT).",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -1225,20 +1309,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Marvell at Barclays tech conference: merger bets on ai optics By Investing.com",
-      "url": "https://www.investing.com/news/transcripts/marvell-at-barclays-tech-conference-merger-bets-on-ai-optics-93CH-5077068",
-      "fonte": "investing.com",
-      "data": "2026-12-09",
-      "resumo": "On Wednesday, 09 December 2026, Marvell Technology (MRVL) used the Barclays 24th Annual Global Technology Conference to defend its newly announced merger with Lumentum and to argue that demand tied to artificial intelligence infrastructure still has room to run.  Executives said the deal gives the combined company a broader role in optical and semiconductor systems, even as they acknowledged investor worries about the durability of AI spending and the recent slide in market sentiment.  [.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "CRWV, NBIS and IREN compared: scale, margins and risk across three AI infrastructure plays",
       "url": "https://ca.finance.yahoo.com/news/crwv-nbis-iren-compared-scale-135259590.html",
       "fonte": "ca.finance.yahoo.com",
@@ -1309,48 +1379,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Brazil stocks higher at close of trade; Bovespa up 0.09% By Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-009-5077313",
-      "fonte": "investing.com",
-      "data": "2026-12-09",
-      "resumo": "Investing. com – Brazil stocks were higher after the close on Wednesday, as gains in the Real Estate, Consumption and Public Utilities sectors led shares higher. \n\nAt the close in Sao Paulo, the Bovespa added 0.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia files delayed 10-Q report after missing last week’s deadline - CNBC",
-      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-09",
-      "resumo": "Nvidia typically publishes its quarterly filing alongside its earnings and showed revenue more than doubling on a year-over-year basis.  But this year, Nvidia's earnings were on November 17, days after its CEO Jensen Huang had resigned following news that he'd had an affair with a subordinate and a woman who worked for an Nvidia customer that is alleged to have smuggled chips to China.  Nvidia said at the time it planned to file the report \"in the coming weeks.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Fidelity Experts: Even if the AI Stock Boom Is Over, the Stock Market Might Be Fine.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fidelity-experts-even-ai-stock-232802971.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-09",
-      "resumo": "# Fidelity Experts: Even if the AI Stock Boom Is Over, the Stock Market Might Be Fine. \nBut the past few months of stock market turmoil and tech stock sell-offs have made some investors wonder whether the biggest trend of the last few years is coming to an end.  In the past six months through Dec.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "TSMC Reports 63.5% Year-on-Year Increase in November Revenue Amid Continued AI Chip Demand",
       "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-reports-63-5-increase-105613465.html",
       "fonte": "finance.yahoo.com",
@@ -1393,48 +1421,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Tech Mahindra Partners with HPE to Take Agentic AI From Pilot to Production Across Industries",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tech-mahindra-partners-hpe-agentic-112400642.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-09",
-      "resumo": "# Tech Mahindra Partners with HPE to Take Agentic AI From Pilot to Production Across Industries\nCombines Tech Mahindra's industry and AI engineering expertise with HPE's hybrid cloud technology, initially focusing on manufacturing and telecommunications\n\nPUNE, India, Dec.  9, 2026 /PRNewswire/ -- Tech Mahindra (NSE: TECHM), a leading provider of AI-powered digital transformation and technology consulting solutions to enterprises across industries, announced a collaboration with HPE to develop industry-specific agentic AI solutions that help enterprises translate AI investments into measurable operational improvements.  [.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Meet My Top 5 AI Stocks for 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/meet-top-5-ai-stocks-232802194.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-09",
-      "resumo": "# Meet My Top 5 AI Stocks for 2027\n2027 is right around the corner, and it's time to start thinking about which stocks will be winners.  While artificial intelligence stocks started off the year strong, they've had a disastrous end to the year.  The market is very bearish on the AI trade right now, but if you look at actual results, there's very little reason to be bearish.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "The AI Drag on the Stock Market Is Even Worse Than It Looks - WSJ",
-      "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0",
-      "fonte": "wsj.com",
-      "data": "2026-12-09",
-      "resumo": "The market is masking its AI pain. \n\nOn its surface, the S&P 500 index has appeared remarkably resilient in the face of a bruising selloff by some of its largest technology companies—those same firms that powered the bull market for much of the last four years. \n\nCopyright ©2026 Dow Jones & Company, Inc.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Stock market today: Dow, S&P 500, Nasdaq futures slide ahead of CPI report, Jensen Huang's congressional hearing",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html",
       "fonte": "finance.yahoo.com",
@@ -1455,90 +1441,6 @@
       "data": "2026-12-10",
       "resumo": "Asian equities markets rose Thursday morning as investors took the Federal Reserve’s interest-rate hike in stride and artificial intelligence-related stocks gained. \n\nWhile rate hikes tend to weigh on stocks, the central bank’s 25-basis-point increase had been widely expected.  Fed officials broadly agreed on the need to raise rates at least twice more next year, but some traders viewed Fed Chairman Kevin Warsh’s postmeeting conference as toning down the hawkishness.",
       "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a ...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-over-two-trillion-202256731.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-09",
-      "resumo": "Rival AMD (AMD:NASDAQ) trades at 28x forward earnings and chipmaker TSMC (TSM:NYSE) Nvidia's revenue rose 103% to $115. 8 billion.  Analysts expect normalized.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-09",
-      "resumo": "Yahoo Finance\n\n# Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027\n\nUS stocks trimmed losses to close above the flat line on Wednesday as investors digested the Federal Reserve's decision to hike interest rates by 25 basis points and comments from Fed Chairman Kevin Warsh's press conference. \n\nThe Dow Jones Industrial Average (^DJI) was little changed, while the S&P 500 (^GSPC) climbed just above the flat line.  The tech-heavy Nasdaq Composite (^IXIC) rose 0.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse | The 10-Point for Dec. 9 - WSJ",
-      "url": "https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f",
-      "fonte": "wsj.com",
-      "data": "2026-12-09",
-      "resumo": "#### 1.  FROM MY DESK\n\nThe market is masking its AI pain. \n\nOn its surface, the S&P 500 has appeared remarkably resilient in the face of a bruising selloff by some of its largest technology companies—the firms that powered the bull market for much of the last four years.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "C3.ai, Inc. (AI) Stock Price, News, Quote & History",
-      "url": "https://finance.yahoo.com/quote/AI",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-09",
-      "resumo": "C3. ai reported $53. 2 million in fiscal second-quarter revenue, down 29% year over year, and withdrew its fiscal 2027 outlook.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/artificial-intelligence-ai-stocks-rally-110002179.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-09",
-      "resumo": "# Will Artificial Intelligence (AI) Stocks Rally or Crash in December.  What History Says. \nMotley Fool Issues Total Conviction Buy Alert.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Samsung to buy Modexus in record $14.5 billion deal, its latest bet on data centre cooling - Reuters",
-      "url": "https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/",
-      "fonte": "reuters.com",
-      "data": "2026-12-09",
-      "resumo": "SEOUL, Dec 9 (Reuters) - Samsung Electronics (005930. KS) has agreed to buy ​Modexus Solutions (MOD. N) for $14.",
-      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"
