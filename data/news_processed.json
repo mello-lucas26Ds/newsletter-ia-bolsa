@@ -2,10 +2,150 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-17",
-    "total_noticias": 103,
-    "gerado_em": "2026-12-17T09:13:53.131204"
+    "total_noticias": 113,
+    "gerado_em": "2026-12-17T16:18:21.362175"
   },
   "noticias": [
+    {
+      "titulo": "U.S. Stocks Rise After Tech Deals Ease AI Fears",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2",
+      "fonte": "wsj.com",
+      "data": "2026-12-16",
+      "resumo": "Tech stocks, including Nvidia and Anthropic, got a boost.  The tech-heavy Nasdaq Composite jumped 342. 07 points, or nearly 1.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Digital Realty vs. Equinix: After a $600 Million Bet on AI Data Centers, Which Is the Better Buy?",
+      "url": "https://finance.yahoo.com/real-estate/articles/digital-realty-vs-equinix-600-080244063.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-17",
+      "resumo": "# Digital Realty vs.  Equinix: After a $600 Million Bet on AI Data Centers, Which Is the Better Buy. \n## Trading disclosure\nBut one often-overlooked corner of the market also stands to benefit: real estate investment trusts, or REITs.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-16",
+      "resumo": "# Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher\nUS stocks regained their footing on Wednesday as the AI trade reignited amid new deal announcements following this week's sell-off. \n\nThe Dow Jones Industrial Average (^DJI) rose 0. 4% after the benchmark index turned negative for the year.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance",
+      "url": "https://sg.finance.yahoo.com/quote/NVDA",
+      "fonte": "sg.finance.yahoo.com",
+      "data": "2026-12-13",
+      "resumo": "# NVIDIA Corporation (NVDA)\n## More options\n### YTD return\nNVDA\n\n33. 45%\n\nS&P 500 (^GSPC)\n\n2. 03%\n\n### 1-year return\n\nNVDA\n\n29.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Global M&A Value Surges to $5.6 Trillion in 2026, Driven ...",
+      "url": "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce",
+      "fonte": "wsj.com",
+      "data": "2026-12-17",
+      "resumo": "Global M&A value rose 9% to $5. 61 trillion in 2026, driven by a wave of artificial intelligence and technology megadeals.  Technology led all sectors with a 24%.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence",
+      "url": "https://uk.finance.yahoo.com/news/xoople-multiverse-computing-announce-strategic-074600890.html",
+      "fonte": "uk.finance.yahoo.com",
+      "data": "2026-12-17",
+      "resumo": "Something went wrong\n\n### UK markets close in 13m\n\nGlobe Newswire\n\n# Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence\n\nXoople S. L. \n\nThe partnership combines Xoople's Earth data infrastructure with Multiverse Computing's advanced AI and optimization technologies to unlock new intelligence and decision-making capabilities across the physical world\n\nFabrizio_Enrique Handshake\n\nMADRID, Dec.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-1-21-185734818.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-15",
+      "resumo": "# TSMC Stocks Fall 1. 21% as Nvidia China Shipment Report Hits Taiwan Chip Shares\n## Trading disclosure\nThis article first appeared on GuruFocus. \n\nTaiwan Semiconductor Manufacturing (NYSE:TSM) slid with the rest of the island's chip sector after Reuters reported that Nvidia paused some China-bound AI chip shipments, and the ADR fell 1.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Renewed AI optimism boosts stocks; Micron to report - what’s moving markets",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/renewed-ai-optimism-boosts-stocks-093940207.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-17",
+      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets close in 4h 44m\n\nInvesting.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "US Stock Futures Advance as AI Investment Announcements Support Technology Shares Ahead of Micron Earnings: Dow Jones, S&P, Nasdaq, Wall Street",
+      "url": "https://finance.yahoo.com/technology/ai/articles/us-stock-futures-advance-ai-100912506.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-17",
+      "resumo": "# AI Investment Announcements Support Semiconductor Shares\nApple (NASDAQ:AAPL) and Micron announced an $8. 5 billion partnership involving the development of cellular modems, while Bloomberg News reported that Anthropic is discussing approximately $17 billion in financing with lenders to purchase advanced chips from Nvidia (NASDAQ:NVDA). \n\nSamsung Electronics (USOTC:SSNHZ) also announced that it is preparing to invest up to $133 billion in expanding its US semiconductor manufacturing operations.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
+      "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-17",
+      "resumo": "# Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers\nOn Broadcom's earnings call last week, CEO Hock Tan said the company shipped custom AI chips in volume to three customers in fiscal 2026.  It's now working with five of the biggest US AI companies — Anthropic (ANT), OpenAI, Google (GOOG), Meta (META), and potentially SpaceX (SPCX) — on custom chips for deployment in 2029 and beyond. \n\nHere's a look at what we know about those deals: [.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "NVIDIA Corporation, NVDA:NSQ profile - FT.com",
       "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=NVDA%3ANSQ",
