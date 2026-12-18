@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "versao": "1.0",
+    "data": "2026-12-18",
+    "total_noticias": 8,
+    "gerado_em": "2026-12-18T09:07:21.835769"
+  },
+  "noticias": [
+    {
+      "titulo": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-17",
+      "resumo": "# Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally\n## Trading disclosure\n### Dow Jones Industrial Average (^DJI)\nTech stocks soared ahead of Micron's (MU) earnings on Thursday as shares of AI chip giant Nvidia jumped nearly 12%. \n\nThe Dow Jones Industrial Average (^DJI) jumped 2. 1%, The S&P 500 (^GSPC) gained roughly 3.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike",
+      "url": "https://finance.yahoo.com/markets/articles/tech-bounce-lifts-stocks-ahead-110046249.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-17",
+      "resumo": "# Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike\nTrade NVIDIA on CoinbaseTrading disclosure \n\n## Trading disclosure\n\nThe above button links to Coinbase.  Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading.  Coinbase pays us for certain activity generated through this link.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-17",
+      "resumo": "# Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites\n## Trading disclosure\nThe report, citing people familiar with the discussions, said Nvidia is eyeing multiyear commitments from cloud computing companies to use its latest Vera Rubin 200 chips under the arrangement.  Nvidia would retain ownership of the data center servers located outside the US and share revenue with the cloud providers. \n\nNvidia stock remained in focus on Thursday as investors watched Commerce Secretary Howard Lutnick's testimony on the administration's approach to US chip export controls.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+      "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
+      "fonte": "ft.com",
+      "data": "2026-12-17",
+      "resumo": "# Popular Searches\n    *   US Home\n    *   US Economy\n    *   US Companies\n    *   US Politics & Policy\nMost Read\n    *   Trump vetoes bill to release more Epstein files\n    *   Sergey Brin’s remaking of Google\n    *   ‘Not for the faint-hearted’: What happens when Apollo buys your airline\n    *   The ghosts of corrections past\n    *   Think the unthinkable and nationalise AI\n*   Companies\nSections\n    *   Companies Home\n    *   Energy\n    *   Financials\n    *   Health\n    *   Industrials\n    *   Media\n    *   Professional Services\n    *   Retail & Consumer\n    *   Tech Sector\n    *   Telecoms\n    *   Transport\nMost Read [. ] \n# > Nasdaq soars as traders pivot back into AI stocks in late-year rally\n## Top sections\n*   Home\n*   WorldShow more World \n    *   Middle East war\n    *   Global Economy\n    *   UK\n    *   US\n    *   China\n    *   Africa\n    *   Asia Pacific\n    *   Emerging Markets\n    *   Europe\n    *   War in Ukraine\n    *   Americas\n    *   Middle East & North Africa\n*   USShow more US \n    *   US Economy\n    *   US Companies\n    *   US Politics & Policy\n*   CompaniesShow more Companies \n    *   Energy\n    *   Financials\n    *   Health\n    *   Industrials\n    *   Media\n    *   Professional Services\n    *   Retail & Consumer\n    *   Tech Sector\n    *   Telecoms\n    *   Transport\n*   TechShow more Tech \n    *   Artificial intelligence\n    *   Semiconductors\n    *   Cyber Security\n    *   Social Media [. ] \n## FT recommends\n*   Alphaville\n*   FT Edit\n*   Lunch with the FT\n*   FT Globetrotter\n*   #techAsia\n*   Moral Money\n*   Visual and data journalism\n*   Newsletters\n*   Video\n*   Podcasts\n*   News feed\n*   FT Schools\n*   FT Live Events\n*   FT Forums\n*   FT Academy\n*   myFT\n*   Portfolio\n*   FT Digital Edition\n*   Crossword\n*   Our Apps\n*   Help Centre\n*   Subscribe\n*   Sign In\nImage 8Image 9.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Digital Realty Trust, Inc. (DLR) latest stock news and headlines – Yahoo Finance",
+      "url": "https://uk.finance.yahoo.com/quote/DLR/news",
+      "fonte": "uk.finance.yahoo.com",
+      "data": "2026-12-15",
+      "resumo": "Live Blog Stocks: Most Active Stocks: Gainers Calendar Trending Tickers World Indices Currencies Currency Converter Crypto Stocks: Losers Screeners Saved Screeners Equity Screener Mutual Fund Screener ETF Screener Features Behind The Brand Work & Management .  NYSE - Delayed Quote • USD Digital Realty Trust, Inc.  (DLR) 164.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Tech Stocks Soar as Investors Rush Back in to AI",
+      "url": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9",
+      "fonte": "wsj.com",
+      "data": "2026-12-17",
+      "resumo": "Micron Technology rose 7. 2% ahead of its earnings report after the bell, extending gains after Apple committed $8. 5 billion to buy its specialized memory chips.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Asurion and Sierra Announce Preferred Partnership to Bring AI-Powered Tech Care to Millions of Customers",
+      "url": "https://finance.yahoo.com/technology/ai/articles/asurion-sierra-announce-preferred-partnership-160000726.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-16",
+      "resumo": "This is a paid press release.  Contact the press release distributor directly with any inquiries. \n\n# Asurion and Sierra Announce Preferred Partnership to Bring AI-Powered Tech Care to Millions of Customers\n\nPR Newswire\n\n3 min read\n\nPartnership integrates Sierra's AI agent platform into Asurion's end-to-end device protection and tech care platform, bringing best-in-class voice agents to Asurion's customer experience [.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Beyond Nvidia: JPMorgan's 10 Technology Stock Picks for ...",
+      "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64252287/jpmorgan-technology-stock-picks-2027",
+      "fonte": "benzinga.com",
+      "data": "2026-12-17",
+      "resumo": "Arista Networks Inc.  (NYSE:ANET) ; Autodesk Inc.  (NASDAQ:ADSK) ; Broadcom Inc.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    }
+  ]
+}
