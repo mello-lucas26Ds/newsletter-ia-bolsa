@@ -1,11 +1,123 @@
 {
   "meta": {
     "versao": "1.0",
-    "data": "2026-12-18",
-    "total_noticias": 100,
-    "gerado_em": "2026-12-18T16:04:18.503976"
+    "data": "2026-12-19",
+    "total_noticias": 83,
+    "gerado_em": "2026-12-19T08:52:55.173618"
   },
   "noticias": [
+    {
+      "titulo": "3 Data Center REITs to Watch for AI Demand and Funding Risks in 2027",
+      "url": "https://finance.yahoo.com/real-estate/articles/3-data-center-reits-watch-171200511.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-18",
+      "resumo": "# 3 Data Center REITs to Watch for AI Demand and Funding Risks in 2027\n## 3 Data Center REITs to Watch in 2027\nEQIX carries a Zacks Rank #2 (Buy) at present.  The Zacks Consensus Estimate for 2026 funds from operations (FFO) increased 4 cents to $44. 08 over the past week.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "The Year That AI Tanked the Corporate Bond Market - WSJ",
+      "url": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491",
+      "fonte": "wsj.com",
+      "data": "2026-12-18",
+      "resumo": "AI may be turbocharging the U. S.  economy, but it is punishing debt investors.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-17",
+      "resumo": "Yahoo Finance\n\n# Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites\n\nNvidia (NVDA) stock jumped nearly 12%, leading the chip sector higher following Commerce Secretary Howard Lutnick's congressional testimony on US export controls and a Bloomberg report that the AI chip giant is working on a new revenue-sharing model with cloud providers to avoid chip diversions. \n\nThe report, citing people familiar with the discussions, said Nvidia is eyeing multiyear commitments from cloud computing companies to use its latest Vera Rubin 200 chips under the arrangement.  Nvidia would retain ownership of the data center servers located outside the US and share revenue with the cloud providers.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-17",
+      "resumo": "# Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar\n\n## Takeaways by Bloomberg AI\n\nUS stocks roared higher on Thursday as a rebound in technology shares gained momentum, with a series of artificial intelligence-related developments helping restore investor confidence. \n\nThe S&P 500 Index advanced 3. 2%, its biggest gain since late November.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Anthropic soars 12% to close above $2 trillion market cap for the first time - CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-18",
+      "resumo": "In this article\n\nShares of Anthropic closed up 12% on Friday, lifting the artificial intelligence company's market capitalization above $2 trillion for the first time. \n\nAnthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut as Wall Street grew weary about the feasibility of the industry's multitrillion-dollar infrastructure buildout.  But confidence in the AI trade has rebounded, and Anthropic has only posted two down days since Nov.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Tech, Media & Telecom Roundup: Market Talk - WSJ",
+      "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-beb50e62",
+      "fonte": "wsj.com",
+      "data": "2026-12-17",
+      "resumo": "1226 GMT – Anthropic, whose revenue has expanded roughly 45x in six quarters, still has the lion’s share of monetization ahead of it, Piper Sandler analysts say in a research note.  “Successive model releases innovate on the cost-performance frontier (increasing usage/consumption) and we believe Anthropic will benefit from broad-based AI tailwinds,” they say.  Those new models and capabilities as well as agentic app offerings should broaden adoption, deepen usage, and help sustain margins as the company scales with discipline, the analysts say.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Anthropic is set to join the Nasdaq-100. The shares should be in demand next week - CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-18",
+      "resumo": "In this article\n\nFrontier algorithm company Anthropic is slated to get the nod to join the Nasdaq-100 after the bell on Friday, marking the latest fast-tracked index inclusion for the new wave of AI mega-cap stocks. \n\nThe shares have likely gotten a boost lately as investors anticipate the entry into the widely popular Invesco QQQ Trust tracking the index, but that demand may continue when it sees an estimated $18. 7 billion of inflows from ETF investors, according to JPMorgan.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "US Stocks Surge for Third Day as Confidence in AI Trade Returns - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-18",
+      "resumo": "# US Stocks Surge for Third Day as Confidence in AI Trade Returns\n\n## Takeaways by Bloomberg AI\n\nUS equities rose for a third straight day, extending their dramatic rebound as fears over the sustainability of the artificial intelligence trade eased. \n\nThe S&P 500 Index climbed 1. 5% on Friday for its first weekly gain since late November.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "U.S. Stocks Surge as AI Optimism Rekindles - WSJ",
       "url": "https://www.wsj.com/finance/stocks/u-s-stocks-surge-as-ai-optimism-rekindles-4ada0905",
@@ -595,54 +707,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Investors aren't buying the AI-adjacent M&A boom",
-      "url": "https://www.ft.com/content/847bf540-6066-4970-a1ce-6e5ccb2ce775?syn-25a6b1a6=1",
-      "fonte": "ft.com",
-      "data": "2026-12-11",
-      "resumo": "Seoul-listed chipmaker Samsung Electronics this week said it would acquire US air conditioning group Modexus at an enterprise value of about $15bn, while French.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "New York Times expands Google partnership to include AI content deal (GOOG) | Seeking Alpha",
       "url": "https://seekingalpha.com/news/4682531-new-york-times-expands-google-partnership-to-include-ai-content-deal",
       "fonte": "seekingalpha.com",
       "data": "2026-12-15",
       "resumo": "# New York Times expands Google partnership to include AI content deal\nTraffic Going Past New York Times Building in New York City\n\nAnne Czichos/iStock Editorial via Getty Images\n\nThe New York Times Company (NYT) on Monday said it has expanded its commercial relationship with Google (GOOG) to include an agreement allowing the technology company to use licensed content from the newspaper in its artificial intelligence\n\n## Recommended For You\n\n## Follow us\n\n## Download our app\n\nQR code to download the Seeking Alpha mobile app\n\nScan the QR code to download the mobile app.  [. ] \n\n## Account\n\n## Subscriptions\n\n## Investing Groups\n\n## Learn\n\n## Stock Analysis\n\n## Stock Screener\n\n## ETFs & Funds\n\n## Dividends\n\n## Analysis by Sector\n\n## Stock Comparison Tools\n\n## Top Indexes\n\n## Market Outlook\n\n## Market Data\n\n## Market News\n\n## News by Sector\n\n## Earnings\n\n## Contact us\n\n© 2026 Seeking Alpha.",
       "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Ibovespa sobe com Vale e queda dos juros futuros; Petrobras cai mais de 4% | Finanças | Valor Econômico",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/11/ibovespa-avanca-com-alivio-no-petroleo-e-nos-juros-futuros-petrobras-cai-mais-de-2percent.ghtml",
-      "fonte": "valor.globo.com",
-      "data": "2026-12-11",
-      "resumo": "# Ibovespa sobe com Vale e queda dos juros futuros; Petrobras cai mais de 4%\nMaria Fernanda Salinet, Valor — São Paulo\n\nAtualizado\n\nPainel de cotações na sede da B3 em São Paulo\n\nO Ibovespa sobe nesta sexta-feira e recupera parte das perdas da véspera, em meio ao recuo dos juros futuros e do petróleo.  A maior parte das ações opera em alta, com destaque para os setores mais sensíveis às taxas.  Vale também dá sustentação ao índice, enquanto Petrobras e outras petrolíferas registram perdas expressivas.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Cotação Ibovespa (IBOV) hoje: veja preços, gráficos e notícias em Tempo Real – Money Times",
-      "url": "https://www.moneytimes.com.br/cotacao/ibov",
-      "fonte": "moneytimes.com.br",
-      "data": "2026-12-11",
-      "resumo": "IBOVESPA+0. 00%\n\nDOLAR+0. 00%\n\nEURO+0.",
-      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
@@ -1015,34 +1085,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "What Is AbbVie (ABBV) Getting From Its New AI Drug Discovery Partnership?",
-      "url": "https://finance.yahoo.com/healthcare/articles/abbvie-abbv-getting-ai-drug-202100328.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-11",
-      "resumo": "# What Is AbbVie (ABBV) Getting From Its New AI Drug Discovery Partnership. \n## What this AbbVie–Latent Labs AI deal really tests in the Narrative\nAbbVie's Narrative is built on the idea that deep immunology and neuroscience franchises, backed by heavy R&D and deal-making, can keep replacing aging blockbusters.  This AI partnership goes directly at that execution claim.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "NQ 100 Technology Sector Index Today (NDXT) - Investing.com",
-      "url": "https://www.investing.com/indices/nq-100-technology-sector",
-      "fonte": "investing.com",
-      "data": "2026-12-11",
-      "resumo": "Sell\n| Name | Last | Prev.  | High | Low | Chg.  % | Vol.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Forget 1% Tech Yields: 4 Stocks Quietly Collecting \"AI Rent\" From Data Centers in 2027.",
       "url": "https://finance.yahoo.com/real-estate/articles/forget-1-tech-yields-4-182402847.html",
       "fonte": "finance.yahoo.com",
@@ -1099,20 +1141,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "TSMC just sent a loud message about AI chip demand",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-just-sent-loud-message-171700109.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-11",
-      "resumo": "# TSMC just sent a loud message about AI chip demand\nTaiwan Semiconductor Manufacturing Co.  (TSM) manufactures the processors that Nvidia, Apple, AMD, and Broadcom design and sell.  That makes its monthly sales report an early read on AI spending.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-enter-nasdaq-100-coreweave-014333648.html",
       "fonte": "finance.yahoo.com",
@@ -1127,278 +1155,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing - CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-11",
-      "resumo": "That site is part of more than $100 billion in potential contract value Nscale has inked.  But that future income is looking less certain amid recent troubles at the company and wider market uncertainty. \n\nNeoclouds have been swept up in an AI selloff in recent months, as investors fret about high interest rates and the sustainability of spending on the technology.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Brazil stocks lower at close of trade; Bovespa down 0.12% By Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-012-5082602",
-      "fonte": "investing.com",
-      "data": "2026-12-11",
-      "resumo": "Investing. com – Brazil stocks were lower after the close on Friday, as losses in the Basic Materials, Telecoms and Industrials sectors led shares lower. \n\nAt the close in Sao Paulo, the Bovespa lost 0.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "CCTV Script 11/12/26 - CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/cctv-script-111226.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-11",
-      "resumo": "Industry insiders noted in interviews with CNBC that current financing pressures in the AI sector are not spreading indiscriminately across the board, but are instead concentrated among emerging cloud computing providers with lower credit ratings.  Beyond Federal Reserve rate hikes driving up borrowing costs and making investors more selective toward high risk projects, markets have also begun reassessing the profitability outlook for compute ventures.  As compute supply gradually comes online and leasing market dynamics evolve, some compute rental rates have started to pull back.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Friday, December 11, 2026: Cramer says this is the best builder to meet data center demand - CNBC",
-      "url": "https://www.cnbc.com/investingclub/video/2026/12/11/friday-december-11-2026-cramer-says-this-is-the-best-builder-to-meet-data-center-demand.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-11",
-      "resumo": "Friday, December 11, 2026: Cramer says this is the best builder to meet data center demand\n\nGo behind the scenes with Jim Cramer and Jeff Marks of the CNBC Investing Club as they talk candidly about the market's biggest headlines, analyst calls and holdings in the Charitable Trust—and see up close how they decide when, and if, to take action on stocks..",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "The sell-off in these stocks may have gone too far after market’s steep pullback - CNBC",
       "url": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
       "fonte": "cnbc.com",
       "data": "2026-12-12",
       "resumo": "The S & P 500 has just posted a negative week , but some stocks with the worst weekly performances may be showing signs that the selling is overdone.  Equities broadly declined on Monday, led by tech stocks , after Tesla and SpaceX called off merger talks .  Then, equities tumbled on Thursday , fueled by concerns about financing the artificial intelligence build-out, after the Federal Reserve hiked rates the day before and privately-owned Nscale paused development of a West Virginia data center campus in order to secure proper funding for the project.",
       "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "The AI Race Is Creating Three Very Different Opportunities for Nvidia, TSMC, and Micron",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-race-creating-three-very-164756410.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-11",
-      "resumo": "# The AI Race Is Creating Three Very Different Opportunities for Nvidia, TSMC, and Micron\n## Quick Read\n- NVIDIA has fallen 33% this year despite 103% revenue growth, trading at just 8x fiscal 2028 earnings, so $200 would need only a 12x multiple. \n- Micron's revenue jumped 379% with an 87% gross margin, and over 75% of fiscal 2027 shipments are already committed. \n- TSMC expects to more than double 2nm capacity in 2027, and $450 would value the stock at 19x earnings, below the market average.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia’s Hugging Face Deal Is Looking Increasingly Awkward - Bloomberg",
-      "url": "https://www.bloomberg.com/opinion/articles/2026-12-11/nvidia-s-hugging-face-deal-is-looking-increasingly-awkward",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-11",
-      "resumo": ", Columnist\n\n# Nvidia’s Hugging Face Deal Is Looking Increasingly Awkward\n\nThe Jensen Huang affair scandal is complicating a deal. \n\nPhotographer: Jim Watson/AFP/Getty Images\n\n## Takeaways by Bloomberg AI\n\nHaving found himself accused of failing to prevent China from getting ahold of the best American technology, for his next trick, Nvidia Corp.  Chief Executive Officer Jensen Huang wants to become the leading global distributor of Chinese-made AI.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Global X Data Center & Digital Infrastructure ETF (DTCR)",
-      "url": "https://finance.yahoo.com/quote/DTCR",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-11",
-      "resumo": "DTCR had $1. 6 billion in assets and a 1. 06% distribution yield as of December 12.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Digital Core REIT, DCRU:SES profile - FT.com",
-      "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=DCRU%3ASES",
-      "fonte": "markets.ft.com",
-      "data": "2026-12-11",
-      "resumo": "Digital Core REIT is a Singapore-based pure-play data center real estate investment Trust (REIT).  Its geographical segments include North America, EMEA, and APAC.  The Company owns and operates a global data center portfolio.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift? - CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-11",
-      "resumo": "Market strategists haven't turned their back completely on the AI growth proposition, but they're broadening their focus.  \"As was the case last year, we see greater opportunity in reasonably value-oriented companies (the AI adopters) than in the AI producers,\" Vanguard wrote in a summary of its 2027 economic and market outlook. \n\nDe Longis recommends rebalancing towards low-volatility stocks and dividend-growing stocks.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "IREN Stock Extends Downtrend as AI Data Center Financing Concerns Mount: What’s Happening? - IREN (NASDAQ - Benzinga",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64088456/iren-stock-extends-downtrend-as-ai-data-center-financing-concerns-mount-whats-happening",
-      "fonte": "benzinga.com",
-      "data": "2026-12-11",
-      "resumo": "The weakness reflects broader investor concerns about the cost and financial sustainability of large-scale AI infrastructure projects, with specialized cloud providers facing questions about funding availability, borrowing costs and execution timelines. \n\n## AI Infrastructure Financing Concerns Weigh On IREN\n\nThe latest pressure follows reports that Nvidia-backed Nscale temporarily paused construction at its West Virginia data-center campus because financing had not yet been secured. \n\nNvidia also warned that some specialized AI cloud providers could face financing constraints and project delays.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "This week’s earnings: AI infrastructure wins while consumer and software guidance disappoints",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/week-earnings-ai-infrastructure-wins-210615811.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-11",
-      "resumo": "# This week’s earnings: AI infrastructure wins while consumer and software guidance disappoints\nInvesting. com\n\n4 min read\n* SNPS -1. 94%\n* AVGO +8.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Which AI data center stocks are best positioned to outperform into 2027?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-data-center-stocks-best-141852478.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-11",
-      "resumo": "# Which AI data center stocks are best positioned to outperform into 2027. \nInvesting. com -- Data center names are mixed after a rough stretch.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "TSMC Just Delivered Welcome News for Nvidia Stock Investors",
-      "url": "https://uk.finance.yahoo.com/news/tsmc-just-delivered-welcome-news-164346265.html",
-      "fonte": "uk.finance.yahoo.com",
-      "data": "2026-12-11",
-      "resumo": "Something went wrong\n\n### UK markets closed\n\nGuruFocus. com\n\n# TSMC Just Delivered Welcome News for Nvidia Stock Investors\n\nThis article first appeared on GuruFocus. \n\nTaiwan Semiconductor Manufacturing (NYSE:TSM) just delivered a reassuring signal for AI stock investors worried that the infrastructure spending boom could be losing momentum.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "More inflation data, AI earnings next week as hopes of a year-end rally dim - CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-11",
-      "resumo": "Micron also remains a favorite among analysts.  This week, Citi analyst Atif Malik cut his price target on the stock to $1,000 from $1,300 as investors become less willing to buy in spite of strong earnings.  He did maintain his buy rating, as contractual pricing protects the memory maker's earnings even as spot prices for DRAM and NAND weaken.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Financial Stocks Bet on AI: Can it Drive Profitability in 2027?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/financial-stocks-bet-ai-drive-151000052.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-11",
-      "resumo": "# Financial Stocks Bet on AI: Can it Drive Profitability in 2027. \n## Stock to Consider\nManagement acknowledged during the third-quarter 2026 earnings call that AI-related computing costs could offset some productivity gains.  Nevertheless, while ongoing technology investments may restrain near-term margin expansion, JPMorgan's scale and diversified operations offer ample scope to absorb rising business volumes without a corresponding increase in expenses.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "TSMC Just Delivered Welcome News for Nvidia Stock Investors",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-just-delivered-welcome-news-164346265.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-11",
-      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets close in 2h 2m\n\nGuruFocus.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Up to +55% upside: Ahead of earnings next week, these AI-picks are growing fast By Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/up-to-548-upside-these-aipicks-are-growing-fast-ahead-of-earnings-next-week-5081398",
-      "fonte": "investing.com",
-      "data": "2026-12-11",
-      "resumo": "However, heavy data-center capital expenditures ($28 billion in Q1 alone, driving -$5 billion in free cash flow) alongside November’s broader AI sector selloff, the cancellation of a $7 billion Tencent chip-leasing deal, and concentration concerns around major AI customers have pushed the stock down 24. 6% over the past month.  Yet despite the pullback, Wall Street remains overwhelmingly constructive—with Guggenheim reiterating a Buy and a $400 target on December 10, and Citi maintaining a $270 target.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Stock Market Midday, Dec. 11: Tech Shares Show Signs of ...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-11-174129034.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-11",
-      "resumo": "Meta Platforms (NASDAQ:META) jumped 5. 56% this morning following institutional endorsements of its AI products.  Micron Technology (NASDAQ:MU) climbed over 7%.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Palantir Technologies Showcases New AI Partnerships and Real-World Uses at Conference",
-      "url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-showcases-ai-partnerships-031207622.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-11",
-      "resumo": "# Palantir Technologies Showcases New AI Partnerships and Real-World Uses at Conference\n## Key Points\n- Interested in Palantir Technologies Inc.  Here are five stocks we like better. \n- Palantir expanded its AI partnerships with Thinking Machines Lab models now available on AIP, and customers can post-train models using their own data while retaining control of model weights and training workflows.",
-      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"

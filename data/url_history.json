@@ -1,84 +1,4 @@
 {
-  "https://finance.yahoo.com/markets/stocks/articles/c3-ai-ai-q2-earnings-133003710.html": {
-    "hash": "59f1fd698c38a0ca4fabce0ee4c9df60",
-    "visto_em": "2026-12-11"
-  },
-  "https://www.investing.com/news/transcripts/marvell-at-barclays-tech-conference-merger-bets-on-ai-optics-93CH-5077068": {
-    "hash": "b019cc1b3995c0004294ff983c214c42",
-    "visto_em": "2026-12-11"
-  },
-  "https://ca.finance.yahoo.com/news/crwv-nbis-iren-compared-scale-135259590.html": {
-    "hash": "e5d900f5f08854ed55bcaf0617cbf59a",
-    "visto_em": "2026-12-11"
-  },
-  "https://www.investing.com/news/transcripts/workday-at-barclays-tech-conference-ai-push-reshapes-growth-model-93CH-5080046": {
-    "hash": "516fb887b108981b07057f618a7627b5",
-    "visto_em": "2026-12-11"
-  },
-  "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html": {
-    "hash": "5c7270717519091cfbe7128df053ae6b",
-    "visto_em": "2026-12-11"
-  },
-  "https://www.reuters.com/business/aerospace-defense/us-defense-tech-boom-heads-shakeout-startups-fight-pentagon-dollars-2026-12-07": {
-    "hash": "4037e93e02d3707931256c5fbfcc0b3e",
-    "visto_em": "2026-12-11"
-  },
-  "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html": {
-    "hash": "29eb6880e860ac4b0af4d50747891809",
-    "visto_em": "2026-12-11"
-  },
-  "https://www.benzinga.com/markets/tech/26/12/64026441/whats-going-on-with-nvidia-stock-thursday-7": {
-    "hash": "1fa9378a6e004f1183cc155b816a143c",
-    "visto_em": "2026-12-11"
-  },
-  "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-009-5077313": {
-    "hash": "42117ac40e4f6ff3d231e76be4ee6380",
-    "visto_em": "2026-12-11"
-  },
-  "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html": {
-    "hash": "93cc23ba97dd0552ccf6bb56d11ee9f1",
-    "visto_em": "2026-12-11"
-  },
-  "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html": {
-    "hash": "686cb700571456478e2fbf51a27c3c75",
-    "visto_em": "2026-12-11"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/financial-stocks-bet-ai-drive-151000052.html": {
-    "hash": "b9b8e4c16d2c2fc2962f7c4987bdcff6",
-    "visto_em": "2026-12-11"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/tsmc-just-delivered-welcome-news-164346265.html": {
-    "hash": "bd5c935d2b2435bc759f83c8d293cfb9",
-    "visto_em": "2026-12-11"
-  },
-  "https://www.investing.com/news/stock-market-news/up-to-548-upside-these-aipicks-are-growing-fast-ahead-of-earnings-next-week-5081398": {
-    "hash": "a5408f78a1f62c2b5a01123ba24ba645",
-    "visto_em": "2026-12-11"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-11-174129034.html": {
-    "hash": "531f0c49fb22963d8dc353dab6cd422c",
-    "visto_em": "2026-12-11"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/robo-ais-neurovia-ai-signs-131900280.html": {
-    "hash": "bcede34eda4e71f5160b66c799575cd3",
-    "visto_em": "2026-12-11"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-showcases-ai-partnerships-031207622.html": {
-    "hash": "3f06636f9a5e668cdcad08aa140b2700",
-    "visto_em": "2026-12-11"
-  },
-  "https://au.finance.yahoo.com/quote/NVDA": {
-    "hash": "3f01e93a1170b819791ff07e801d70a5",
-    "visto_em": "2026-12-11"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-artificial-222002792.html": {
-    "hash": "2fd08a572d13531cbb9aac9ea89c9e1c",
-    "visto_em": "2026-12-11"
-  },
-  "https://seekingalpha.com/article/4976698-tsmc-what-a-50-percent-nvidia-cut-would-really-do-to-the-stock": {
-    "hash": "da7843b72ac4c94f23da007e5581bfa0",
-    "visto_em": "2026-12-11"
-  },
   "https://finance.yahoo.com/markets/stocks/articles/week-earnings-ai-infrastructure-wins-210615811.html": {
     "hash": "12292c718ed5f2869227223cd6f06abe",
     "visto_em": "2026-12-12"
@@ -530,5 +450,37 @@
   "https://www.marketwatch.com/investing/fund/dtcr": {
     "hash": "4319f774489cc9342d8ec1b4fde76295",
     "visto_em": "2026-12-18"
+  },
+  "https://finance.yahoo.com/real-estate/articles/3-data-center-reits-watch-171200511.html": {
+    "hash": "6701c27f6711fdfe227f8e7bc91f4ffb",
+    "visto_em": "2026-12-19"
+  },
+  "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491": {
+    "hash": "d84fe3e2013bc45a40054570f421d3f9",
+    "visto_em": "2026-12-19"
+  },
+  "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html": {
+    "hash": "edf805c00aa705744b59a1569c50b99e",
+    "visto_em": "2026-12-19"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum": {
+    "hash": "461dac1397a58c30e8ccfb32862706ce",
+    "visto_em": "2026-12-19"
+  },
+  "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html": {
+    "hash": "cca555e824629efe82c0d2ed91c77c55",
+    "visto_em": "2026-12-19"
+  },
+  "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-beb50e62": {
+    "hash": "2dd07ff66bb5a218e896630751cb5851",
+    "visto_em": "2026-12-19"
+  },
+  "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html": {
+    "hash": "f7e3e8c4b7d505ef4bf2e37b2691cc20",
+    "visto_em": "2026-12-19"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm": {
+    "hash": "3f5f0df1664aba00909751b2b4fcac21",
+    "visto_em": "2026-12-19"
   }
 }
