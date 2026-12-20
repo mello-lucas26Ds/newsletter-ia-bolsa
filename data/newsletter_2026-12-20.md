@@ -1,97 +1,55 @@
 # Newsletter IA Bolsa — 2026-12-20
 
-**Gerado em:** 20/12/2026 08:58
-**Total:** 5 noticias
+**Gerado em:** 20/12/2026 15:34
+**Total:** 3 noticias
 **Fonte dos dados:** Tavily API + Groq AI
 
 ---
 
-## 1. Ibovespa B3 Br+ Index Live Today (IBBR) - Investing.com IN
+## 1. Global X Data Center & Digital Infrastructure ETF (DTCR) stock price, news, quote and history - Yahoo Finance
 
-**Fonte:** in.investing.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-Find here information about the Ibovespa B3 Br+ index (IBBR), with live updates on today's price, performance and market activity.  Assess the Ibovespa B3 Br+ share price (1,282. 00) along with historical trends and analyst views.
-
-[Ler noticia completa](https://in.investing.com/indices/ibovespa-b3-br)
-
----
-
-## 2. Ibovespa amplia ganhos em dia de maior apetite a risco no exterior | Finanças | Valor Econômico
-
-**Fonte:** valor.globo.com  
+**Fonte:** nz.finance.yahoo.com  
 **Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# Ibovespa amplia ganhos em dia de maior apetite a risco no exterior
-Maria Fernanda Salinet, Valor — São Paulo
+# Global X Data Center & Digital Infrastructure ETF (DTCR) stock price, news, quote and history - Yahoo Finance
+## Asset profile
+The fund invests at least 80% of its total assets, plus borrowings for investments purposes, in the securities of the Solactive Data Center REITs & Digital Infrastructure Index and in ADRs and GDRs based on the securities in the index.  The index is designed to provide exposure to companies that have business operations in the fields of data centers, cellular towers, and/or digital infrastructure hardware.  The fund is non-diversified.
 
-Atualizado
-
-Painel de cotações na B3
-
-O Ibovespa apresenta uma alta mais forte nesta quinta-feira, em um dia de liquidez reduzida e aumento de apetite a risco nos Estados Unidos, o que se reflete nos mercados locais.  O desempenho do mercado acionário brasileiro é destaque entre os emergentes, especialmente devido ao avanço dos preços de petróleo, o que favorece as ações da Petrobras.  A valorização de bancos e a disparada das bolsas americanas dão fôlego adicional ao índice.
-
-[Ler noticia completa](https://valor.globo.com/financas/noticia/2026/12/17/ibovespa-avanca-em-sessao-positiva-para-ativos-brasileiros.ghtml)
+[Ler noticia completa](https://nz.finance.yahoo.com/quote/DTCR)
 
 ---
 
-## 3. Ibovespa B3 Br+ Companies Stock List - Investing.com
+## 2. CECE AI INF (AIINF.VI) Latest Stock News & Headlines - Yahoo Finance
 
-**Fonte:** investing.com  
+**Fonte:** finance.yahoo.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-B3
+Oops, something went wrong
 
-Currency in BRL
+Crypto
+AI
 
-1,287. 47
+### U. S.  markets closed
 
-+5. 47(+0.
+# CECE AI INF (AIINF.
 
-[Ler noticia completa](https://www.investing.com/indices/ibovespa-b3-br-components)
+[Ler noticia completa](https://finance.yahoo.com/quote/AIINF.VI/news)
 
 ---
 
-## 4. Ibovespa fecha em alta forte em pregão marcado por vencimento de opções | Finanças | Valor Econômico
+## 3. Investing In The AI Economy
 
-**Fonte:** valor.globo.com  
+**Fonte:** seekingalpha.com  
 **Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# Ibovespa fecha em alta forte em pregão marcado por vencimento de opções
-## Avanço de mais de 1% da maior parte dos índices acionários em Wall Street também garantiu um fôlego extra à bolsa local
-Bruna Furlani, Valor — São Paulo
+We invest in digital infrastructure and related services businesses methodically because of the fundamental investment characteristics embodied by the companies.
 
-Atualizado
-
-Ibovespa fecha em alta forte em pregão marcado por vencimento de opções
-
-O vencimento de opções sobre o Ibovespa fez o índice oscilar entre perdas e ganhos ao longo de metade do pregão, antes de engatar uma alta mais expressiva na reta final do pregão desta quarta-feira.  O avanço de mais de 1% da maior parte dos índices acionários em Wall Street também garantiu um fôlego extra à bolsa local, em um pregão em que ações de bancos negociadas na B3 subiram forte.  [.
-
-[Ler noticia completa](https://valor.globo.com/financas/noticia/2026/12/16/ibovespa-fecha-em-alta-forte-em-pregao-marcado-por-vencimento-de-opcoes.ghtml)
-
----
-
-## 5. Brazil stock market data - prices and news - FT.com
-
-**Fonte:** markets.ft.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-This chart shows the cumulative weekly equity in country flows into or out of
-
-Brazilin USD.  EPFR Global provides global coverage of foreign investor flows, tracking over 15,000 funds domiciled around the world. 
-
-As of May 19 2021.
-
-[Ler noticia completa](https://markets.ft.com/data/world/countries/brazil)
+[Ler noticia completa](https://seekingalpha.com/article/4978379-investing-ai-economy)
 
 ---

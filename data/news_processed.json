@@ -2,10 +2,52 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-20",
-    "total_noticias": 91,
-    "gerado_em": "2026-12-20T08:58:52.605567"
+    "total_noticias": 94,
+    "gerado_em": "2026-12-20T15:34:00.404605"
   },
   "noticias": [
+    {
+      "titulo": "Global X Data Center & Digital Infrastructure ETF (DTCR) stock price, news, quote and history - Yahoo Finance",
+      "url": "https://nz.finance.yahoo.com/quote/DTCR",
+      "fonte": "nz.finance.yahoo.com",
+      "data": "2026-12-18",
+      "resumo": "# Global X Data Center & Digital Infrastructure ETF (DTCR) stock price, news, quote and history - Yahoo Finance\n## Asset profile\nThe fund invests at least 80% of its total assets, plus borrowings for investments purposes, in the securities of the Solactive Data Center REITs & Digital Infrastructure Index and in ADRs and GDRs based on the securities in the index.  The index is designed to provide exposure to companies that have business operations in the fields of data centers, cellular towers, and/or digital infrastructure hardware.  The fund is non-diversified.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "CECE AI INF (AIINF.VI) Latest Stock News & Headlines - Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AIINF.VI/news",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-20",
+      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets closed\n\n# CECE AI INF (AIINF.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Investing In The AI Economy",
+      "url": "https://seekingalpha.com/article/4978379-investing-ai-economy",
+      "fonte": "seekingalpha.com",
+      "data": "2026-12-16",
+      "resumo": "We invest in digital infrastructure and related services businesses methodically because of the fundamental investment characteristics embodied by the companies.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Ibovespa B3 Br+ Index Live Today (IBBR) - Investing.com IN",
       "url": "https://in.investing.com/indices/ibovespa-b3-br",

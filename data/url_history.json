@@ -454,5 +454,17 @@
   "https://markets.ft.com/data/world/countries/brazil": {
     "hash": "4bba4a6b9354828fa84ac23b3ee061b8",
     "visto_em": "2026-12-20"
+  },
+  "https://nz.finance.yahoo.com/quote/DTCR": {
+    "hash": "7038da88662b3dab79f241b2196414d9",
+    "visto_em": "2026-12-20"
+  },
+  "https://finance.yahoo.com/quote/AIINF.VI/news": {
+    "hash": "0570711271d09d0354ac0924b77c5e03",
+    "visto_em": "2026-12-20"
+  },
+  "https://seekingalpha.com/article/4978379-investing-ai-economy": {
+    "hash": "87b03e5fa0ef2ed1711a7338a891484f",
+    "visto_em": "2026-12-20"
   }
 }
