@@ -1,11 +1,81 @@
 {
   "meta": {
     "versao": "1.0",
-    "data": "2026-12-19",
+    "data": "2026-12-20",
     "total_noticias": 91,
-    "gerado_em": "2026-12-19T15:23:08.921593"
+    "gerado_em": "2026-12-20T08:58:52.605567"
   },
   "noticias": [
+    {
+      "titulo": "Ibovespa B3 Br+ Index Live Today (IBBR) - Investing.com IN",
+      "url": "https://in.investing.com/indices/ibovespa-b3-br",
+      "fonte": "in.investing.com",
+      "data": "2026-12-15",
+      "resumo": "Find here information about the Ibovespa B3 Br+ index (IBBR), with live updates on today's price, performance and market activity.  Assess the Ibovespa B3 Br+ share price (1,282. 00) along with historical trends and analyst views.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Ibovespa amplia ganhos em dia de maior apetite a risco no exterior | Finanças | Valor Econômico",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/17/ibovespa-avanca-em-sessao-positiva-para-ativos-brasileiros.ghtml",
+      "fonte": "valor.globo.com",
+      "data": "2026-12-17",
+      "resumo": "# Ibovespa amplia ganhos em dia de maior apetite a risco no exterior\nMaria Fernanda Salinet, Valor — São Paulo\n\nAtualizado\n\nPainel de cotações na B3\n\nO Ibovespa apresenta uma alta mais forte nesta quinta-feira, em um dia de liquidez reduzida e aumento de apetite a risco nos Estados Unidos, o que se reflete nos mercados locais.  O desempenho do mercado acionário brasileiro é destaque entre os emergentes, especialmente devido ao avanço dos preços de petróleo, o que favorece as ações da Petrobras.  A valorização de bancos e a disparada das bolsas americanas dão fôlego adicional ao índice.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Ibovespa B3 Br+ Companies Stock List - Investing.com",
+      "url": "https://www.investing.com/indices/ibovespa-b3-br-components",
+      "fonte": "investing.com",
+      "data": "2026-12-16",
+      "resumo": "B3\n\nCurrency in BRL\n\n1,287. 47\n\n+5. 47(+0.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Ibovespa fecha em alta forte em pregão marcado por vencimento de opções | Finanças | Valor Econômico",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/16/ibovespa-fecha-em-alta-forte-em-pregao-marcado-por-vencimento-de-opcoes.ghtml",
+      "fonte": "valor.globo.com",
+      "data": "2026-12-16",
+      "resumo": "# Ibovespa fecha em alta forte em pregão marcado por vencimento de opções\n## Avanço de mais de 1% da maior parte dos índices acionários em Wall Street também garantiu um fôlego extra à bolsa local\nBruna Furlani, Valor — São Paulo\n\nAtualizado\n\nIbovespa fecha em alta forte em pregão marcado por vencimento de opções\n\nO vencimento de opções sobre o Ibovespa fez o índice oscilar entre perdas e ganhos ao longo de metade do pregão, antes de engatar uma alta mais expressiva na reta final do pregão desta quarta-feira.  O avanço de mais de 1% da maior parte dos índices acionários em Wall Street também garantiu um fôlego extra à bolsa local, em um pregão em que ações de bancos negociadas na B3 subiram forte.  [.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Brazil stock market data - prices and news - FT.com",
+      "url": "https://markets.ft.com/data/world/countries/brazil",
+      "fonte": "markets.ft.com",
+      "data": "2026-12-20",
+      "resumo": "This chart shows the cumulative weekly equity in country flows into or out of\n\nBrazilin USD.  EPFR Global provides global coverage of foreign investor flows, tracking over 15,000 funds domiciled around the world. \n\nAs of May 19 2021.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Tech rally lifts stock markets after AI turbulence",
       "url": "https://finance.yahoo.com/technology/ai/articles/tech-firms-resume-gains-fresh-024656545.html",
@@ -1183,34 +1253,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "What Banco Bradesco Investors Missed Before The Fall",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/banco-bradesco-investors-missed-fall-091004211.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-12",
-      "resumo": "Simply Wall St. \n\n# What Banco Bradesco Investors Missed Before The Fall\n\nBanco Bradesco just offered investors a puzzling picture.  Recent quarterly numbers showed higher revenue, higher profit, and a fatter net margin, yet the share chart told a very different story.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Forget 1% Tech Yields: 4 Stocks Quietly Collecting \"AI Rent\" From Data Centers in 2027.",
-      "url": "https://finance.yahoo.com/real-estate/articles/forget-1-tech-yields-4-182402847.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-12",
-      "resumo": "# Forget 1% Tech Yields: 4 Stocks Quietly Collecting \"AI Rent\" From Data Centers in 2027. \nImage source: Getty Images. \n\n## The data center pure plays\n\nEquinix (NASDAQ:EQIX) and Digital Realty (NYSE:DLR) are pure-play data center REITs.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "‘We Should All Be Worried:’ Over 200 Experts Slam Anthropic, OpenAI Over Cryptography Restrictions - Benzinga",
       "url": "https://www.benzinga.com/markets/tech/26/12/64104423/we-should-all-be-worried-over-200-experts-slam-anthropic-openai-over-cryptography-restrictions",
       "fonte": "benzinga.com",
@@ -1231,48 +1273,6 @@
       "data": "2026-12-13",
       "resumo": "\"Our opportunity is to make sure that we are investing in discovery because it's going to help our core business, and it's going to help us to be more effective with the language learning models and showing up higher ranked as an option for consumers to shop,\" Spring told CNBC. \n\nSimilarly, Gap CEO Richard Dickson told CNBC last month that the company aims to learn how customers are finding and shopping its brands, including through AI, and making its products \"increasingly discoverable. \"\n\nLowe's, which has its own chatbot called Mylow, saw 2 million conversations through its AI agent over Black Friday weekend, according to chief information and AI officer Seemantini Godbole.",
       "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/2-no-brainer-ai-stocks-110502926.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-12",
-      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets closed\n\nMotley Fool\n\n# 2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027\n\nArtificial intelligence (AI) has been the major stock market story for several years, and this has continued into 2026.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-enter-nasdaq-100-coreweave-014333648.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-12",
-      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets closed\n\nBloomberg\n\n# Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle\n\n(Bloomberg) -- Anthropic PBC and four other companies are set to join the Nasdaq 100 during the index's annual reconstitution, the benchmark's overseer said Friday.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "The sell-off in these stocks may have gone too far after market’s steep pullback - CNBC",
-      "url": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-12",
-      "resumo": "The S & P 500 has just posted a negative week , but some stocks with the worst weekly performances may be showing signs that the selling is overdone.  Equities broadly declined on Monday, led by tech stocks , after Tesla and SpaceX called off merger talks .  Then, equities tumbled on Thursday , fueled by concerns about financing the artificial intelligence build-out, after the Federal Reserve hiked rates the day before and privately-owned Nscale paused development of a West Virginia data center campus in order to secure proper funding for the project.",
-      "sentimento": "bearish",
       "tags": [
         "AI",
         "Market"
