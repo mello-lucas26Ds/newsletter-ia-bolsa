@@ -2,16 +2,16 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-21",
-    "total_noticias": 10,
-    "gerado_em": "2026-12-21T10:02:07.822499"
+    "total_noticias": 7,
+    "gerado_em": "2026-12-21T19:40:58.387606"
   },
   "noticias": [
     {
-      "titulo": "3 AI Infrastructure Stocks With Data Center Demand in Focus",
-      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-data-150829418.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-20",
-      "resumo": "Simply Wall St. \n\n# 3 AI Infrastructure Stocks With Data Center Demand in Focus\n\nAI chip export headlines are colliding with real world data center demand, and that mix is pulling data center and cloud infrastructure REITs into the spotlight.  Policy noise around China, Nvidia and Micron is reshaping expectations for where the heavy lifting of AI might sit.",
+      "titulo": "AI stocks are sinking. You may own more than you know",
+      "url": "https://ca.finance.yahoo.com/news/ai-stocks-sinking-may-own-100402325.html",
+      "fonte": "ca.finance.yahoo.com",
+      "data": "2026-12-17",
+      "resumo": "# AI stocks are sinking.  You may own more than you know\nIf you are a typical American investor or retirement saver, you may own a lot more AI stock than you realize. \n\nArtificial intelligence companies make up 42% of the average investor's stock portfolio, according to a new analysis from JPMorganChase Institute.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -21,25 +21,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "US Stock Futures Advance as AI Shares Recover While Bitcoin Remains Under Pressure: Dow Jones, S&P, Nasdaq, Wall Street",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ai-095900940.html",
-      "fonte": "finance.yahoo.com",
+      "titulo": "Taiwan Semiconductor Manufacturing Company Limited (TSM) Stock Price, Quote, News & Analysis | Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/TSM",
+      "fonte": "seekingalpha.com",
       "data": "2026-12-16",
-      "resumo": "InvestorsHub\n\n# US Stock Futures Advance as AI Shares Recover While Bitcoin Remains Under Pressure: Dow Jones, S&P, Nasdaq, Wall Street\n\nUS stock futures moved higher on Wednesday, supported by a recovery in artificial intelligence-related shares following two consecutive sessions of losses on Wall Street. \n\nInvestors continued to assess the outlook for US monetary policy, developments involving Nvidia Chief Executive Jensen Huang and weakness across cryptocurrency markets. \n\n## Wall Street Futures Point to a Higher Opening\n\nAt 03:08 ET (08:08 GMT), Nasdaq 100 futures were up 256 points, or 1.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-19",
-      "resumo": "# AI Breather or Bust.  A $4. 5 Trillion Debate Looms Over Market\n\n## Takeaways by Bloomberg AI\n\nWall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
+      "resumo": "# TSM-Taiwan Semiconductor Manufacturing Company Limited Stock Price & Overview\n## Investing Groups Covering TSM\n    *   Retirement,\n    *   Asset Allocation\nLatest on TSM:Taiwan Semiconductor And Our Limit Buy Order At $320\n*  \nImage 14DIY Value InvestingInvesting Group Rating:4. 8 Author:Chris Lau  \n\nThemes:\n    *   Value\nLatest on TSM:AI Bubble Trade Updates: NVDA, AVGO, TSM, AMD (+20%), And More\n*  \nImage 15Rethink TechnologyInvesting Group Rating:4. 9 Author:Mark Hibben  \n\nThemes:\n    *   Tech\nLatest on TSM:TSMC: 2026 Q3 Revenue Exceeds Guidance While Full Year Revenue Guidance Raised To 44% Growth\n*  \nImage 16Tech Investing DecodedInvesting Group Rating:4.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -49,54 +35,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "From market rout to rally: How we navigated Wall Street's wild week in stocks - CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-19",
-      "resumo": "Stocks staged a dramatic comeback last week as investors scooped up beaten-down technology shares, offering some relief after months of turbulence in the artificial intelligence trade.  For the week, the tech-heavy Nasdaq and S & P 500 rose 5. 5% and 3.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says - CNBC",
-      "url": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-19",
-      "resumo": "\"The new AI tech compounds the strategic value of investments management made many years ago: the video game industry's first (and still only) vertically integrated real-time 3D game development platform. \" The stock is up 65% in the past month, according to FactSet data.  Freshworks The AI cloud software company is poised for a rerating, according to Bank of America.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "India’s $68 billion M&A boom fuels bright deals outlook for 2027 - The Economic Times",
-      "url": "https://m.economictimes.com/industry/banking/finance/india-68-billion-ma-boom-fuels-bright-deals-outlook-for-2027-hdfc-bank-ltd-sun-pharma-adani-ports-citigroup-aditya-birla-blackstone-rcb-united-spirits-diageo-plc-gmr-airports-mergers-and-acquisitions-deals/articleshow/136909915.cms",
-      "fonte": "m.economictimes.com",
-      "data": "2026-12-21",
-      "resumo": "Image for India’s $68 billion M&A boom fuels bright deals outlook for 2027ET Online\n\nThe value of mergers and acquisitions in the world’s most-populous nation reached about $68 billion, a 27% increase from a year earlier, according to data compiled by Bloomberg.  That compares with a double-digit drop in the broader Asia-Pacific region. \n\nAlso read:\n\nIndia's M&A appeal a structural shift, not a cyclical trend: Rothschild Executive\n\nIt’s the second-biggest haul on record for India, behind the almost $100 billion recorded in 2022, when\n\nHDFC Bank Ltd.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Peterson Technology Partners Named One of America’s Best Workplaces for 2027",
-      "url": "https://finance.yahoo.com/technology/ai/articles/peterson-technology-partners-named-one-195400412.html",
+      "titulo": "Prediction: This Will Be Taiwan Semiconductor's Stock Price at the End of 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-taiwan-semiconductors-stock-price-095301922.html",
       "fonte": "finance.yahoo.com",
-      "data": "2026-12-20",
-      "resumo": "# Peterson Technology Partners Named One of America’s Best Workplaces for 2027\nPeterson Technology Partners receives the honor as it nears its 29th anniversary.  PTP is continuing to expand its national presence and growing its array of enterprise AI solutions and services. \n\n\"Our business is built around helping companies get the technological capabilities they need.",
-      "sentimento": "bullish",
+      "data": "2026-12-21",
+      "resumo": "# Prediction: This Will Be Taiwan Semiconductor's Stock Price at the End of 2027\nThere's been a lot of debate in recent weeks about which semiconductor companies will benefit the most from the continued build-out of artificial intelligence (AI) infrastructure.  But there's a strong argument for investing in the company that manufactures chips for many of those semiconductor companies. \n\nTaiwan Semiconductor Manufacturing (NYSE:TSM) has lucrative relationships with Nvidia (NASDAQ:NVDA), Apple (NASDAQ:AAPL), and other technology companies that rely on its manufacturing expertise to bring their chip designs to market.",
+      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"
@@ -105,11 +49,25 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "CLOU: Compute And Data Driven Without The AI Trade Risk (NASDAQ:CLOU) | Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979289-clou-compute-and-data-driven-without-the-ai-trade-risk?source=feed_all_articles",
+      "titulo": "Asian Equities Rise as Artificial Intelligence Optimism Lifts Markets - WSJ",
+      "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd",
+      "fonte": "wsj.com",
+      "data": "2026-12-21",
+      "resumo": "Asian equities advanced early Monday amid improved investor sentiment toward artificial intelligence. \n\nRisk appetite has recovered thanks to solid earnings from AI leaders such as Oracle and China’s announcement at the G-20 summit that the U. S.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI boom masks rising stock market volatility, with peak expected in late 2027: SocGen (VIX) | Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684876-ai-boom-masks-rising-stock-market-volatility-with-peak-expected-in-late-2027-socgen",
       "fonte": "seekingalpha.com",
       "data": "2026-12-20",
-      "resumo": "Hand presenting virtual cloud infrastructure with storage, compute and network architecture concept\n\nBussarin Rinchumrus/iStock via Getty Images\n\n## Introduction\n\nI have been watching Cloudflare, Inc.  (NET) and Snowflake Inc.  (SNOW) for several years; they always seemed very expensive with substantial volatility, especially if they missed estimates or guidance.",
+      "resumo": "Horizontal Multi-Layered Financial Bar Graph representing Volatile Market Fluctuations and Economic Analysis\n\nThe artificial intelligence investment boom has created unusually large divergences in the performance of individual stocks, masking underlying market turbulence that could become more apparent in 2027, according to derivatives strategists at Société Générale. \n\nThe French bank's fundamental volatility model.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -119,11 +77,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Live Sports, Ad Tech Fuel 2026 Media M&As",
-      "url": "https://finance.yahoo.com/media-advertising/articles/live-sports-ad-tech-fuel-170519226.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-15",
-      "resumo": "MediaPost\n\n# Live Sports, Ad Tech Fuel 2026 Media M&As\n\nMajor media and entertainment (E&M) deals dominatedtransaction value in 2026, even as the broader merger and acquisition (M&A) landscape reflected a more targeted approach to dealmaking, according to a year-end report released Tuesday byaccounting and consulting firm PwC. \n\nLive entertainment and sports accounted for roughly one-third of disclosed E&M deal value over the past six months, although it represented only one in10 reported transactions. \n\nAcross the broader U.",
+      "titulo": "U.S. Stock Futures Rise Led by Tech Sector - WSJ",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82",
+      "fonte": "wsj.com",
+      "data": "2026-12-21",
+      "resumo": "U. S.  stock futures rose on Monday ahead of a holiday-shortened trading week, led by the tech sector and after closing a volatile week higher Friday.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -133,11 +91,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Joe Terranove dives into what makes 2026's stock market 'abnormal' and 'resilient' - CNBC",
-      "url": "https://www.cnbc.com/video/2026/12/19/joe-terranove-dives-into-what-makes-2026s-stock-market-abnormal-and-resilient.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-19",
-      "resumo": "Skip Navigation\nMarkets\nPre-Markets\nU. S.  Markets\nCurrencies\nPrediction Markets\nCryptocurrency\nFutures & Commodities\nBonds\nFunds & ETFs\nBusiness\nEconomy\nFinance\nHealth & Science\nMedia\nReal Estate\nEnergy\nClimate\nTransportation\nInvestigations\nIndustrials\nRetail\nWealth\nSports\nLife\nSmall Business\nInvesting\nPersonal Finance\nFintech\nFinancial Advisors\nOptions Action\nETF Street\nBuffett Archive\nEarnings\nTrader Talk\nTech\nCybersecurity\nAI\nEnterprise\nInternet\nMedia\nMobile\nSocial Media\nCNBC Disruptor 50\nTech Guide\nPolitics & Policy\nWhite House\nPolicy\nDefense\nCongress\nExpanding Opportunity\nVideo\nLatest Video\nFull Episodes\nLivestream\nLive Audio\nLive TV Schedule\nCNBC Podcasts\nCEO Interviews\nCNBC Documentaries\nDigital Originals\nWatchlist\nInvesting Club\nTrust Portfolio\nAnalysis\nTrade Alerts\nMeeting Videos [.",
+      "titulo": "Bovespa Index Today (IBOV) - Investing.com",
+      "url": "https://www.investing.com/indices/bovespa",
+      "fonte": "investing.com",
+      "data": "2026-12-18",
+      "resumo": "Find here information about the Bovespa index (IBOV).  Assess the Bovespa stock price and overall performance. \n\nHow Is The Bovespa Doing Today.",
       "sentimento": "neutral",
       "tags": [
         "AI",
