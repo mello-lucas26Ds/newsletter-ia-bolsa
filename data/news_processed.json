@@ -1,11 +1,151 @@
 {
   "meta": {
     "versao": "1.0",
-    "data": "2026-12-20",
-    "total_noticias": 94,
-    "gerado_em": "2026-12-20T15:34:00.404605"
+    "data": "2026-12-21",
+    "total_noticias": 99,
+    "gerado_em": "2026-12-21T10:02:07.824756"
   },
   "noticias": [
+    {
+      "titulo": "3 AI Infrastructure Stocks With Data Center Demand in Focus",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-data-150829418.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-20",
+      "resumo": "Simply Wall St. \n\n# 3 AI Infrastructure Stocks With Data Center Demand in Focus\n\nAI chip export headlines are colliding with real world data center demand, and that mix is pulling data center and cloud infrastructure REITs into the spotlight.  Policy noise around China, Nvidia and Micron is reshaping expectations for where the heavy lifting of AI might sit.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "US Stock Futures Advance as AI Shares Recover While Bitcoin Remains Under Pressure: Dow Jones, S&P, Nasdaq, Wall Street",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ai-095900940.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-16",
+      "resumo": "InvestorsHub\n\n# US Stock Futures Advance as AI Shares Recover While Bitcoin Remains Under Pressure: Dow Jones, S&P, Nasdaq, Wall Street\n\nUS stock futures moved higher on Wednesday, supported by a recovery in artificial intelligence-related shares following two consecutive sessions of losses on Wall Street. \n\nInvestors continued to assess the outlook for US monetary policy, developments involving Nvidia Chief Executive Jensen Huang and weakness across cryptocurrency markets. \n\n## Wall Street Futures Point to a Higher Opening\n\nAt 03:08 ET (08:08 GMT), Nasdaq 100 futures were up 256 points, or 1.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-19",
+      "resumo": "# AI Breather or Bust.  A $4. 5 Trillion Debate Looms Over Market\n\n## Takeaways by Bloomberg AI\n\nWall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "From market rout to rally: How we navigated Wall Street's wild week in stocks - CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-19",
+      "resumo": "Stocks staged a dramatic comeback last week as investors scooped up beaten-down technology shares, offering some relief after months of turbulence in the artificial intelligence trade.  For the week, the tech-heavy Nasdaq and S & P 500 rose 5. 5% and 3.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says - CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-19",
+      "resumo": "\"The new AI tech compounds the strategic value of investments management made many years ago: the video game industry's first (and still only) vertically integrated real-time 3D game development platform. \" The stock is up 65% in the past month, according to FactSet data.  Freshworks The AI cloud software company is poised for a rerating, according to Bank of America.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "India’s $68 billion M&A boom fuels bright deals outlook for 2027 - The Economic Times",
+      "url": "https://m.economictimes.com/industry/banking/finance/india-68-billion-ma-boom-fuels-bright-deals-outlook-for-2027-hdfc-bank-ltd-sun-pharma-adani-ports-citigroup-aditya-birla-blackstone-rcb-united-spirits-diageo-plc-gmr-airports-mergers-and-acquisitions-deals/articleshow/136909915.cms",
+      "fonte": "m.economictimes.com",
+      "data": "2026-12-21",
+      "resumo": "Image for India’s $68 billion M&A boom fuels bright deals outlook for 2027ET Online\n\nThe value of mergers and acquisitions in the world’s most-populous nation reached about $68 billion, a 27% increase from a year earlier, according to data compiled by Bloomberg.  That compares with a double-digit drop in the broader Asia-Pacific region. \n\nAlso read:\n\nIndia's M&A appeal a structural shift, not a cyclical trend: Rothschild Executive\n\nIt’s the second-biggest haul on record for India, behind the almost $100 billion recorded in 2022, when\n\nHDFC Bank Ltd.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Peterson Technology Partners Named One of America’s Best Workplaces for 2027",
+      "url": "https://finance.yahoo.com/technology/ai/articles/peterson-technology-partners-named-one-195400412.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-20",
+      "resumo": "# Peterson Technology Partners Named One of America’s Best Workplaces for 2027\nPeterson Technology Partners receives the honor as it nears its 29th anniversary.  PTP is continuing to expand its national presence and growing its array of enterprise AI solutions and services. \n\n\"Our business is built around helping companies get the technological capabilities they need.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "CLOU: Compute And Data Driven Without The AI Trade Risk (NASDAQ:CLOU) | Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979289-clou-compute-and-data-driven-without-the-ai-trade-risk?source=feed_all_articles",
+      "fonte": "seekingalpha.com",
+      "data": "2026-12-20",
+      "resumo": "Hand presenting virtual cloud infrastructure with storage, compute and network architecture concept\n\nBussarin Rinchumrus/iStock via Getty Images\n\n## Introduction\n\nI have been watching Cloudflare, Inc.  (NET) and Snowflake Inc.  (SNOW) for several years; they always seemed very expensive with substantial volatility, especially if they missed estimates or guidance.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Live Sports, Ad Tech Fuel 2026 Media M&As",
+      "url": "https://finance.yahoo.com/media-advertising/articles/live-sports-ad-tech-fuel-170519226.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-15",
+      "resumo": "MediaPost\n\n# Live Sports, Ad Tech Fuel 2026 Media M&As\n\nMajor media and entertainment (E&M) deals dominatedtransaction value in 2026, even as the broader merger and acquisition (M&A) landscape reflected a more targeted approach to dealmaking, according to a year-end report released Tuesday byaccounting and consulting firm PwC. \n\nLive entertainment and sports accounted for roughly one-third of disclosed E&M deal value over the past six months, although it represented only one in10 reported transactions. \n\nAcross the broader U.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Joe Terranove dives into what makes 2026's stock market 'abnormal' and 'resilient' - CNBC",
+      "url": "https://www.cnbc.com/video/2026/12/19/joe-terranove-dives-into-what-makes-2026s-stock-market-abnormal-and-resilient.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-19",
+      "resumo": "Skip Navigation\nMarkets\nPre-Markets\nU. S.  Markets\nCurrencies\nPrediction Markets\nCryptocurrency\nFutures & Commodities\nBonds\nFunds & ETFs\nBusiness\nEconomy\nFinance\nHealth & Science\nMedia\nReal Estate\nEnergy\nClimate\nTransportation\nInvestigations\nIndustrials\nRetail\nWealth\nSports\nLife\nSmall Business\nInvesting\nPersonal Finance\nFintech\nFinancial Advisors\nOptions Action\nETF Street\nBuffett Archive\nEarnings\nTrader Talk\nTech\nCybersecurity\nAI\nEnterprise\nInternet\nMedia\nMobile\nSocial Media\nCNBC Disruptor 50\nTech Guide\nPolitics & Policy\nWhite House\nPolicy\nDefense\nCongress\nExpanding Opportunity\nVideo\nLatest Video\nFull Episodes\nLivestream\nLive Audio\nLive TV Schedule\nCNBC Podcasts\nCEO Interviews\nCNBC Documentaries\nDigital Originals\nWatchlist\nInvesting Club\nTrust Portfolio\nAnalysis\nTrade Alerts\nMeeting Videos [.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Global X Data Center & Digital Infrastructure ETF (DTCR) stock price, news, quote and history - Yahoo Finance",
       "url": "https://nz.finance.yahoo.com/quote/DTCR",
@@ -544,20 +684,6 @@
       "fonte": "finance.yahoo.com",
       "data": "2026-12-16",
       "resumo": "# Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher\nUS stocks regained their footing on Wednesday as the AI trade reignited amid new deal announcements following this week's sell-off. \n\nThe Dow Jones Industrial Average (^DJI) rose 0. 4% after the benchmark index turned negative for the year.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance",
-      "url": "https://sg.finance.yahoo.com/quote/NVDA",
-      "fonte": "sg.finance.yahoo.com",
-      "data": "2026-12-13",
-      "resumo": "# NVIDIA Corporation (NVDA)\n## More options\n### YTD return\nNVDA\n\n33. 45%\n\nS&P 500 (^GSPC)\n\n2. 03%\n\n### 1-year return\n\nNVDA\n\n29.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -1258,62 +1384,6 @@
       "fonte": "finance.yahoo.com",
       "data": "2026-12-14",
       "resumo": "# Five Key Market Events This Week: AI Stocks, Technology Earnings, Central Bank Decisions and US Inflation\n## Trading disclosure\nThe S&P 500 faces the possibility of recording declines in October, November and December for the first time in its history, according to Bloomberg News.  Although US equities have historically performed well towards the end of the year, concerns surrounding AI investment and tighter monetary policy continue to weigh on sentiment. \n\n## 1.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Stock futures rise following a losing week for traders: Live updates",
-      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-13",
-      "resumo": "# Stock futures rise following a losing week for traders: Live updates\nMichael M.  Santiago | Getty Images News | Getty Images\n\nU. S.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Itaú Unibanco (BOVESPA:ITUB4) Stock Fair Value Edges Lower After Analyst Target Cuts",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ita-unibanco-bovespa-itub4-stock-200454675.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-13",
-      "resumo": "Sign in\n2.  1.  Stocks \n      1.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "‘We Should All Be Worried:’ Over 200 Experts Slam Anthropic, OpenAI Over Cryptography Restrictions - Benzinga",
-      "url": "https://www.benzinga.com/markets/tech/26/12/64104423/we-should-all-be-worried-over-200-experts-slam-anthropic-openai-over-cryptography-restrictions",
-      "fonte": "benzinga.com",
-      "data": "2026-12-13",
-      "resumo": "_Photo courtesy: Shutterstock_\n\nWhich Stocks Are Analysts Recommending Now. \n_Benzinga Edge_ gives you instant access to major analyst upgrades, downgrades, and price targets.  Sort by accuracy, upside potential, and more.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "AI is changing how shoppers find gifts this holiday season - CNBC",
-      "url": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-13",
-      "resumo": "\"Our opportunity is to make sure that we are investing in discovery because it's going to help our core business, and it's going to help us to be more effective with the language learning models and showing up higher ranked as an option for consumers to shop,\" Spring told CNBC. \n\nSimilarly, Gap CEO Richard Dickson told CNBC last month that the company aims to learn how customers are finding and shopping its brands, including through AI, and making its products \"increasingly discoverable. \"\n\nLowe's, which has its own chatbot called Mylow, saw 2 million conversations through its AI agent over Black Friday weekend, according to chief information and AI officer Seemantini Godbole.",
       "sentimento": "bullish",
       "tags": [
         "AI",
