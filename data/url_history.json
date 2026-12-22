@@ -1,52 +1,4 @@
 {
-  "https://finance.yahoo.com": {
-    "hash": "98d7bbe3e7d6fc9f1b5b8d552beb0630",
-    "visto_em": "2026-12-14"
-  },
-  "https://finance.yahoo.com/healthcare/articles/abbvie-abbv-getting-ai-drug-202100328.html": {
-    "hash": "ac831707f45f70b0a6457863c5fa58bd",
-    "visto_em": "2026-12-14"
-  },
-  "https://www.investing.com/indices/nq-100-technology-sector": {
-    "hash": "581755772ac827e0e667da1e6f7b4820",
-    "visto_em": "2026-12-14"
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum": {
-    "hash": "7a5cf10861246e0034a42605419154f6",
-    "visto_em": "2026-12-14"
-  },
-  "https://www.benzinga.com/trading-ideas/movers/26/12/64049773/nebius-stock-plummets-as-nscale-pauses-west-virginia-data-center": {
-    "hash": "9af763fd3530deee308dcf70156f843a",
-    "visto_em": "2026-12-14"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/delayed-nvidia-10-q-finally-220046083.html?fr=sycsrp_catchall": {
-    "hash": "011d58044b87bc2b225fd691a94ce5a0",
-    "visto_em": "2026-12-14"
-  },
-  "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html": {
-    "hash": "55cec11fdb71ffe8bb299c796b50bc59",
-    "visto_em": "2026-12-14"
-  },
-  "https://finance.yahoo.com/quote/DLR": {
-    "hash": "9b7eee21ca2d5f82f687a01bbde163e5",
-    "visto_em": "2026-12-14"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/five-key-market-events-week-112244376.html": {
-    "hash": "0e8e41295057b8f39bca86d777cbe83d",
-    "visto_em": "2026-12-14"
-  },
-  "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html": {
-    "hash": "9579ac53a87542c34b53a4b050e9ba0a",
-    "visto_em": "2026-12-14"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/ita-unibanco-bovespa-itub4-stock-200454675.html": {
-    "hash": "96b53a7034d5f1691101ec485560f7e6",
-    "visto_em": "2026-12-14"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/banco-bradesco-investors-missed-fall-091004211.html": {
-    "hash": "3adf21949ef83149e8d10d77884bd31f",
-    "visto_em": "2026-12-14"
-  },
   "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html": {
     "hash": "92d831c973c7871854799afa609049c3",
     "visto_em": "2026-12-15"
@@ -478,5 +430,33 @@
   "https://www.investing.com/indices/bovespa": {
     "hash": "2731f8e1f72333a19d9ccf114d9e5073",
     "visto_em": "2026-12-21"
+  },
+  "https://finance.yahoo.com": {
+    "hash": "348fde79a73c35393dbe35a0d85e7d8c",
+    "visto_em": "2026-12-22"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/opinion-ai-revolutionary-users-benefit-164610809.html": {
+    "hash": "4c7944f93091f914513aa8a0a2e5ba42",
+    "visto_em": "2026-12-22"
+  },
+  "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html": {
+    "hash": "7bf1abb9a9cc6733799704acc8c2f549",
+    "visto_em": "2026-12-22"
+  },
+  "https://www.marketwatch.com/investing/stock/nvda": {
+    "hash": "6f46783273296226d4ea809985f9d80e",
+    "visto_em": "2026-12-22"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/openai-offers-partners-advanced-ai-235902522.html": {
+    "hash": "d47d10bbbf3e43e5c5e56449dbe1ec79",
+    "visto_em": "2026-12-22"
+  },
+  "https://www.wsj.com/finance/stocks/u-s-stocks-up-as-ai-rebound-resumes-74a41b7a": {
+    "hash": "0a4a54cd63233baaba74574da24fc5af",
+    "visto_em": "2026-12-22"
+  },
+  "https://seekingalpha.com/article/4979582-market-outlook-2027-the-economy-that-the-ai-rally-built": {
+    "hash": "28bf9e5de711fcef698b8c6fabb21dd5",
+    "visto_em": "2026-12-22"
   }
 }

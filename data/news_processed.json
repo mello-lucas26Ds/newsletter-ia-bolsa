@@ -1,11 +1,109 @@
 {
   "meta": {
     "versao": "1.0",
-    "data": "2026-12-21",
-    "total_noticias": 106,
-    "gerado_em": "2026-12-21T19:40:58.389354"
+    "data": "2026-12-22",
+    "total_noticias": 97,
+    "gerado_em": "2026-12-22T09:48:46.445732"
   },
   "noticias": [
+    {
+      "titulo": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
+      "url": "https://finance.yahoo.com",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-21",
+      "resumo": "# Trending Tickers\n1.    News • 1 minute ago The Dow, S&P 500, and Nasdaq edged higher as tech stocks gained\n2.    News • 47 minutes ago Nvidia CEO Jensen Huang told employees he's all in and will work to win back their trust\n3.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Opinion: If AI Is Revolutionary, “It Has to Be the Users” Who Benefit Most. Time to Rotate Out of Nvidia?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-ai-revolutionary-users-benefit-164610809.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-21",
+      "resumo": "# Opinion: If AI Is Revolutionary, “It Has to Be the Users” Who Benefit Most.  Time to Rotate Out of Nvidia. \n## Key Takeaways\n- Nvidia (NVDA) trades at approximately 9.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Anthropic to join Nasdaq-100: What it means for index fund investors",
+      "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-21",
+      "resumo": "Anthropic stock may soon be in your investment portfolio.  You might not even realize it. \n\nStock in the artificial intelligence startup is set to join the Nasdaq-100 index before the market opens on Monday.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "NVDA Stock Price | NVIDIA Corp. Stock Quote (U.S.: Nasdaq) | MarketWatch",
+      "url": "https://www.marketwatch.com/investing/stock/nvda",
+      "fonte": "marketwatch.com",
+      "data": "2026-12-22",
+      "resumo": "# NVIDIA Corp. \n## Key Data\n## NVDA Overview\n\n- Open $145. 02\n- Day Range 140.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "OpenAI offers some partners advanced AI models unavailable to public",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openai-offers-partners-advanced-ai-235902522.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-21",
+      "resumo": "# OpenAI offers some partners advanced AI models unavailable to public\n*   OPAI. PVT  \n*   ANT-5. 57%  \nImage 7\n\nOpenAI is offering some customers more advanced AI models that are not yet available to the public (ANDREJ IVANOV) \n\nOpenAI announced on Monday a new program called Voyager that gives select partners access to artificial intelligence (AI) models that are more advanced than what it offers publicly to customers.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "US Stocks Rise as AI Bets Lift Markets Ahead of Inflation Data - WSJ",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-up-as-ai-rebound-resumes-74a41b7a",
+      "fonte": "wsj.com",
+      "data": "2026-12-21",
+      "resumo": "U. S.  stocks rose as artificial-intelligence bets added to last week’s gains ahead of inflation data.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Market Outlook 2027: The Economy That The AI Rally Built (NYSEARCA:SPY) | Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979582-market-outlook-2027-the-economy-that-the-ai-rally-built",
+      "fonte": "seekingalpha.com",
+      "data": "2026-12-22",
+      "resumo": "Vibrant streets of London at dusk\n\nGary Yeowell/DigitalVision via Getty Images\n\nFor much of the past four years, being bullish on AI and being bullish on the U. S.  economy have gone hand in hand.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "AI stocks are sinking. You may own more than you know",
       "url": "https://ca.finance.yahoo.com/news/ai-stocks-sinking-may-own-100402325.html",
@@ -987,20 +1085,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Ibovespa perde os 164 mil pontos com tombo da Vale, em dia de aversão a risco em NY | Finanças | Valor Econômico",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/14/ibovespa-perde-os-164-mil-pontos-com-tombo-da-vale-em-dia-de-aversao-a-risco-em-ny.ghtml",
-      "fonte": "valor.globo.com",
-      "data": "2026-12-14",
-      "resumo": "# Ibovespa perde os 164 mil pontos com tombo da Vale, em dia de aversão a risco em NY\n## Frustração com as medidas de ajuste fiscal manteve a cautela entre os investidores, em um pregão de liquidez reduzida pela proximidade do fim do ano\n\nBruna Furlani\n\nAtualizado\n\nB3 bolsa ações mercados Ibovespa\n\nA queda de mais de 4% das ações da Vale, acompanhada do recuo de outras blue chips, empurrou o Ibovespa para o campo negativo nesta segunda-feira, ampliando a desvalorização do índice pela terceira sessão consecutiva.  A frustração com as medidas de ajuste fiscal manteve a cautela entre os investidores, em um pregão de liquidez reduzida pela proximidade do fim do ano.  [.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh - Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-5088818",
       "fonte": "investing.com",
@@ -1141,40 +1225,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "2027 Tech Sector Outlook: This Is The Time To Buy AI (NASDAQ:SMH) | Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4977761-2027-tech-sector-outlook-this-is-the-time-to-buy-ai",
-      "fonte": "seekingalpha.com",
-      "data": "2026-12-14",
-      "resumo": "# 2027 Tech Sector Outlook: This Is The Time To Buy AI\n## Summary\nJensen Huang Testifies Before House Intelligence Cmte In Closed-Door Briefing \n\nAnna Moneymaker/Getty Images News\n\nJensen Huang Testifies Before House Intelligence Cmte In Closed-Door Briefing\n\nAnna Moneymaker/Getty Images News\n\nMy outlook for growth stocks in 2027 may come as a surprise, as it did even to me, given that I typically consider myself a contrarian investor.  Yet it feels almost contrarian to make the statement that this\n\n## More on my IG service\n\nSign Up For My Premium Service \"Best of Breed Growth Stocks\"\n\nAfter a historic valuation reset, the growth investing landscape has changed.  Get my best research at your fingertips today.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "New York Times expands Google partnership to include AI content deal (GOOG) | Seeking Alpha",
       "url": "https://seekingalpha.com/news/4682531-new-york-times-expands-google-partnership-to-include-ai-content-deal",
       "fonte": "seekingalpha.com",
       "data": "2026-12-15",
       "resumo": "# New York Times expands Google partnership to include AI content deal\nTraffic Going Past New York Times Building in New York City\n\nAnne Czichos/iStock Editorial via Getty Images\n\nThe New York Times Company (NYT) on Monday said it has expanded its commercial relationship with Google (GOOG) to include an agreement allowing the technology company to use licensed content from the newspaper in its artificial intelligence\n\n## Recommended For You\n\n## Follow us\n\n## Download our app\n\nQR code to download the Seeking Alpha mobile app\n\nScan the QR code to download the mobile app.  [. ] \n\n## Account\n\n## Subscriptions\n\n## Investing Groups\n\n## Learn\n\n## Stock Analysis\n\n## Stock Screener\n\n## ETFs & Funds\n\n## Dividends\n\n## Analysis by Sector\n\n## Stock Comparison Tools\n\n## Top Indexes\n\n## Market Outlook\n\n## Market Data\n\n## Market News\n\n## News by Sector\n\n## Earnings\n\n## Contact us\n\n© 2026 Seeking Alpha.",
       "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Oracle’s make-or-break moment: Can earnings save its stock and the AI trade?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-break-moment-earnings-save-120815736.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-14",
-      "resumo": "# Oracle’s make-or-break moment: Can earnings save its stock and the AI trade. \n## Trading disclosure\nOur AI stock portfolio is beating the S&P 500 by 118%.  Discover the stocks we're buying and the opportunities we're watching next.",
-      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
@@ -1239,53 +1295,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says - CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-14",
-      "resumo": "In this article\n\nNvidia could help the Philadelphia Semiconductor Index find a bottom by cutting its revenue forecast, Aadil Ebrahim, head of equities at Klay Group, told CNBC. \n\nAs the most prominent chipmaker, Nvidia could help reset expectations for the broader sector by lowering its forecast, he said.  The SOX index, a barometer for chip stocks, closed Friday about 37% below its June 22 peak.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Nvidia: Sell Rating Is Gone, And So Is The Aura Of Invincibility (NASDAQ:NVDA) - Seeking Alpha",
       "url": "https://seekingalpha.com/article/4978049-nvidia-sell-rating-is-gone-and-so-is-the-aura-of-invincibility",
       "fonte": "seekingalpha.com",
       "data": "2026-12-15",
       "resumo": "## Summary\n* I no longer rate Nvidia Corporation a Sell after its steep decline, but uncertainty and downside risk prevent a Buy rating. \n* NVDA trades at 13. 7 times earnings; mid-to-high single-digit free cash flow growth supports fair value, though a bearish scenario implies $50–$100.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia needs to lower 2027 guidance to reset expectations: Klay Group - CNBC",
-      "url": "https://www.cnbc.com/video/2026/12/14/nvidia-needs-to-lower-2027-guidance-to-reset-expectations-klay-group.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-14",
-      "resumo": "watch now\n\n# Nvidia needs to lower 2027 guidance to reset expectations: Klay Group\n\nKlay Group's Aadil Ebrahim says Nvidia shares could fall at first if the company cuts its outlook, though lower expectations could eventually help the stock find a floor.  He also says AMD, Google and Broadcom could get more chipmaking capacity if Nvidia pulls back. \n\n04:23\n\n19 minutes ago.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "I'm Buying 3 AI Stocks That The OpenAI Scare Left On Sale",
-      "url": "https://seekingalpha.com/article/4977704-im-buying-3-ai-stocks-that-openai-scare-left-on-sale",
-      "fonte": "seekingalpha.com",
-      "data": "2026-12-14",
-      "resumo": "# I'm Buying 3 AI Stocks That The OpenAI Scare Left On Sale\n## Summary\n*   Buy Broadcom, Celestica, and Coherent across three AI infrastructure bottlenecks, while remaining neutral on broad tech. \n*   Custom AI chip demand exceeds supply: AVGO reported 245% quarterly AI revenue growth and projects $125 billion in fiscal 2027 AI revenue. \n*   Price targets are $460 for AVGO, $258 for CLS, and $300 for COHR; AVGO offers the most certainty, while CLS warrants a smaller position.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -1309,96 +1323,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-14",
-      "resumo": "# AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says\n## The next boom\n“We could see fewer data center builds initiated in 2031 than in 2027 because the need for additional capacity might diminish,” he said.  “But the second- and third-order effects could be very positive for economic growth. ”\n\nJust as it has ripped through the stock and debt markets, the AI boom has been a driving force in mergers.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Key earnings reports for the week of Dec 14–18, 2026",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-week-dec-211121578.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-14",
-      "resumo": "# Key earnings reports for the week of Dec 14–18, 2026\n## Trading disclosure\nOur AI stock portfolio is beating the S&P 500 by 118%.  Discover the stocks we're buying and the opportunities we're watching next.  Exclusive for Yahoo.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "HRTG Partners to Acquire $29 Billion Energy Investor EIG in AI-Driven Deal - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/hrtg-acquires-29-billion-energy-infrastructure-investor-eig",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-14",
-      "resumo": "# HRTG Acquires $29 Billion Energy Infrastructure Investor EIG\nHRTG Partners, formerly the wealth-management arm of venture firm Sequoia Capital, agreed to buy energy investor EIG Partners as artificial intelligence fuels boom times for power financiers. \n\nThe transaction announced Monday knits together a firm that has invested in electricity producers and gas pipelines with one associated with Silicon Valley’s deepest pockets.  The deal values EIG at $1 billion to $1.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "TSMC Stocks Rise 1.08% After Record November Revenue Jumps 63.5%",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-rise-1-08-165837373.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-14",
-      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets open in 7h 8m\n\nGuruFocus.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "fonte": "finance.yahoo.com",
       "data": "2026-12-15",
       "resumo": "# NVIDIA Corporation (NVDA)\n## NVIDIA Corporation Overview Semiconductors / Technology\nIt has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver.  It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms.  NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
       "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-14",
-      "resumo": "# U. S.  stock futures rise as Wall St nurses weekly losses on AI, rate jitters\nInvesting.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Bank of America Sends a Chilling Warning to Nvidia Stock Investors",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-sends-chilling-warning-162621427.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-14",
-      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets open in 7h 8m\n\nGuruFocus.",
-      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"
@@ -1421,68 +1351,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Nasdaq Sell-Off: History Says This Is the Best Investing Move to Make Going Into 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-sell-off-history-says-190502005.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-14",
-      "resumo": "Oops, something went wrong\n\nCrypto\nAI\n\n### U. S.  markets open in 7h 8m\n\nMotley Fool\n\n# Nasdaq Sell-Off: History Says This Is the Best Investing Move to Make Going Into 2027\n\n## Trading disclosure\n\nThe above button links to Coinbase.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Masa Son's AI stress test",
       "url": "https://www.ft.com/content/28a8f10a-e0d0-45af-b111-14c6f3314020",
       "fonte": "ft.com",
       "data": "2026-12-15",
       "resumo": "EIG, one of the pioneering energy private equity firms, on Monday announced it has agreed to be acquired by HRTG Partners, the firm formerly called Sequoia.",
       "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Stock market today: Dow, S&P 500, Nasdaq edge higher with Oracle earnings, AI trade in focus",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-14",
-      "resumo": "# Stock market today: Dow, S&P 500, Nasdaq edge higher with Oracle earnings, AI trade in focus\n## Trading disclosure\n### Dow Jones Industrial Average (^DJI)\nAs of 10:31:37 AM EST.  Market Open. \n\n^DJI^GSPC ^IXIC \n\nMarkets will get another litmus test of the AI trade as Oracle reports earnings Monday after the market close.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Digital Realty Trust, Inc. (DLR) Stock Price, News, Quote & History - Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DLR",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-14",
-      "resumo": "# Digital Realty Trust, Inc.  (DLR)\n## What's happening with DLR. \nDigital Realty secured a $600 million commitment from APG for stabilized hyperscale data centers.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Five Key Market Events This Week: AI Stocks, Technology Earnings, Central Bank Decisions and US Inflation",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/five-key-market-events-week-112244376.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-14",
-      "resumo": "# Five Key Market Events This Week: AI Stocks, Technology Earnings, Central Bank Decisions and US Inflation\n## Trading disclosure\nThe S&P 500 faces the possibility of recording declines in October, November and December for the first time in its history, according to Bloomberg News.  Although US equities have historically performed well towards the end of the year, concerns surrounding AI investment and tighter monetary policy continue to weigh on sentiment. \n\n## 1.",
-      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
