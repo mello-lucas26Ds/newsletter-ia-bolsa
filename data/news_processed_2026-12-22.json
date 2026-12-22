@@ -2,44 +2,16 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-22",
-    "total_noticias": 7,
-    "gerado_em": "2026-12-22T09:48:46.443067"
+    "total_noticias": 9,
+    "gerado_em": "2026-12-22T17:24:53.058046"
   },
   "noticias": [
     {
-      "titulo": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
-      "url": "https://finance.yahoo.com",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-21",
-      "resumo": "# Trending Tickers\n1.    News • 1 minute ago The Dow, S&P 500, and Nasdaq edged higher as tech stocks gained\n2.    News • 47 minutes ago Nvidia CEO Jensen Huang told employees he's all in and will work to win back their trust\n3.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Opinion: If AI Is Revolutionary, “It Has to Be the Users” Who Benefit Most. Time to Rotate Out of Nvidia?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-ai-revolutionary-users-benefit-164610809.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-21",
-      "resumo": "# Opinion: If AI Is Revolutionary, “It Has to Be the Users” Who Benefit Most.  Time to Rotate Out of Nvidia. \n## Key Takeaways\n- Nvidia (NVDA) trades at approximately 9.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Anthropic to join Nasdaq-100: What it means for index fund investors",
-      "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+      "titulo": "Stock market news for Dec. 21, 2026",
+      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
       "fonte": "cnbc.com",
-      "data": "2026-12-21",
-      "resumo": "Anthropic stock may soon be in your investment portfolio.  You might not even realize it. \n\nStock in the artificial intelligence startup is set to join the Nasdaq-100 index before the market opens on Monday.",
+      "data": "2026-12-20",
+      "resumo": "Tech led the past week's three-day rebound, with gains in chipmakers and cybersecurity stocks serving as notable bright spots. \n\nKey names in the group built on those gains to lead the broader market higher during Monday's session.  Alphabet added more than 2%, while Meta Platforms and Microsoft each moved up more than 1%.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -49,12 +21,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "NVDA Stock Price | NVIDIA Corp. Stock Quote (U.S.: Nasdaq) | MarketWatch",
-      "url": "https://www.marketwatch.com/investing/stock/nvda",
-      "fonte": "marketwatch.com",
-      "data": "2026-12-22",
-      "resumo": "# NVIDIA Corp. \n## Key Data\n## NVDA Overview\n\n- Open $145. 02\n- Day Range 140.",
-      "sentimento": "neutral",
+      "titulo": "US Stock Futures Rise as Anthropic Surge Lifts AI and Tech Shares - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-16",
+      "resumo": "# US Stocks Soar as Improved AI Sentiment Boosts Tech Shares\n## Takeaways by Bloomberg AI\nUS stocks ripped higher on Wednesday, as sentiment around the artificial intelligence trade recovered following a weeks-long selloff in technology names. \n\nThe S&P 500 Index advanced 1. 2% while the Nasdaq 100 soared 2% to post its biggest daily gain since late November.",
+      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
@@ -63,12 +35,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "OpenAI offers some partners advanced AI models unavailable to public",
-      "url": "https://finance.yahoo.com/technology/ai/articles/openai-offers-partners-advanced-ai-235902522.html",
+      "titulo": "AI Sentiment Has “Never Been More Negative” Since HSBC Started Tracking It. Time to Buy Nvidia?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-sentiment-never-more-negative-150657510.html",
       "fonte": "finance.yahoo.com",
       "data": "2026-12-21",
-      "resumo": "# OpenAI offers some partners advanced AI models unavailable to public\n*   OPAI. PVT  \n*   ANT-5. 57%  \nImage 7\n\nOpenAI is offering some customers more advanced AI models that are not yet available to the public (ANDREJ IVANOV) \n\nOpenAI announced on Monday a new program called Voyager that gives select partners access to artificial intelligence (AI) models that are more advanced than what it offers publicly to customers.",
-      "sentimento": "neutral",
+      "resumo": "# AI Sentiment Has “Never Been More Negative” Since HSBC Started Tracking It.  Time to Buy Nvidia. \n## Key Takeaways\n- Nvidia (NVDA) trades at an estimated 9.",
+      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
@@ -77,11 +49,25 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "US Stocks Rise as AI Bets Lift Markets Ahead of Inflation Data - WSJ",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-up-as-ai-rebound-resumes-74a41b7a",
+      "titulo": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-artificial-intelligence-ai-stocks-101102077.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-22",
+      "resumo": "# 3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now\nNvidia (NASDAQ:NVDA) is the de facto leader in the artificial intelligence boom, but AMD (NASDAQ:AMD), Taiwan Semiconductor Manufacturing (NYSE:TSM), and ASML (NASDAQ:ASML) could each surpass its market cap within a decade.  Each reported third-quarter results between Oct.  14 and Nov.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Warning Signs in AI Debt Are Making Stock Investors Nervous - WSJ",
+      "url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515",
       "fonte": "wsj.com",
       "data": "2026-12-21",
-      "resumo": "U. S.  stocks rose as artificial-intelligence bets added to last week’s gains ahead of inflation data.",
+      "resumo": "As tech stocks rallied last week, Stephen Hoedt had a nagging concern: The enthusiasm of the stock market wasn’t being matched in the corporate debt market. \n\n“I really want to see the credit markets confirm this,” Hoedt, managing director of equities at Key Private Bank, said Thursday afternoon when the Nasdaq composite was up around 4%.  “And if you look at the credit markets, they really aren’t doing that right now.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -91,12 +77,54 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Market Outlook 2027: The Economy That The AI Rally Built (NYSEARCA:SPY) | Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979582-market-outlook-2027-the-economy-that-the-ai-rally-built",
+      "titulo": "B3 S.A. - Brasil, Bolsa, Balcão (BOLSY) stock price, news, quote and history - Yahoo Finance",
+      "url": "https://uk.finance.yahoo.com/quote/BOLSY",
+      "fonte": "uk.finance.yahoo.com",
+      "data": "2026-12-19",
+      "resumo": "# B3 S. A.  - Brasil, Bolsa, Balcão (BOLSY) stock price, news, quote and history - Yahoo Finance\n## Equity performance\n| Field | Value |\n| --- | --- |\n| Symbol | ^BVSP |\n| Short name | IBOVESPA | [.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Precio de acciones, noticias, cotización e historial de B3 S.A. - Brasil, Bolsa, Balcão (BOLSY) - Yahoo Finanzas",
+      "url": "https://es.finance.yahoo.com/quote/BOLSY",
+      "fonte": "es.finance.yahoo.com",
+      "data": "2026-12-18",
+      "resumo": "# Precio de acciones, noticias, cotización e historial de B3 S. A.  - Brasil, Bolsa, Balcão (BOLSY) - Yahoo Finanzas\n## Equity performance\n| Field | Value |\n| --- | --- |\n| Symbol | ^BVSP |\n| Short name | IBOVESPA | [.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Brazil stocks higher at close of trade; Bovespa up 1.41% By Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-141-5098937",
+      "fonte": "investing.com",
+      "data": "2026-12-21",
+      "resumo": "Investing. com – Brazil stocks were higher after the close on Monday, as gains in the Public Utilities, Electric Power and Real Estate sectors led shares higher. \n\nAt the close in Sao Paulo, the Bovespa added 1.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Cognizant Technology: Turning AI Disruption Into An Opportunity (NASDAQ:CTSH) | Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979559-cognizant-technology-stock-ai-transition-could-be-growth-opportunity",
       "fonte": "seekingalpha.com",
       "data": "2026-12-22",
-      "resumo": "Vibrant streets of London at dusk\n\nGary Yeowell/DigitalVision via Getty Images\n\nFor much of the past four years, being bullish on AI and being bullish on the U. S.  economy have gone hand in hand.",
-      "sentimento": "bullish",
+      "resumo": "Group of confident business people point to graphs and charts to analyze market data, balance sheet, account, net profit to plan new sales strategies to increase production capacity. \n\nDavid Gyung/iStock via Getty Images\n\n## Investment Thesis\n\nCognizant (CTSH) is adapting to the AI disruption in IT services by using AI to improve its existing business while moving into the management of entire business processes to add more value\n\nThis article was written by [. ] \n\nAnalyst’s Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, but may initiate a beneficial Long position through a purchase of the stock, or the purchase of call options or similar derivatives in CTSH over the next 72 hours.",
+      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"
