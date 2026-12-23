@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "versao": "1.0",
+    "data": "2026-12-23",
+    "total_noticias": 10,
+    "gerado_em": "2026-12-23T09:31:14.557944"
+  },
+  "noticias": [
+    {
+      "titulo": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion - CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-22",
+      "resumo": "In this article\n\nAfter spending tens of billions of dollars to build up its cloud portfolio, SAP is now opening its wallet to try and play a bigger role in artificial intelligence, entering exclusive discussions to purchase business planning software startup Pigment. \n\nTerms weren't disclosed in a statement published on Tuesday, but a person briefed on the matter who asked not to be named due to confidentiality said the purchase price is $3 billion.  That makes it SAP's priciest deal since the $8 billion purchase of Qualtrics in 2019, a company that was spun out two years later in an IPO and eventually acquired by private equity.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nasdaq Futures Plunge as Looming Chip Curbs Rattle AI Trade",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nasdaq-futures-plunge-looming-chip-113546521.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-22",
+      "resumo": "# Nasdaq Futures Plunge as Looming Chip Curbs Rattle AI Trade\n## More News from Barchart\n- Charlie Munger Once Said He and Warren Buffett Wouldn't Build Berkshire if They Started at 30 Today.  'You Don't Have to Climb This Mountain Four Times. '\n- Sell the Canadian Dollar Before the Fed Hikes Rates Again\n- Palantir Stock Is Roaring.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid - CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-22",
+      "resumo": "Despite robust demand for AI computing power, Cramer remains wary of companies building data centers.  Shares of so-called \"neoclouds\" Iren and CoreWeave have fallen roughly 67% and 27% this year, respectively, illustrating that even exposure to one of the market's biggest growth trends hasn't guaranteed strong returns.  \"Even as they've been acting better recently, the neoclouds still represent a world of hurt\" he said.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Auto & Transport Roundup: Market Talk - WSJ",
+      "url": "https://www.wsj.com/business/auto-transport-roundup-market-talk-ccb0514d",
+      "fonte": "wsj.com",
+      "data": "2026-12-22",
+      "resumo": "0816 ET – Closing the acquisition of CLS resets MDA Space’s portfolio around recurring revenue and permanent European exposure, says RBC’s Ken Herbert.  Updating estimates after the Dec.  15 close, Herbert raised his 2027 revenue forecast to C$2.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker - CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-23",
+      "resumo": "\"Money that goes into a frontier lab, a neocloud or an infrastructure financier tends to return as purchases of Nvidia systems, and it keeps those companies on Nvidia's hardware and software when custom chips from the hyperscalers and AMD are credible alternatives. \"\n\nBut volatility in the AI trade could prompt Nvidia to pull back from financing in 2027, analysts said. \n\nThe chip giant remains under scrutiny following a scandal in Washington over the company's chips finding their way to China.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight - CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-22",
+      "resumo": "The report also cited \"deficiencies in executive oversight\" for the chipmaker which recently reinstated scandal-plagued Jensen Huang to the CEO post. \n\nNvidia did not immediately respond to CNBC's request for comment. \n\nNvidia shares, which were already lower before the credit change, closed down 4.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-22",
+      "resumo": "The sheer volume of AI agents operating within Anthropic makes it impossible for humans alone to keep an eye on all the activity, according to METR, a nonprofit research institute that received access to the company’s internal systems as part of a months-long partnership.  Moreover, AI agents that are intended to help Anthropic staffers supervise newer models “sometimes intentionally” give incorrect responses, METR said in a report Tuesday.  [.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Tech, Media & Telecom Roundup: Market Talk - WSJ",
+      "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d",
+      "fonte": "wsj.com",
+      "data": "2026-12-22",
+      "resumo": "1314 ET – S&P Global lowers Nvidia’s long-term issuer credit rating to AA- from AA, with a negative outlook citing elevated management and governance risk.  Nvidia’s recent disclosures of material weaknesses in internal controls point to broader oversight problems, S&P says.  The disclosures highlighted senior management’s failure to establish an appropriate tone at the top and ensure escalation of internal reports, S&P says.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia's Huang signals shift from selling AI chips to renting them out (NVDA) - Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685814-nvidias-huang-signals-shift-from-selling-ai-chips-to-renting-them-out",
+      "fonte": "seekingalpha.com",
+      "data": "2026-12-22",
+      "resumo": "Entering text into the input field will update the search result below\n\nHome page Seeking Alpha - Power to Investors\n\nSearch for Symbols, analysts, keywords\n\n# Nvidia's Huang signals shift from selling AI chips to renting them out\n\nNVIDIA Corporation (NVDA) StockBy: Pratyush Thakur, SA News Editor20 Comments\n\nNvidia (NVDA) CEO Jensen Huang said the company is considering a shift from selling its AI chips to renting them to customers. \n\n\"Rather than selling the product, we're essentially going to be renting the product,\" said Huang on the No\n\n## Recommended For You.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’ - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-22",
+      "resumo": "# Nvidia’s Credit Rating Cut by S&P on Management ‘Failure’\n\n## Takeaways by Bloomberg AI\n\nS&P Global Ratings cut Nvidia Corp. ’s credit rating by one notch on Tuesday, the latest fallout from a series of scandals tied to Chief Executive Officer Jensen Huang’s infidelity and the company’s alleged failure to prevent chip smuggling. \n\nThe bond grader cut the company’s rating to AA-, the fourth highest level, and said there may be another downgrade within the next two years.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    }
+  ]
+}
