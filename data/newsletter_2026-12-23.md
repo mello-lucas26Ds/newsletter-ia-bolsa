@@ -1,173 +1,204 @@
 # Newsletter IA Bolsa — 2026-12-23
 
-**Gerado em:** 23/12/2026 09:31
+**Gerado em:** 23/12/2026 17:02
 **Total:** 10 noticias
 **Fonte dos dados:** Tavily API + Groq AI
 
 ---
 
-## 1. SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion - CNBC
-
-**Fonte:** cnbc.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-In this article
-
-After spending tens of billions of dollars to build up its cloud portfolio, SAP is now opening its wallet to try and play a bigger role in artificial intelligence, entering exclusive discussions to purchase business planning software startup Pigment. 
-
-Terms weren't disclosed in a statement published on Tuesday, but a person briefed on the matter who asked not to be named due to confidentiality said the purchase price is $3 billion.  That makes it SAP's priciest deal since the $8 billion purchase of Qualtrics in 2019, a company that was spun out two years later in an IPO and eventually acquired by private equity.
-
-[Ler noticia completa](https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html)
-
----
-
-## 2. Nasdaq Futures Plunge as Looming Chip Curbs Rattle AI Trade
+## 1. Lumina AI Group Inc. and Future Money Acquisition Corporation Announce Entering into an Agreement and Plan of Merger
 
 **Fonte:** finance.yahoo.com  
-**Sentimento:** 🟢 BULLISH  
+**Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# Nasdaq Futures Plunge as Looming Chip Curbs Rattle AI Trade
-## More News from Barchart
-- Charlie Munger Once Said He and Warren Buffett Wouldn't Build Berkshire if They Started at 30 Today.  'You Don't Have to Climb This Mountain Four Times. '
-- Sell the Canadian Dollar Before the Fed Hikes Rates Again
-- Palantir Stock Is Roaring.
+# Lumina AI Group Inc.  and Future Money Acquisition Corporation Announce Entering into an Agreement and Plan of Merger
+SAN FRANCISCO, Dec.  22, 2026 (GLOBE NEWSWIRE) -- Lumina AI Group Inc.
 
-[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/nasdaq-futures-plunge-looming-chip-113546521.html)
+[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/lumina-ai-group-inc-future-130000836.html)
 
 ---
 
-## 3. Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid - CNBC
+## 2. Better Bargain AI Stock For 2027: Nvidia vs. Alphabet
 
-**Fonte:** cnbc.com  
-**Sentimento:** 🔴 BEARISH  
+**Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-Despite robust demand for AI computing power, Cramer remains wary of companies building data centers.  Shares of so-called "neoclouds" Iren and CoreWeave have fallen roughly 67% and 27% this year, respectively, illustrating that even exposure to one of the market's biggest growth trends hasn't guaranteed strong returns.  "Even as they've been acting better recently, the neoclouds still represent a world of hurt" he said.
+# Better Bargain AI Stock For 2027: Nvidia vs.  Alphabet
+Artificial intelligence (AI) stocks roared higher in recent years as investors aimed to bet on the next game-changing technology.  The S&P 500 jumped 78% over the past three calendar years and advanced in the double digits through most of this year – until recently.
 
-[Ler noticia completa](https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html)
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/better-bargain-ai-stock-2027-103001989.html)
 
 ---
 
-## 4. Auto & Transport Roundup: Market Talk - WSJ
+## 3. 5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# 5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound
+Other big institutions are also analysing these issues to form their own views on 2027.  Morgan Stanley recommends investors take on risk and select high-quality firms.  Despite the recent significant falls on world stock markets, stocks have become more attractive as AI expenditure is expected to continue to rise.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/5-best-ai-stocks-buy-003937841.html)
+
+---
+
+## 4. Global X Data Center & Digital Infrastructure ETF, DTCR:NMQ:USD summary - FT.com
+
+**Fonte:** markets.ft.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# Profile and investment
+Fund typeOpen Ended Investment Company
+
+Investment style (stocks)Market Cap: Mid
+
+Investment Style: Blend
+
+Morningstar categoryReal Estate
+
+Launch date27 Oct 2020
+
+DomicileUnited States
+
+SymbolDTCR
+
+Manager & start date
+
+Nam To
+
+27 Oct 2020
+
+Wayne Xie
+
+27 Oct 2020
+
+Pricing frequencyDaily
+
+Total net assets
+
+1. 57bn USD  
+As of Nov 30 2026
+
+Share class size
+
+1. 57bn USD  
+As of Nov 30 2026
+
+Net expense ratio0.
+
+[Ler noticia completa](https://markets.ft.com/data/etfs/tearsheet/summary?s=DTCR%3ANMQ%3AUSD)
+
+---
+
+## 5. 3 Data Center REITs to Watch for AI Demand and Funding Risks in 2027
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# 3 Data Center REITs to Watch for AI Demand and Funding Risks in 2027
+U. S.  data center REITs are entering 2027 on a positive footing, supported by accelerating AI adoption and cloud computing demand amid limited availability of power-ready facilities.
+
+[Ler noticia completa](https://finance.yahoo.com/real-estate/articles/3-data-center-reits-watch-171200511.html?fr=sycsrp_catchall)
+
+---
+
+## 6. 3 AI Infrastructure Stocks With Data Center Demand in Focus
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+AI chip export headlines are colliding with real world data center demand, and that mix is pulling data center and cloud infrastructure REITs into the spotlight.  Policy noise around China, Nvidia.
+
+[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-data-150829418.html?fr=sycsrp_catchall)
+
+---
+
+## 7. S&P 500, Nasdaq Slide After House Passes Tighter Chip Export Restrictions - WSJ
 
 **Fonte:** wsj.com  
 **Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-0816 ET – Closing the acquisition of CLS resets MDA Space’s portfolio around recurring revenue and permanent European exposure, says RBC’s Ken Herbert.  Updating estimates after the Dec.  15 close, Herbert raised his 2027 revenue forecast to C$2.
+U. S.  stocks fell as the return of artificial-intelligence and Strait of Hormuz jitters moderated recent gains.
 
-[Ler noticia completa](https://www.wsj.com/business/auto-transport-roundup-market-talk-ccb0514d)
+[Ler noticia completa](https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384)
 
 ---
 
-## 5. Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker - CNBC
+## 8. S&P 500 Data Center REITs (Sub-Industry) Index, 60108050:IOM Summary - FT.com
 
-**Fonte:** cnbc.com  
+**Fonte:** markets.ft.com  
 **Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-"Money that goes into a frontier lab, a neocloud or an infrastructure financier tends to return as purchases of Nvidia systems, and it keeps those companies on Nvidia's hardware and software when custom chips from the hyperscalers and AMD are credible alternatives. "
+# S&P 500 Data Center REITs (Sub-Industry) Index
+Take Action
+Register
 
-But volatility in the AI trade could prompt Nvidia to pull back from financing in 2027, analysts said. 
+#### ApplyCancelActions
 
-The chip giant remains under scrutiny following a scandal in Washington over the company's chips finding their way to China.
+## Your alertsDone
 
-[Ler noticia completa](https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html)
+#### ApplyCancelComparisons
+
+## Suggested Comparisons
+
+## Equity indices news
+
+## Explore our tools
+
+LSEG.
+
+[Ler noticia completa](https://markets.ft.com/data/indices/tearsheet/summary?s=60108050%3AIOM)
 
 ---
 
-## 6. Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight - CNBC
+## 9. Bovespa Brazil 50 Index Today (IBX50) - Investing.com
 
-**Fonte:** cnbc.com  
+**Fonte:** investing.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-The report also cited "deficiencies in executive oversight" for the chipmaker which recently reinstated scandal-plagued Jensen Huang to the CEO post. 
+To evaluate the potential across the various ETF options, users can sign up to InvestingPro, where they can assess ETF prices and other essential metrics. 
 
-Nvidia did not immediately respond to CNBC's request for comment. 
+B3
 
-Nvidia shares, which were already lower before the credit change, closed down 4.
+Currency in BRL
 
-[Ler noticia completa](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html)
+28,095. 70
+
+-231.
+
+[Ler noticia completa](https://www.investing.com/indices/brazil-index-50)
 
 ---
 
-## 7. Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says - Bloomberg.com
+## 10. Brazil shares lower at close of trade; Bovespa down 0.86% By Investing.com
 
-**Fonte:** bloomberg.com  
+**Fonte:** uk.investing.com  
 **Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-The sheer volume of AI agents operating within Anthropic makes it impossible for humans alone to keep an eye on all the activity, according to METR, a nonprofit research institute that received access to the company’s internal systems as part of a months-long partnership.  Moreover, AI agents that are intended to help Anthropic staffers supervise newer models “sometimes intentionally” give incorrect responses, METR said in a report Tuesday.  [.
+Investing. com – Brazil equities were lower at the close on Tuesday, as losses in the Public Utilities, Electric Power and Consumption sectors propelled shares lower. 
 
-[Ler noticia completa](https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns)
+At the close in Sao Paulo, the Bovespa declined 0.
 
----
-
-## 8. Tech, Media & Telecom Roundup: Market Talk - WSJ
-
-**Fonte:** wsj.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-1314 ET – S&P Global lowers Nvidia’s long-term issuer credit rating to AA- from AA, with a negative outlook citing elevated management and governance risk.  Nvidia’s recent disclosures of material weaknesses in internal controls point to broader oversight problems, S&P says.  The disclosures highlighted senior management’s failure to establish an appropriate tone at the top and ensure escalation of internal reports, S&P says.
-
-[Ler noticia completa](https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d)
-
----
-
-## 9. Nvidia's Huang signals shift from selling AI chips to renting them out (NVDA) - Seeking Alpha
-
-**Fonte:** seekingalpha.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-Entering text into the input field will update the search result below
-
-Home page Seeking Alpha - Power to Investors
-
-Search for Symbols, analysts, keywords
-
-# Nvidia's Huang signals shift from selling AI chips to renting them out
-
-NVIDIA Corporation (NVDA) StockBy: Pratyush Thakur, SA News Editor20 Comments
-
-Nvidia (NVDA) CEO Jensen Huang said the company is considering a shift from selling its AI chips to renting them to customers. 
-
-"Rather than selling the product, we're essentially going to be renting the product," said Huang on the No
-
-## Recommended For You.
-
-[Ler noticia completa](https://seekingalpha.com/news/4685814-nvidias-huang-signals-shift-from-selling-ai-chips-to-renting-them-out)
-
----
-
-## 10. Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’ - Bloomberg.com
-
-**Fonte:** bloomberg.com  
-**Sentimento:** ⚪ NEUTRAL  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-# Nvidia’s Credit Rating Cut by S&P on Management ‘Failure’
-
-## Takeaways by Bloomberg AI
-
-S&P Global Ratings cut Nvidia Corp. ’s credit rating by one notch on Tuesday, the latest fallout from a series of scandals tied to Chief Executive Officer Jensen Huang’s infidelity and the company’s alleged failure to prevent chip smuggling. 
-
-The bond grader cut the company’s rating to AA-, the fourth highest level, and said there may be another downgrade within the next two years.
-
-[Ler noticia completa](https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure)
+[Ler noticia completa](https://uk.investing.com/news/stock-market-news/brazil-shares-lower-at-close-of-trade-bovespa-down-086-5049592)
 
 ---

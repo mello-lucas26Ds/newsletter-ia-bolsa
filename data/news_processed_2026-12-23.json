@@ -3,57 +3,15 @@
     "versao": "1.0",
     "data": "2026-12-23",
     "total_noticias": 10,
-    "gerado_em": "2026-12-23T09:31:14.557944"
+    "gerado_em": "2026-12-23T17:02:04.043330"
   },
   "noticias": [
     {
-      "titulo": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion - CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-22",
-      "resumo": "In this article\n\nAfter spending tens of billions of dollars to build up its cloud portfolio, SAP is now opening its wallet to try and play a bigger role in artificial intelligence, entering exclusive discussions to purchase business planning software startup Pigment. \n\nTerms weren't disclosed in a statement published on Tuesday, but a person briefed on the matter who asked not to be named due to confidentiality said the purchase price is $3 billion.  That makes it SAP's priciest deal since the $8 billion purchase of Qualtrics in 2019, a company that was spun out two years later in an IPO and eventually acquired by private equity.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nasdaq Futures Plunge as Looming Chip Curbs Rattle AI Trade",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nasdaq-futures-plunge-looming-chip-113546521.html",
+      "titulo": "Lumina AI Group Inc. and Future Money Acquisition Corporation Announce Entering into an Agreement and Plan of Merger",
+      "url": "https://finance.yahoo.com/technology/ai/articles/lumina-ai-group-inc-future-130000836.html",
       "fonte": "finance.yahoo.com",
       "data": "2026-12-22",
-      "resumo": "# Nasdaq Futures Plunge as Looming Chip Curbs Rattle AI Trade\n## More News from Barchart\n- Charlie Munger Once Said He and Warren Buffett Wouldn't Build Berkshire if They Started at 30 Today.  'You Don't Have to Climb This Mountain Four Times. '\n- Sell the Canadian Dollar Before the Fed Hikes Rates Again\n- Palantir Stock Is Roaring.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid - CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-22",
-      "resumo": "Despite robust demand for AI computing power, Cramer remains wary of companies building data centers.  Shares of so-called \"neoclouds\" Iren and CoreWeave have fallen roughly 67% and 27% this year, respectively, illustrating that even exposure to one of the market's biggest growth trends hasn't guaranteed strong returns.  \"Even as they've been acting better recently, the neoclouds still represent a world of hurt\" he said.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Auto & Transport Roundup: Market Talk - WSJ",
-      "url": "https://www.wsj.com/business/auto-transport-roundup-market-talk-ccb0514d",
-      "fonte": "wsj.com",
-      "data": "2026-12-22",
-      "resumo": "0816 ET – Closing the acquisition of CLS resets MDA Space’s portfolio around recurring revenue and permanent European exposure, says RBC’s Ken Herbert.  Updating estimates after the Dec.  15 close, Herbert raised his 2027 revenue forecast to C$2.",
+      "resumo": "# Lumina AI Group Inc.  and Future Money Acquisition Corporation Announce Entering into an Agreement and Plan of Merger\nSAN FRANCISCO, Dec.  22, 2026 (GLOBE NEWSWIRE) -- Lumina AI Group Inc.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -63,11 +21,25 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker - CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-      "fonte": "cnbc.com",
+      "titulo": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/better-bargain-ai-stock-2027-103001989.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-22",
+      "resumo": "# Better Bargain AI Stock For 2027: Nvidia vs.  Alphabet\nArtificial intelligence (AI) stocks roared higher in recent years as investors aimed to bet on the next game-changing technology.  The S&P 500 jumped 78% over the past three calendar years and advanced in the double digits through most of this year – until recently.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-ai-stocks-buy-003937841.html",
+      "fonte": "finance.yahoo.com",
       "data": "2026-12-23",
-      "resumo": "\"Money that goes into a frontier lab, a neocloud or an infrastructure financier tends to return as purchases of Nvidia systems, and it keeps those companies on Nvidia's hardware and software when custom chips from the hyperscalers and AMD are credible alternatives. \"\n\nBut volatility in the AI trade could prompt Nvidia to pull back from financing in 2027, analysts said. \n\nThe chip giant remains under scrutiny following a scandal in Washington over the company's chips finding their way to China.",
+      "resumo": "# 5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound\nOther big institutions are also analysing these issues to form their own views on 2027.  Morgan Stanley recommends investors take on risk and select high-quality firms.  Despite the recent significant falls on world stock markets, stocks have become more attractive as AI expenditure is expected to continue to rise.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -77,25 +49,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight - CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-22",
-      "resumo": "The report also cited \"deficiencies in executive oversight\" for the chipmaker which recently reinstated scandal-plagued Jensen Huang to the CEO post. \n\nNvidia did not immediately respond to CNBC's request for comment. \n\nNvidia shares, which were already lower before the credit change, closed down 4.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says - Bloomberg.com",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-22",
-      "resumo": "The sheer volume of AI agents operating within Anthropic makes it impossible for humans alone to keep an eye on all the activity, according to METR, a nonprofit research institute that received access to the company’s internal systems as part of a months-long partnership.  Moreover, AI agents that are intended to help Anthropic staffers supervise newer models “sometimes intentionally” give incorrect responses, METR said in a report Tuesday.  [.",
+      "titulo": "Global X Data Center & Digital Infrastructure ETF, DTCR:NMQ:USD summary - FT.com",
+      "url": "https://markets.ft.com/data/etfs/tearsheet/summary?s=DTCR%3ANMQ%3AUSD",
+      "fonte": "markets.ft.com",
+      "data": "2026-12-18",
+      "resumo": "# Profile and investment\nFund typeOpen Ended Investment Company\n\nInvestment style (stocks)Market Cap: Mid\n\nInvestment Style: Blend\n\nMorningstar categoryReal Estate\n\nLaunch date27 Oct 2020\n\nDomicileUnited States\n\nSymbolDTCR\n\nManager & start date\n\nNam To\n\n27 Oct 2020\n\nWayne Xie\n\n27 Oct 2020\n\nPricing frequencyDaily\n\nTotal net assets\n\n1. 57bn USD  \nAs of Nov 30 2026\n\nShare class size\n\n1. 57bn USD  \nAs of Nov 30 2026\n\nNet expense ratio0.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -105,25 +63,39 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Tech, Media & Telecom Roundup: Market Talk - WSJ",
-      "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d",
+      "titulo": "3 Data Center REITs to Watch for AI Demand and Funding Risks in 2027",
+      "url": "https://finance.yahoo.com/real-estate/articles/3-data-center-reits-watch-171200511.html?fr=sycsrp_catchall",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-18",
+      "resumo": "# 3 Data Center REITs to Watch for AI Demand and Funding Risks in 2027\nU. S.  data center REITs are entering 2027 on a positive footing, supported by accelerating AI adoption and cloud computing demand amid limited availability of power-ready facilities.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "3 AI Infrastructure Stocks With Data Center Demand in Focus",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-data-150829418.html?fr=sycsrp_catchall",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-20",
+      "resumo": "AI chip export headlines are colliding with real world data center demand, and that mix is pulling data center and cloud infrastructure REITs into the spotlight.  Policy noise around China, Nvidia.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "S&P 500, Nasdaq Slide After House Passes Tighter Chip Export Restrictions - WSJ",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384",
       "fonte": "wsj.com",
       "data": "2026-12-22",
-      "resumo": "1314 ET – S&P Global lowers Nvidia’s long-term issuer credit rating to AA- from AA, with a negative outlook citing elevated management and governance risk.  Nvidia’s recent disclosures of material weaknesses in internal controls point to broader oversight problems, S&P says.  The disclosures highlighted senior management’s failure to establish an appropriate tone at the top and ensure escalation of internal reports, S&P says.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia's Huang signals shift from selling AI chips to renting them out (NVDA) - Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4685814-nvidias-huang-signals-shift-from-selling-ai-chips-to-renting-them-out",
-      "fonte": "seekingalpha.com",
-      "data": "2026-12-22",
-      "resumo": "Entering text into the input field will update the search result below\n\nHome page Seeking Alpha - Power to Investors\n\nSearch for Symbols, analysts, keywords\n\n# Nvidia's Huang signals shift from selling AI chips to renting them out\n\nNVIDIA Corporation (NVDA) StockBy: Pratyush Thakur, SA News Editor20 Comments\n\nNvidia (NVDA) CEO Jensen Huang said the company is considering a shift from selling its AI chips to renting them to customers. \n\n\"Rather than selling the product, we're essentially going to be renting the product,\" said Huang on the No\n\n## Recommended For You.",
+      "resumo": "U. S.  stocks fell as the return of artificial-intelligence and Strait of Hormuz jitters moderated recent gains.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -133,11 +105,39 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’ - Bloomberg.com",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
-      "fonte": "bloomberg.com",
+      "titulo": "S&P 500 Data Center REITs (Sub-Industry) Index, 60108050:IOM Summary - FT.com",
+      "url": "https://markets.ft.com/data/indices/tearsheet/summary?s=60108050%3AIOM",
+      "fonte": "markets.ft.com",
+      "data": "2026-12-23",
+      "resumo": "# S&P 500 Data Center REITs (Sub-Industry) Index\nTake Action\nRegister\n\n#### ApplyCancelActions\n\n## Your alertsDone\n\n#### ApplyCancelComparisons\n\n## Suggested Comparisons\n\n## Equity indices news\n\n## Explore our tools\n\nLSEG.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Bovespa Brazil 50 Index Today (IBX50) - Investing.com",
+      "url": "https://www.investing.com/indices/brazil-index-50",
+      "fonte": "investing.com",
       "data": "2026-12-22",
-      "resumo": "# Nvidia’s Credit Rating Cut by S&P on Management ‘Failure’\n\n## Takeaways by Bloomberg AI\n\nS&P Global Ratings cut Nvidia Corp. ’s credit rating by one notch on Tuesday, the latest fallout from a series of scandals tied to Chief Executive Officer Jensen Huang’s infidelity and the company’s alleged failure to prevent chip smuggling. \n\nThe bond grader cut the company’s rating to AA-, the fourth highest level, and said there may be another downgrade within the next two years.",
+      "resumo": "To evaluate the potential across the various ETF options, users can sign up to InvestingPro, where they can assess ETF prices and other essential metrics. \n\nB3\n\nCurrency in BRL\n\n28,095. 70\n\n-231.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Brazil shares lower at close of trade; Bovespa down 0.86% By Investing.com",
+      "url": "https://uk.investing.com/news/stock-market-news/brazil-shares-lower-at-close-of-trade-bovespa-down-086-5049592",
+      "fonte": "uk.investing.com",
+      "data": "2026-12-22",
+      "resumo": "Investing. com – Brazil equities were lower at the close on Tuesday, as losses in the Public Utilities, Electric Power and Consumption sectors propelled shares lower. \n\nAt the close in Sao Paulo, the Bovespa declined 0.",
       "sentimento": "neutral",
       "tags": [
         "AI",
