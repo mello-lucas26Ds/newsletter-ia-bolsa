@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "versao": "1.0",
+    "data": "2026-12-24",
+    "total_noticias": 10,
+    "gerado_em": "2026-12-24T09:48:21.189771"
+  },
+  "noticias": [
+    {
+      "titulo": "Stock Market Today: Tech Stocks Look Poised to Extend Rally — Live Updates",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main&eafs_enabled=false",
+      "fonte": "wsj.com",
+      "data": "2026-12-21",
+      "resumo": "Dec.  21, 2026 at 8:30am ET\n\n# Stock Market Today: Tech Stocks Look Poised to Extend Rally\n\n## AI-related stocks rebound, but concerns about future of the technology remain in the foreground\n\nU. S.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Tech Shares Drive Broad Stock Rally - Minute Briefing - WSJ Podcasts",
+      "url": "https://www.wsj.com/podcasts/minute-briefing/tech-shares-drive-broad-stock-rally/77ad8814-c5bd-4d14-b837-e79a0824b965",
+      "fonte": "wsj.com",
+      "data": "2026-12-18",
+      "resumo": "Nasdaq gains 2%.  Plus: Anthropic stock hits an all-time high ahead of joining the Nasdaq 100.  And Beyond Meat ousts CEO Ethan Brown.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-capex-half-p-earnings-155208851.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-19",
+      "resumo": "# AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman.  Any Capex Cut Hits the Whole Index\n## Key Takeaways\n- Goldman Sachs' Ben Snider said AI capital spending accounts for about half of S&P 500 earnings growth in 2026, with Nvidia alone driving about a quarter of it. \n- That money comes from Microsoft, Meta, Alphabet and Amazon, and it lands as revenue at suppliers like Nvidia.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Exclusive | Global Mergers and Acquisitions Rose 9% to $5.61 Trillion in 2026 - WSJ",
+      "url": "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce?eafs_enabled=false",
+      "fonte": "wsj.com",
+      "data": "2026-12-17",
+      "resumo": "Global dealmaking surged to $5. 61 trillion in 2026—its second-highest level on record—as a wave of artificial intelligence and technology megadeals helped offset a decline in the number of transactions. \n\nThe dollar value of mergers and acquisitions rose 9% from 2025, according to data from financial news provider Mergermarket, second only to the $6 trillion hit in the post-pandemic deal glut of 2021.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI Artificial Intelligence Ventures (AIVC) Earnings Date & Report - Investing.com",
+      "url": "https://www.investing.com/equities/essex-angel-capital-inc-earnings",
+      "fonte": "investing.com",
+      "data": "2026-12-18",
+      "resumo": "5Y 4. 818 +0. 013 +0.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "US Stocks (SPX, NDX) Surge as AI Optimism Returns; Nvidia (NVDA) Shares Soar - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum?srnd=phx-india",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-17",
+      "resumo": "# Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar\n## Takeaways by Bloomberg AI\nUS stocks roared higher on Thursday as a rebound in technology shares gained momentum, with a series of artificial intelligence-related developments helping restore investor confidence. \n\nThe S&P 500 Index advanced 3. 2%, its biggest gain since late November.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Potentially AI (AGIP) Earnings Date & Report - Investing.com",
+      "url": "https://www.investing.com/equities/potentially-ai-earnings",
+      "fonte": "investing.com",
+      "data": "2026-12-17",
+      "resumo": "peer valuation multiples, and dividend discount models.  Unlock Value Day's Range 3. 15 3.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Tech rally lifts stock markets after AI turbulence",
+      "url": "https://sg.finance.yahoo.com/news/tech-firms-resume-gains-fresh-024656678.html",
+      "fonte": "sg.finance.yahoo.com",
+      "data": "2026-12-17",
+      "resumo": "# Tech rally lifts stock markets after AI turbulence\nTech stocks rallied on Thursday as industry giants unveiled a series of moves to boost investments in the sector despite long-running worries about profitability and rising interest rates. \n\nWall Street's tech-heavy Nasdaq Composite index rose over three percent in morning trading, with the broad S&P 500 climbing more than two percent. \n\n\"Oversold tech stocks have gone bananas this afternoon, rallying hard as investors go shopping in the beaten-down sector and shorts get chased out,\" said Chris Beauchamp, chief market analyst at online trading and investing platform IG.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "DigiCo Infrastructure REIT Unt Share Price | DGT Stock - Investing.com UK",
+      "url": "https://uk.investing.com/equities/digico-infrastructure-reit",
+      "fonte": "uk.investing.com",
+      "data": "2026-12-18",
+      "resumo": "- DigiCo posted FY 2026 EBITDA of AUD 127M, beating AUD 125M guidance; revenue hit AUD 239M.  Shares fell 2. 5% to $2.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Digital Realty Trust, Inc., DLR:NYQ profile - FT.com",
+      "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=DLR%3ANYQ",
+      "fonte": "markets.ft.com",
+      "data": "2026-12-22",
+      "resumo": "Profile data is unavailable for this security. \n\n## About the company\n\nDigital Realty Trust, Inc.  is a real estate investment trust.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    }
+  ]
+}

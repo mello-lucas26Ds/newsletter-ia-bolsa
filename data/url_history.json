@@ -1,64 +1,4 @@
 {
-  "https://finance.yahoo.com/markets/stocks/articles/tsmc-just-11-november-sales-130747823.html": {
-    "hash": "2df2bbf4935b652f8adc932abdcd9103",
-    "visto_em": "2026-12-16"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/3-best-artificial-intelligence-ai-215201436.html": {
-    "hash": "ebfd10459a68b53f6bf78d6b4b6b35d5",
-    "visto_em": "2026-12-16"
-  },
-  "https://uk.finance.yahoo.com/news/tsmc-stocks-fall-1-21-185734818.html": {
-    "hash": "850e08053e603178f7d42c85492894b1",
-    "visto_em": "2026-12-16"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/ingram-micro-expands-partnership-google-140000370.html": {
-    "hash": "899e7f570f58d94294bc8dc5b889e091",
-    "visto_em": "2026-12-16"
-  },
-  "https://seekingalpha.com/article/4977761-2027-tech-sector-outlook-this-is-the-time-to-buy-ai": {
-    "hash": "0477ccef77c7cb762644f11310044470",
-    "visto_em": "2026-12-16"
-  },
-  "https://www.ft.com/content/847bf540-6066-4970-a1ce-6e5ccb2ce775?syn-25a6b1a6=1": {
-    "hash": "d13f02f04e54a867ba51b198d9cdc047",
-    "visto_em": "2026-12-16"
-  },
-  "https://seekingalpha.com/news/4682531-new-york-times-expands-google-partnership-to-include-ai-content-deal": {
-    "hash": "9f43b8cdd1b20b0fb8c0b1afe6839fb1",
-    "visto_em": "2026-12-16"
-  },
-  "https://br.investing.com/indices/bovespa-historical-data": {
-    "hash": "afb9a7631f6977083d0ae6e477279132",
-    "visto_em": "2026-12-16"
-  },
-  "https://valor.globo.com/financas/noticia/2026/12/11/ibovespa-avanca-com-alivio-no-petroleo-e-nos-juros-futuros-petrobras-cai-mais-de-2percent.ghtml": {
-    "hash": "43b06af8e2fc8ed97fa4fc399677a5db",
-    "visto_em": "2026-12-16"
-  },
-  "https://www.moneytimes.com.br/cotacao/ibov": {
-    "hash": "b6942d23024d8421777346ca520a498e",
-    "visto_em": "2026-12-16"
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year": {
-    "hash": "fe9ab37a3fa1a12c7a22c6decf629a5e",
-    "visto_em": "2026-12-16"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/private-equity-exit-pressure-ai-160000689.html": {
-    "hash": "ddc78059d155ddce902136c96d607329",
-    "visto_em": "2026-12-16"
-  },
-  "https://au.finance.yahoo.com/news/tsmc-stocks-fall-1-21-185734818.html": {
-    "hash": "1a4a4a4a114ae93503d0239b3edd22f4",
-    "visto_em": "2026-12-16"
-  },
-  "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8": {
-    "hash": "992524032e47c028fb1d7581e0d33952",
-    "visto_em": "2026-12-16"
-  },
-  "https://seekingalpha.com/article/4978096-the-ai-selloff-has-gone-too-far-3-top-stocks-to-buy": {
-    "hash": "e623355fb957083488ccb703c0c15041",
-    "visto_em": "2026-12-16"
-  },
   "https://markets.ft.com/data/equities/tearsheet/profile?s=NVDA%3ANSQ": {
     "hash": "320aa4fadf85a9026daf8ef6bc034c65",
     "visto_em": "2026-12-17"
@@ -494,5 +434,45 @@
   "https://uk.investing.com/news/stock-market-news/brazil-shares-lower-at-close-of-trade-bovespa-down-086-5049592": {
     "hash": "1e07cad643b5d2a9153e09ee22138686",
     "visto_em": "2026-12-23"
+  },
+  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main&eafs_enabled=false": {
+    "hash": "ccba9382b0b5dd380d6a93b4acae9ebb",
+    "visto_em": "2026-12-24"
+  },
+  "https://www.wsj.com/podcasts/minute-briefing/tech-shares-drive-broad-stock-rally/77ad8814-c5bd-4d14-b837-e79a0824b965": {
+    "hash": "d08d3dced1f86b09001f04d0ef688588",
+    "visto_em": "2026-12-24"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/ai-capex-half-p-earnings-155208851.html": {
+    "hash": "d48de59dd9d0076754ae559c0459740f",
+    "visto_em": "2026-12-24"
+  },
+  "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce?eafs_enabled=false": {
+    "hash": "a29beaf3601a145c9f3d7498806376b3",
+    "visto_em": "2026-12-24"
+  },
+  "https://www.investing.com/equities/essex-angel-capital-inc-earnings": {
+    "hash": "c68cf6fb72d756c0d995208cfffe976c",
+    "visto_em": "2026-12-24"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum?srnd=phx-india": {
+    "hash": "b9c4400d1e17aa61d4ed38c7efac015b",
+    "visto_em": "2026-12-24"
+  },
+  "https://www.investing.com/equities/potentially-ai-earnings": {
+    "hash": "8849d87e7c896522e22ed372f76e6e0a",
+    "visto_em": "2026-12-24"
+  },
+  "https://sg.finance.yahoo.com/news/tech-firms-resume-gains-fresh-024656678.html": {
+    "hash": "9dce70d73aa7d00b67dc17995d72bc9a",
+    "visto_em": "2026-12-24"
+  },
+  "https://uk.investing.com/equities/digico-infrastructure-reit": {
+    "hash": "98249ca6ff1dab890f4707b94387f7b5",
+    "visto_em": "2026-12-24"
+  },
+  "https://markets.ft.com/data/equities/tearsheet/profile?s=DLR%3ANYQ": {
+    "hash": "0e40cb69f94a59b42995eec51c8eeccd",
+    "visto_em": "2026-12-24"
   }
 }
