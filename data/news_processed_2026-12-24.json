@@ -2,44 +2,16 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-24",
-    "total_noticias": 10,
-    "gerado_em": "2026-12-24T09:48:21.189771"
+    "total_noticias": 8,
+    "gerado_em": "2026-12-24T17:03:12.435280"
   },
   "noticias": [
     {
-      "titulo": "Stock Market Today: Tech Stocks Look Poised to Extend Rally — Live Updates",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main&eafs_enabled=false",
-      "fonte": "wsj.com",
-      "data": "2026-12-21",
-      "resumo": "Dec.  21, 2026 at 8:30am ET\n\n# Stock Market Today: Tech Stocks Look Poised to Extend Rally\n\n## AI-related stocks rebound, but concerns about future of the technology remain in the foreground\n\nU. S.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Tech Shares Drive Broad Stock Rally - Minute Briefing - WSJ Podcasts",
-      "url": "https://www.wsj.com/podcasts/minute-briefing/tech-shares-drive-broad-stock-rally/77ad8814-c5bd-4d14-b837-e79a0824b965",
-      "fonte": "wsj.com",
-      "data": "2026-12-18",
-      "resumo": "Nasdaq gains 2%.  Plus: Anthropic stock hits an all-time high ahead of joining the Nasdaq 100.  And Beyond Meat ousts CEO Ethan Brown.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-capex-half-p-earnings-155208851.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-19",
-      "resumo": "# AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman.  Any Capex Cut Hits the Whole Index\n## Key Takeaways\n- Goldman Sachs' Ben Snider said AI capital spending accounts for about half of S&P 500 earnings growth in 2026, with Nvidia alone driving about a quarter of it. \n- That money comes from Microsoft, Meta, Alphabet and Amazon, and it lands as revenue at suppliers like Nvidia.",
+      "titulo": "DTCR39 Stock Price | Global X Data Center & Digital Infrastructure BDR ETF - Investing.com",
+      "url": "https://www.investing.com/etfs/global-x-data-center-digital",
+      "fonte": "investing.com",
+      "data": "2026-12-22",
+      "resumo": "Day's Range\n\n69. 95\n\n71. 26\n\n52 wk Range\n\n54.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -49,12 +21,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Exclusive | Global Mergers and Acquisitions Rose 9% to $5.61 Trillion in 2026 - WSJ",
-      "url": "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce?eafs_enabled=false",
-      "fonte": "wsj.com",
-      "data": "2026-12-17",
-      "resumo": "Global dealmaking surged to $5. 61 trillion in 2026—its second-highest level on record—as a wave of artificial intelligence and technology megadeals helped offset a decline in the number of transactions. \n\nThe dollar value of mergers and acquisitions rose 9% from 2025, according to data from financial news provider Mergermarket, second only to the $6 trillion hit in the post-pandemic deal glut of 2021.",
-      "sentimento": "bullish",
+      "titulo": "Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity",
+      "url": "https://ca.finance.yahoo.com/news/cohere-completes-merger-germanys-aleph-205612624.html",
+      "fonte": "ca.finance.yahoo.com",
+      "data": "2026-12-23",
+      "resumo": "# Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity\nCanadian artificial intelligence company Cohere says it has completed its merger with Germany's Aleph Alpha after receiving the required regulatory approvals. \n\nThe deal was announced in April, as part of an effort to create what the companies called an independent alternative to global tech giants. \n\nCohere says in a news release the new entity will use the Cohere name while being \"anchored in Canada and Germany.",
+      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"
@@ -63,11 +35,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "AI Artificial Intelligence Ventures (AIVC) Earnings Date & Report - Investing.com",
-      "url": "https://www.investing.com/equities/essex-angel-capital-inc-earnings",
+      "titulo": "AI Infra Acquisition (AIIA) Earnings Date & Report - Investing.com",
+      "url": "https://www.investing.com/equities/ai-infra-acquisition-earnings",
       "fonte": "investing.com",
-      "data": "2026-12-18",
-      "resumo": "5Y 4. 818 +0. 013 +0.",
+      "data": "2026-12-17",
+      "resumo": "5Y 4. 811 +0. 006 +0.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -77,12 +49,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "US Stocks (SPX, NDX) Surge as AI Optimism Returns; Nvidia (NVDA) Shares Soar - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum?srnd=phx-india",
+      "titulo": "Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scrutiny - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-touts-13-billion-hugging-face-deal-amid-huang-scrutiny?srnd=phx-finance-corporate-finance",
       "fonte": "bloomberg.com",
       "data": "2026-12-17",
-      "resumo": "# Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar\n## Takeaways by Bloomberg AI\nUS stocks roared higher on Thursday as a rebound in technology shares gained momentum, with a series of artificial intelligence-related developments helping restore investor confidence. \n\nThe S&P 500 Index advanced 3. 2%, its biggest gain since late November.",
-      "sentimento": "bullish",
+      "resumo": "EXCLUSIVE\n\n# Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scrutiny\n\nThe planned buyout was announced in September. \n\nPhotographer: Gabby Jones/Bloomberg\n\nNvidia Corp. is seeking to win over skeptics of its nearly $13 billion takeover of Hugging Face, pledging to preserve the AI platform’s neutrality while the chipmaker grapples with mounting scrutiny over its wider business dealings.",
+      "sentimento": "neutral",
       "tags": [
         "AI",
         "Market"
@@ -91,11 +63,25 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Potentially AI (AGIP) Earnings Date & Report - Investing.com",
-      "url": "https://www.investing.com/equities/potentially-ai-earnings",
+      "titulo": "EQIX: Equinix Inc Stock Price Quote - NASDAQ GS - Bloomberg",
+      "url": "https://www.bloomberg.com/quote/EQIX:US",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-19",
+      "resumo": "# Key Statistics\n### Overview\n\nEquinix, Inc.  operates as a real estate investment trust.  The Company invests in interconnected data centers.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Taiwan Semiconductor ADR (TSM) Earnings Date & Report - Investing.com",
+      "url": "https://www.investing.com/equities/taiwan-semicond.manufacturing-co-earnings",
       "fonte": "investing.com",
       "data": "2026-12-17",
-      "resumo": "peer valuation multiples, and dividend discount models.  Unlock Value Day's Range 3. 15 3.",
+      "resumo": "355. 08\n\n+21. 68(+6.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -105,25 +91,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Tech rally lifts stock markets after AI turbulence",
-      "url": "https://sg.finance.yahoo.com/news/tech-firms-resume-gains-fresh-024656678.html",
-      "fonte": "sg.finance.yahoo.com",
-      "data": "2026-12-17",
-      "resumo": "# Tech rally lifts stock markets after AI turbulence\nTech stocks rallied on Thursday as industry giants unveiled a series of moves to boost investments in the sector despite long-running worries about profitability and rising interest rates. \n\nWall Street's tech-heavy Nasdaq Composite index rose over three percent in morning trading, with the broad S&P 500 climbing more than two percent. \n\n\"Oversold tech stocks have gone bananas this afternoon, rallying hard as investors go shopping in the beaten-down sector and shorts get chased out,\" said Chris Beauchamp, chief market analyst at online trading and investing platform IG.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "DigiCo Infrastructure REIT Unt Share Price | DGT Stock - Investing.com UK",
-      "url": "https://uk.investing.com/equities/digico-infrastructure-reit",
-      "fonte": "uk.investing.com",
+      "titulo": "US retail investors’ exposure to AI stocks grows to more than a third",
+      "url": "https://ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+      "fonte": "ft.com",
       "data": "2026-12-18",
-      "resumo": "- DigiCo posted FY 2026 EBITDA of AUD 127M, beating AUD 125M guidance; revenue hit AUD 239M.  Shares fell 2. 5% to $2.",
+      "resumo": "# US retail investors’ exposure to AI stocks grows to more than a third\nSimply sign up to the US equities myFT Digest -- delivered directly to your inbox. \n\nUS retail investors now hold more than a third of their investment portfolios in AI stocks, in the latest sign of how exposed American consumers have become to the fortunes of the booming sector. \n\nResearch from the JPMorganChase Institute this month shows that AI-related equities made up 34 per cent of the average retail investor’s portfolio, rising to more than two-fifths when excluding their fixed income holdings.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -133,12 +105,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Digital Realty Trust, Inc., DLR:NYQ profile - FT.com",
-      "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=DLR%3ANYQ",
-      "fonte": "markets.ft.com",
-      "data": "2026-12-22",
-      "resumo": "Profile data is unavailable for this security. \n\n## About the company\n\nDigital Realty Trust, Inc.  is a real estate investment trust.",
-      "sentimento": "neutral",
+      "titulo": "Taiwan Semiconductor ADR Quarterly Results & Earnings | TSM - Investing.com IN",
+      "url": "https://in.investing.com/equities/taiwan-semicond.manufacturing-co-earnings",
+      "fonte": "in.investing.com",
+      "data": "2026-12-18",
+      "resumo": "352. 21\n\n-4. 86(-1.",
+      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"

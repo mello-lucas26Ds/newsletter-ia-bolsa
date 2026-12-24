@@ -2,10 +2,122 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-24",
-    "total_noticias": 94,
-    "gerado_em": "2026-12-24T09:48:21.191138"
+    "total_noticias": 102,
+    "gerado_em": "2026-12-24T17:03:12.436638"
   },
   "noticias": [
+    {
+      "titulo": "DTCR39 Stock Price | Global X Data Center & Digital Infrastructure BDR ETF - Investing.com",
+      "url": "https://www.investing.com/etfs/global-x-data-center-digital",
+      "fonte": "investing.com",
+      "data": "2026-12-22",
+      "resumo": "Day's Range\n\n69. 95\n\n71. 26\n\n52 wk Range\n\n54.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity",
+      "url": "https://ca.finance.yahoo.com/news/cohere-completes-merger-germanys-aleph-205612624.html",
+      "fonte": "ca.finance.yahoo.com",
+      "data": "2026-12-23",
+      "resumo": "# Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity\nCanadian artificial intelligence company Cohere says it has completed its merger with Germany's Aleph Alpha after receiving the required regulatory approvals. \n\nThe deal was announced in April, as part of an effort to create what the companies called an independent alternative to global tech giants. \n\nCohere says in a news release the new entity will use the Cohere name while being \"anchored in Canada and Germany.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI Infra Acquisition (AIIA) Earnings Date & Report - Investing.com",
+      "url": "https://www.investing.com/equities/ai-infra-acquisition-earnings",
+      "fonte": "investing.com",
+      "data": "2026-12-17",
+      "resumo": "5Y 4. 811 +0. 006 +0.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scrutiny - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-touts-13-billion-hugging-face-deal-amid-huang-scrutiny?srnd=phx-finance-corporate-finance",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-17",
+      "resumo": "EXCLUSIVE\n\n# Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scrutiny\n\nThe planned buyout was announced in September. \n\nPhotographer: Gabby Jones/Bloomberg\n\nNvidia Corp. is seeking to win over skeptics of its nearly $13 billion takeover of Hugging Face, pledging to preserve the AI platform’s neutrality while the chipmaker grapples with mounting scrutiny over its wider business dealings.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "EQIX: Equinix Inc Stock Price Quote - NASDAQ GS - Bloomberg",
+      "url": "https://www.bloomberg.com/quote/EQIX:US",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-19",
+      "resumo": "# Key Statistics\n### Overview\n\nEquinix, Inc.  operates as a real estate investment trust.  The Company invests in interconnected data centers.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Taiwan Semiconductor ADR (TSM) Earnings Date & Report - Investing.com",
+      "url": "https://www.investing.com/equities/taiwan-semicond.manufacturing-co-earnings",
+      "fonte": "investing.com",
+      "data": "2026-12-17",
+      "resumo": "355. 08\n\n+21. 68(+6.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "US retail investors’ exposure to AI stocks grows to more than a third",
+      "url": "https://ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+      "fonte": "ft.com",
+      "data": "2026-12-18",
+      "resumo": "# US retail investors’ exposure to AI stocks grows to more than a third\nSimply sign up to the US equities myFT Digest -- delivered directly to your inbox. \n\nUS retail investors now hold more than a third of their investment portfolios in AI stocks, in the latest sign of how exposed American consumers have become to the fortunes of the booming sector. \n\nResearch from the JPMorganChase Institute this month shows that AI-related equities made up 34 per cent of the average retail investor’s portfolio, rising to more than two-fifths when excluding their fixed income holdings.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Taiwan Semiconductor ADR Quarterly Results & Earnings | TSM - Investing.com IN",
+      "url": "https://in.investing.com/equities/taiwan-semicond.manufacturing-co-earnings",
+      "fonte": "in.investing.com",
+      "data": "2026-12-18",
+      "resumo": "352. 21\n\n-4. 86(-1.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Stock Market Today: Tech Stocks Look Poised to Extend Rally — Live Updates",
       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main&eafs_enabled=false",

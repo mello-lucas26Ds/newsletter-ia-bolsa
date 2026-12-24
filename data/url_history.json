@@ -474,5 +474,37 @@
   "https://markets.ft.com/data/equities/tearsheet/profile?s=DLR%3ANYQ": {
     "hash": "0e40cb69f94a59b42995eec51c8eeccd",
     "visto_em": "2026-12-24"
+  },
+  "https://www.investing.com/etfs/global-x-data-center-digital": {
+    "hash": "42db79c14737c62647a590190eecb504",
+    "visto_em": "2026-12-24"
+  },
+  "https://ca.finance.yahoo.com/news/cohere-completes-merger-germanys-aleph-205612624.html": {
+    "hash": "5b7a3590430b595901cd4e2a0442bb2f",
+    "visto_em": "2026-12-24"
+  },
+  "https://www.investing.com/equities/ai-infra-acquisition-earnings": {
+    "hash": "3d5863c4a62008e91ef19820d4dcff91",
+    "visto_em": "2026-12-24"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-touts-13-billion-hugging-face-deal-amid-huang-scrutiny?srnd=phx-finance-corporate-finance": {
+    "hash": "2a20185f406724bde5050a3d04aa104a",
+    "visto_em": "2026-12-24"
+  },
+  "https://www.bloomberg.com/quote/EQIX:US": {
+    "hash": "304a1ca559f4224d112c355ff27defff",
+    "visto_em": "2026-12-24"
+  },
+  "https://www.investing.com/equities/taiwan-semicond.manufacturing-co-earnings": {
+    "hash": "339f9101688b75e41c0a2dcbbc9943e0",
+    "visto_em": "2026-12-24"
+  },
+  "https://ft.com/content/c089cba1-d02f-4198-b13a-80534995808b": {
+    "hash": "4071cd21efcc6a955ee6c798c223abc4",
+    "visto_em": "2026-12-24"
+  },
+  "https://in.investing.com/equities/taiwan-semicond.manufacturing-co-earnings": {
+    "hash": "a8b7a2981bc5ce08e7a17b3d90f9c851",
+    "visto_em": "2026-12-24"
   }
 }
