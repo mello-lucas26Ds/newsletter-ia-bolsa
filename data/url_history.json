@@ -1,84 +1,4 @@
 {
-  "https://markets.ft.com/data/equities/tearsheet/profile?s=NVDA%3ANSQ": {
-    "hash": "320aa4fadf85a9026daf8ef6bc034c65",
-    "visto_em": "2026-12-17"
-  },
-  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026": {
-    "hash": "5341f56a4a8e248c5270848fc98cb6fa",
-    "visto_em": "2026-12-17"
-  },
-  "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html": {
-    "hash": "b7d6d2019dfa34317bf2fc7b005e15de",
-    "visto_em": "2026-12-17"
-  },
-  "https://www.wsj.com/finance/investing/more-americans-are-raiding-401-k-piggy-banks-95061655": {
-    "hash": "d02ed763499b904eee300cb1aabec3fb",
-    "visto_em": "2026-12-17"
-  },
-  "https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html": {
-    "hash": "bb0f9ee5af5e479511c9861293525b17",
-    "visto_em": "2026-12-17"
-  },
-  "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1": {
-    "hash": "c5bfc71dc9cb703a522f6b713aa1af76",
-    "visto_em": "2026-12-17"
-  },
-  "https://seekingalpha.com/symbol/AMD/earnings": {
-    "hash": "10c4d6947983c44ab6cc97d43b4760ad",
-    "visto_em": "2026-12-17"
-  },
-  "https://ca.finance.yahoo.com/quote/TSM": {
-    "hash": "33fa53a391538080b535124b2d356c9c",
-    "visto_em": "2026-12-17"
-  },
-  "https://valor.globo.com/financas/noticia/2026/12/14/ibovespa-perde-os-164-mil-pontos-com-tombo-da-vale-em-dia-de-aversao-a-risco-em-ny.ghtml": {
-    "hash": "650a0da04e8afa7496a8c6bcd3607777",
-    "visto_em": "2026-12-17"
-  },
-  "https://www.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-5088818": {
-    "hash": "e34038094425376ace90aa8adf7aa81b",
-    "visto_em": "2026-12-17"
-  },
-  "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2": {
-    "hash": "2a441e9b98445234154ee6180610a271",
-    "visto_em": "2026-12-17"
-  },
-  "https://finance.yahoo.com/real-estate/articles/digital-realty-vs-equinix-600-080244063.html": {
-    "hash": "57c52b143f670178c33cd75d9fa2717e",
-    "visto_em": "2026-12-17"
-  },
-  "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html": {
-    "hash": "847e7c327762763d0ac784c0aa54b08e",
-    "visto_em": "2026-12-17"
-  },
-  "https://sg.finance.yahoo.com/quote/NVDA": {
-    "hash": "abbae61ff977d31de46075ea29f72f68",
-    "visto_em": "2026-12-17"
-  },
-  "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce": {
-    "hash": "b762683032998aea6349f99e6acd1f10",
-    "visto_em": "2026-12-17"
-  },
-  "https://uk.finance.yahoo.com/news/xoople-multiverse-computing-announce-strategic-074600890.html": {
-    "hash": "f2df1ae3a6e99c37b26895468db3603b",
-    "visto_em": "2026-12-17"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-1-21-185734818.html": {
-    "hash": "3c162fa02fe7c4d7523a544d04cdc6c2",
-    "visto_em": "2026-12-17"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/renewed-ai-optimism-boosts-stocks-093940207.html": {
-    "hash": "b8fab7eb681b3620c665cc2cb561bdcc",
-    "visto_em": "2026-12-17"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/us-stock-futures-advance-ai-100912506.html": {
-    "hash": "5b039f71c062c178c334283adf341e5e",
-    "visto_em": "2026-12-17"
-  },
-  "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html": {
-    "hash": "12e3a02e2c57392c892e601eb6e4285d",
-    "visto_em": "2026-12-17"
-  },
   "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html": {
     "hash": "da7dad9c9487743ad005e8d6d0026290",
     "visto_em": "2026-12-18"
@@ -506,5 +426,41 @@
   "https://in.investing.com/equities/taiwan-semicond.manufacturing-co-earnings": {
     "hash": "a8b7a2981bc5ce08e7a17b3d90f9c851",
     "visto_em": "2026-12-24"
+  },
+  "https://m.economictimes.com/markets/us-stocks/wall-street-guide/global-ma-boom-set-to-extend-into-2027-as-ai-drives-dealmaking/articleshow/136945694.cms": {
+    "hash": "38c0b097a918516af2323edc11a2e4f4",
+    "visto_em": "2026-12-25"
+  },
+  "https://finance.yahoo.com/real-estate/articles/blackstone-digital-infrastructure-trust-completes-120000802.html": {
+    "hash": "a7426450919a1a18fd07277e5ab8ed4c",
+    "visto_em": "2026-12-25"
+  },
+  "https://www.benzinga.com/markets/equities/26/12/64326143/anthropic-stock-surges-ahead-of-nasdaq-100-inclusion-but-history-urges-caution": {
+    "hash": "692cae911790602251c0fa60e17c4d10",
+    "visto_em": "2026-12-25"
+  },
+  "https://sg.finance.yahoo.com/news/asian-stock-markets-head-weekend-024227165.html": {
+    "hash": "4dc1d8ad887e36401882c800c5d4e3e7",
+    "visto_em": "2026-12-25"
+  },
+  "https://www.wsj.com/market-data/stock/ai/financials": {
+    "hash": "f6612e5f0eadaf40a9ff3872bd6490b0",
+    "visto_em": "2026-12-25"
+  },
+  "https://www.investing.com/equities/china-southern-wanguo-data-center": {
+    "hash": "63a1ea7a166b5c98873f7286ec44b0aa",
+    "visto_em": "2026-12-25"
+  },
+  "https://www.investing.com/indices/us-spx-500-news/422": {
+    "hash": "274572fcc7dcc901d6b11f2c5f8b4abe",
+    "visto_em": "2026-12-25"
+  },
+  "https://seekingalpha.com/market-news/ai-tech-stocks?page=522": {
+    "hash": "818555ee6efc125fd7752b35d9733840",
+    "visto_em": "2026-12-25"
+  },
+  "https://ca.investing.com/equities/taiwan-semicond.manufacturing-co-earnings": {
+    "hash": "c9cd6bc38a9e10d29ebddd56bc485d05",
+    "visto_em": "2026-12-25"
   }
 }
