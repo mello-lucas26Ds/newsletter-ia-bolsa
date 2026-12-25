@@ -462,5 +462,17 @@
   "https://ca.investing.com/equities/taiwan-semicond.manufacturing-co-earnings": {
     "hash": "c9cd6bc38a9e10d29ebddd56bc485d05",
     "visto_em": "2026-12-25"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-cut-puts-ai-100701480.html": {
+    "hash": "1d9f22f7c20099cfd6ecb83581ce3d9d",
+    "visto_em": "2026-12-25"
+  },
+  "https://seekingalpha.com/market-news/ai-tech-stocks": {
+    "hash": "016f2a16d238035f0c7061eb8d6660f8",
+    "visto_em": "2026-12-25"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/nextech3d-ai-completes-acquisition-arway-184500546.html?guccounter=1": {
+    "hash": "9fad10a55354d08b9b08af14ae5222ba",
+    "visto_em": "2026-12-25"
   }
 }

@@ -2,10 +2,52 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-25",
-    "total_noticias": 82,
-    "gerado_em": "2026-12-25T09:51:18.423519"
+    "total_noticias": 85,
+    "gerado_em": "2026-12-25T17:05:05.320878"
   },
   "noticias": [
+    {
+      "titulo": "Nvidia Stock Cut Puts AI Data Center Financing In Focus",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-cut-puts-ai-100701480.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-25",
+      "resumo": "# Nvidia Stock Cut Puts AI Data Center Financing In Focus\nTo go straight to the source and identify which operators line up with your own risk, balance sheet, and business quality filters, analyze the AI Data Center and Neocloud Infrastructure Operators with Strategic Vendor Credit Support screener. \n\n## Blackstone Digital Infrastructure Trust (BXDC)\n\nOverview: Blackstone Digital Infrastructure Trust acquires and owns mission-critical, income-generating data centers leased on long-term contracts to investment-grade hyperscale tenants. \n\nMarket Cap: US$1.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Latest Artificial Intelligence (AI) Tech News | Seeking Alpha",
+      "url": "https://seekingalpha.com/market-news/ai-tech-stocks",
+      "fonte": "seekingalpha.com",
+      "data": "2026-12-19",
+      "resumo": "# Latest AI Tech News\n## News\n### KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog\nPCOR +1. 44%1 Comment KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog\n\n### Energy Transfer pipeline for Oracle-OpenAI New Mexico data center delayed by three months\n\nET +1. 98%20 Comments Energy Transfer pipeline for Oracle-OpenAI New Mexico data center delayed by three months\n\n### Nasdaq jumps ~6% for the week as tech stocks lead rally\n\nPDD +1.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nextech3D.ai completes acquisition of ARway, consolidating AI event technology assets",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nextech3d-ai-completes-acquisition-arway-184500546.html?guccounter=1",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-18",
+      "resumo": "Proactive\n\n# Nextech3D. ai completes acquisition of ARway, consolidating AI event technology assets\n\nNextech3D. AI (CSE:NTAR, OTCQX:NEXCF) has completed its acquisition of ARway Corporation (ARway.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Global M&A boom set to extend into 2027 as AI drives dealmaking - The Economic Times",
       "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/global-ma-boom-set-to-extend-into-2027-as-ai-drives-dealmaking/articleshow/136945694.cms",
