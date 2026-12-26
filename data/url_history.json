@@ -1,52 +1,4 @@
 {
-  "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html": {
-    "hash": "da7dad9c9487743ad005e8d6d0026290",
-    "visto_em": "2026-12-18"
-  },
-  "https://finance.yahoo.com/markets/articles/tech-bounce-lifts-stocks-ahead-110046249.html": {
-    "hash": "5398c06047d42f49576fd14599887488",
-    "visto_em": "2026-12-18"
-  },
-  "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html": {
-    "hash": "e4ec6cb5837bf47f7dc2369925f2ec8c",
-    "visto_em": "2026-12-18"
-  },
-  "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1": {
-    "hash": "20e685543bb08fc1115041bb832a9aa6",
-    "visto_em": "2026-12-18"
-  },
-  "https://uk.finance.yahoo.com/quote/DLR/news": {
-    "hash": "276e2bbf613aac5f4853c4ad45a8e984",
-    "visto_em": "2026-12-18"
-  },
-  "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9": {
-    "hash": "286438ccac7c46c601d72c58efd98e09",
-    "visto_em": "2026-12-18"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/asurion-sierra-announce-preferred-partnership-160000726.html": {
-    "hash": "9b4b0c3eadfd11165c252535615186d0",
-    "visto_em": "2026-12-18"
-  },
-  "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64252287/jpmorgan-technology-stock-picks-2027": {
-    "hash": "cea6f43169dacd2b549cfae992e97221",
-    "visto_em": "2026-12-18"
-  },
-  "https://www.wsj.com/finance/stocks/u-s-stocks-surge-as-ai-optimism-rekindles-4ada0905": {
-    "hash": "8cbf623324fb291262e2c25446f7ed0a",
-    "visto_em": "2026-12-18"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/not-nvidia-not-alphabet-ai-092601187.html": {
-    "hash": "9b5a413e63daf2347fe51da918f9d1b1",
-    "visto_em": "2026-12-18"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/ai-drove-35-megadeal-volume-210249227.html": {
-    "hash": "000f77feca9fd12407677c5139dd280a",
-    "visto_em": "2026-12-18"
-  },
-  "https://www.marketwatch.com/investing/fund/dtcr": {
-    "hash": "4319f774489cc9342d8ec1b4fde76295",
-    "visto_em": "2026-12-18"
-  },
   "https://finance.yahoo.com/real-estate/articles/3-data-center-reits-watch-171200511.html": {
     "hash": "6701c27f6711fdfe227f8e7bc91f4ffb",
     "visto_em": "2026-12-19"
@@ -474,5 +426,41 @@
   "https://finance.yahoo.com/technology/ai/articles/nextech3d-ai-completes-acquisition-arway-184500546.html?guccounter=1": {
     "hash": "9fad10a55354d08b9b08af14ae5222ba",
     "visto_em": "2026-12-25"
+  },
+  "https://finance.yahoo.com/real-estate/articles/zacks-analyst-blog-highlights-equinix-093900544.html": {
+    "hash": "bad2c79aa78bedb92a67a129745ca04a",
+    "visto_em": "2026-12-26"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules?srnd=undefined": {
+    "hash": "bb76027460cc8ca020749de6a6837216",
+    "visto_em": "2026-12-26"
+  },
+  "https://www.investing.com/news/stock-market-news/189-in-3-months-114-in-5-the-stocks-our-ai-sold-for-a-profit-in-2026-5101949": {
+    "hash": "c71c0c0f0bf9fd733011d655b646bb3e",
+    "visto_em": "2026-12-26"
+  },
+  "https://www.benzinga.com/markets/equities/26/12/64327378/dow-jones-and-sp-500-weekly-outlook-will-the-santa-claus-rally-continue": {
+    "hash": "7c39ecfdfcf05d151a08f6510e9dda93",
+    "visto_em": "2026-12-26"
+  },
+  "https://ca.finance.yahoo.com/news/david-rosenberg-earnings-mirage-fooling-154107811.html": {
+    "hash": "8f14b96dc8412c8fd22c68267956cc1c",
+    "visto_em": "2026-12-26"
+  },
+  "https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8": {
+    "hash": "748e6b644bcc1e781bdd212f7a93e4ec",
+    "visto_em": "2026-12-26"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/micro1-acquires-openhands-164500686.html": {
+    "hash": "e939e203a6f1d3c2298a4400118d92af",
+    "visto_em": "2026-12-26"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/cardinal-health-cah-overtook-nvidia-001328775.html": {
+    "hash": "e94200a4b82ef091f761f7fbee55381a",
+    "visto_em": "2026-12-26"
+  },
+  "https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-sliding-today-93CH-5100675": {
+    "hash": "bffd26ba0ed6769c494f733f0e6f7825",
+    "visto_em": "2026-12-26"
   }
 }
