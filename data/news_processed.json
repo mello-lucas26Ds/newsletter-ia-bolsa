@@ -2,10 +2,66 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-27",
-    "total_noticias": 75,
-    "gerado_em": "2026-12-27T09:47:20.795671"
+    "total_noticias": 79,
+    "gerado_em": "2026-12-27T16:48:46.080158"
   },
   "noticias": [
+    {
+      "titulo": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-23",
+      "resumo": "# Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges\nAI chipmaker Nvidia (NVDA) rallied 4%.  Other AI trade names sent the tech sector higher on Wednesday, with Anthropic (ANT) shares rallying 10%. \n\nThe markets close early on Thursday for Christmas Eve and observe a full day off on Christmas Day.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI Inc Earnings Date (4388) - Investing.com Canada",
+      "url": "https://ca.investing.com/equities/ai-inc-earnings",
+      "fonte": "ca.investing.com",
+      "data": "2026-12-25",
+      "resumo": "peer valuation multiples, and dividend discount models.  Unlock Value Day's Range 248. 0 255.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "SpaceX in 2026: From a Record IPO to a Historic Starship Catch, Elon Musk’s SpaceX Had a Year to Remember - Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64440887/spacex-in-2026-from-a-record-ipo-to-a-historic-starship-catch-elon-musks-spacex-had-a-year-to-remember",
+      "fonte": "benzinga.com",
+      "data": "2026-12-25",
+      "resumo": "# SpaceX’s Acquisitions\nIn February, SpaceX acquired Musk-backed artificial intelligence startup xAI in an all-stock deal that made the combined SpaceX-xAI entity worth $1. 25 trillion.  Following the acquisition, SpaceX also acquired xAI’s Grok AI model.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Equinix (EQIX): Is Its Data Center Growth Story Already Reflected in the Stock Price?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/equinix-eqix-data-center-growth-181800721.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-22",
+      "resumo": "# Equinix (EQIX): Is Its Data Center Growth Story Already Reflected in the Stock Price. \nIn its third-quarter 2026 investor letter, TCW Relative Value Mid Cap Fund noted that it sold Equinix, Inc.  (NASDAQ:EQIX).",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "XLK | State Street Technology Select Sector SPDR ETF Overview | MarketWatch",
       "url": "https://www.marketwatch.com/investing/fund/xlk",
