@@ -1,36 +1,4 @@
 {
-  "https://in.investing.com/indices/ibovespa-b3-br": {
-    "hash": "142c8cc905009eafaba3781974c9c250",
-    "visto_em": "2026-12-20"
-  },
-  "https://valor.globo.com/financas/noticia/2026/12/17/ibovespa-avanca-em-sessao-positiva-para-ativos-brasileiros.ghtml": {
-    "hash": "a8db73b084dc8c93d564fb1596c23f10",
-    "visto_em": "2026-12-20"
-  },
-  "https://www.investing.com/indices/ibovespa-b3-br-components": {
-    "hash": "29a603c66a9fb4e1e16fe539933b358c",
-    "visto_em": "2026-12-20"
-  },
-  "https://valor.globo.com/financas/noticia/2026/12/16/ibovespa-fecha-em-alta-forte-em-pregao-marcado-por-vencimento-de-opcoes.ghtml": {
-    "hash": "1cf5c6f92078dae58e59d491a77b3122",
-    "visto_em": "2026-12-20"
-  },
-  "https://markets.ft.com/data/world/countries/brazil": {
-    "hash": "4bba4a6b9354828fa84ac23b3ee061b8",
-    "visto_em": "2026-12-20"
-  },
-  "https://nz.finance.yahoo.com/quote/DTCR": {
-    "hash": "7038da88662b3dab79f241b2196414d9",
-    "visto_em": "2026-12-20"
-  },
-  "https://finance.yahoo.com/quote/AIINF.VI/news": {
-    "hash": "0570711271d09d0354ac0924b77c5e03",
-    "visto_em": "2026-12-20"
-  },
-  "https://seekingalpha.com/article/4978379-investing-ai-economy": {
-    "hash": "87b03e5fa0ef2ed1711a7338a891484f",
-    "visto_em": "2026-12-20"
-  },
   "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-data-150829418.html": {
     "hash": "5515fcba243074c1793f705bb2b7b5e9",
     "visto_em": "2026-12-21"
@@ -478,5 +446,21 @@
   "https://finance.yahoo.com/markets/stocks/articles/equinix-eqix-data-center-growth-181800721.html": {
     "hash": "999181ac1849d6d63faf69300847c45d",
     "visto_em": "2026-12-27"
+  },
+  "https://www.investing.com/equities/micron-tech-news/87": {
+    "hash": "8b97e738fc8215c4db9696adf16638f4",
+    "visto_em": "2026-12-28"
+  },
+  "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html": {
+    "hash": "0a29fca6e8b83fe27a3461b395842b69",
+    "visto_em": "2026-12-28"
+  },
+  "https://uk.investing.com/equities/ai-infra-acquisition-earnings": {
+    "hash": "49b99e8f2c32da6c4051873e4a3abcaf",
+    "visto_em": "2026-12-28"
+  },
+  "https://www.investing.com/equities/taiwan-semiconductor-manufa-news/86": {
+    "hash": "cce8aa14d8a3e07fa9e33fe724fa8045",
+    "visto_em": "2026-12-28"
   }
 }

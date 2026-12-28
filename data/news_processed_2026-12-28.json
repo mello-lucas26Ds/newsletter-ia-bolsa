@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "versao": "1.0",
+    "data": "2026-12-28",
+    "total_noticias": 4,
+    "gerado_em": "2026-12-28T10:48:37.236388"
+  },
+  "noticias": [
+    {
+      "titulo": "Micron News Today (MU) - Investing.com",
+      "url": "https://www.investing.com/equities/micron-tech-news/87",
+      "fonte": "investing.com",
+      "data": "2026-12-24",
+      "resumo": "Nvidia ignites chip stock rally as forecast shows AI boom is intact By Rashika Singh and Kanishka Ajmera Aug 27 (Reuters) - Nvidia ignited a chip-stock rally on Thursday with a rare long-term. ByReuters•Aug 27, 2026\n\nNasdaq futures take lead after Nvidia forecast refuels AI trade Aug 27 (Reuters) - Futures tied to the tech-heavy Nasdaq outperformed peers on Thursday after AI bellwether Nvidia’s blockbuster. ByReuters•Aug 27, 2026\n\nTop insider buys and sells for Tuesday, August 25Here’s a roundup of the most significant insider trading activity disclosed on Tuesday for US-listed stocks.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+      "fonte": "cnbc.com",
+      "data": "2026-12-27",
+      "resumo": "Santa Claus rally hopes collide with chip export concerns.  How we're positioning our portfolio Published Sun, Dec 27 20269:17 AM EST Alexa LoMonaco @in/alexa-lomonaco/ Stocks moved higher during the holiday-shortened trading week as easing U. S.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI Infra Acquisition Earnings Dates & Report (AIIA) - Investing.com UK",
+      "url": "https://uk.investing.com/equities/ai-infra-acquisition-earnings",
+      "fonte": "uk.investing.com",
+      "data": "2026-12-22",
+      "resumo": "of a stock's true price based on valuation models like discounted cash flow, peer valuation multiples, and dividend discount models.  Unlock Value Day's Range 10. 38 10.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Taiwan Semiconductor Manufacturing Co DRC News Today (TSMm) - Investing.com",
+      "url": "https://www.investing.com/equities/taiwan-semiconductor-manufa-news/86",
+      "fonte": "investing.com",
+      "data": "2026-12-24",
+      "resumo": "Nvidia’s $78 billion sales outlook defies scale concernsInvesting. com -- Nvidia’s result last week challenges concerns that growth would slow under the weight of its own size. ByInvesting.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    }
+  ]
+}
