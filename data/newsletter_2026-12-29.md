@@ -1,88 +1,127 @@
 # Newsletter IA Bolsa — 2026-12-29
 
-**Gerado em:** 29/12/2026 10:23
-**Total:** 5 noticias
+**Gerado em:** 29/12/2026 17:44
+**Total:** 8 noticias
 **Fonte dos dados:** Tavily API + Groq AI
 
 ---
 
-## 1. Forget NVIDIA: 5 Under-the-Radar AI Stocks
+## 1. Opinion: AI Stocks Have “a Slow Leak Out of the Balloon.” Nvidia’s Strong Earnings Won’t Patch It
 
 **Fonte:** finance.yahoo.com  
-**Sentimento:** 🟢 BULLISH  
+**Sentimento:** 🔴 BEARISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# Forget NVIDIA: 5 Under-the-Radar AI Stocks
-The worry extends well beyond one company.  Reports that OpenAI's annualized revenue has stalled near $50 billion, roughly 20% lower than internal estimates, hit chip, memory, and neocloud stocks on December 4, and the Philadelphia Semiconductor Index slumped 4. 7% on December 10 following the filing.
+# Opinion: AI Stocks Have “a Slow Leak Out of the Balloon. ” Nvidia’s Strong Earnings Won’t Patch It
+## Key Takeaways
+- Nvidia trades at 9. 8x forward earnings as of Dec.
 
-[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/forget-nvidia-5-under-radar-221041736.html)
-
----
-
-## 2. Cybersecurity leads 2027 M&A consolidation as tech deal volume hits $1.09T
-
-**Fonte:** finance.yahoo.com  
-**Sentimento:** 🟢 BULLISH  
-**Relevancia:** 5.0/10  
-**Tags:** AI, Market
-
-# Cybersecurity leads 2027 M&A consolidation as tech deal volume hits $1. 09T
-Investing. com -- Technology, and cybersecurity in particular, has the strongest case for leading consolidation in 2027.
-
-[Ler noticia completa](https://finance.yahoo.com/technology/articles/cybersecurity-leads-2027-m-consolidation-210712529.html)
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/opinion-ai-stocks-slow-leak-135056462.html)
 
 ---
 
-## 3. DLR Stock Price | Digital Realty Trust Inc. Stock Quote (U.S.: NYSE) | MarketWatch
+## 2. Nvidia's biggest startup bets since 2023, from AI labs to robots | TechCrunch
 
-**Fonte:** marketwatch.com  
+**Fonte:** techcrunch.com  
 **Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# Digital Realty Trust Inc. 
-## News From Dow Jones
-### DLR Upgraded by Barclays, Price Target Raised to $199
-DLR Upgraded by Barclays, Price Target Raised to $199
+# The billion-dollar-round club
+Hugging Face: Do acquisitions count.  We’d be remiss not to mention that Nvidia acquired the AI developer platform for $12. 93 billion in September 2026.
 
-### Digital Realty Trust Inc's Dividend Analysis
-
-Digital Realty Trust Inc's Dividend Analysis
-
-### Positive Report for Digital Realty (DLR) from Barclays
-
-### Jefferies Remains a Buy on Digital Realty (DLR)
-
-Digital Realty Trust, Inc.  operates as a real estate investment trust, which engages in the provision of data center, colocation and interconnection solutions.
-
-[Ler noticia completa](https://www.marketwatch.com/investing/stock/dlr)
+[Ler noticia completa](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments)
 
 ---
 
-## 4. AI Inc Earnings Dates & Report (4388) - Investing.com UK
+## 3. 3 long-term tech stocks to buy and hold through AI uncertainty
 
-**Fonte:** uk.investing.com  
+**Fonte:** finance.yahoo.com  
+**Sentimento:** 🔴 BEARISH  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# 3 long-term tech stocks to buy and hold through AI uncertainty
+## Why these hold up when AI wobbles
+| Stock | P/E (LTM) | ROIC | 5Y Rev CAGR | Fair Value Upside | Debt/Equity |
+|---|---|---|---|---|---|
+| Microsoft (MSFT) | 24. 1x | 24. 9% | 14.
+
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/3-long-term-tech-stocks-120319385.html)
+
+---
+
+## 4. Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue? - Moderna (NASDAQ:MRN - Benzinga
+
+**Fonte:** benzinga.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+Dell Technologies (NYSE:DELL) has performed strongly this year, ranking as the best technology stock in the S&P 500 Index.  The stock has jumped by 187%, lifting the company’s market capitalisation to $230 billion and Michael Dell’s net worth to $216 billion.  Only Moderna (NASDAQ:MRNA) has performed better across the index.
+
+[Ler noticia completa](https://www.benzinga.com/markets/equities/26/12/64441829/dell-is-the-best-performing-tech-stock-in-sp-500-in-2026-will-the-rally-continue)
+
+---
+
+## 5. Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?
+
+**Fonte:** finance.yahoo.com  
 **Sentimento:** 🟢 BULLISH  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-Review key figures such as the 4388 share price, 4388 EPS (earnings per share), and revenue compared against their previously forecasted numbers.  To view advanced 4388 earnings and revenue information, sign up for your very own InvestingPro account .  Advanced Earnings Insights Latest Release 10/11/2026 EPS / Forecast 3.
+# Is Nvidia (NVDA) $12. 93 Billion AI Deal About To Redraw Open Source AI. 
+- Nvidia (NasdaqGS:NVDA) agreed to acquire open source AI platform Hugging Face in a US$12.
 
-[Ler noticia completa](https://uk.investing.com/equities/ai-inc-earnings)
+[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-12-93-billion-001727836.html)
 
 ---
 
-## 5. AI model picks top 6 stocks to own in 2027
+## 6. NTT DC REIT (NTDU.SI) stock price, news, quote and history - Yahoo Finance
+
+**Fonte:** au.finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# NTT DC REIT (NTDU. SI) stock price, news, quote and history - Yahoo Finance
+## Summary profile
+NTT DC REIT is a Singapore real estate investment trust established with the principal investment strategy of investing, directly or indirectly, in a diversified portfolio of stabilized income-producing real estate assets located globally that are used primarily for data center purposes, as well as assets necessary to support the digital economy.  NTT DC REIT's portfolio comprises six carrier neutral, Tier III-equivalent assets with stringent operational and technical specifications.
+
+[Ler noticia completa](https://au.finance.yahoo.com/quote/NTDU.SI)
+
+---
+
+## 7. Semis Should Drive “50% of the Earnings Growth” for the S&P 500 in 2027. One Nvidia Miss Moves the Index
 
 **Fonte:** finance.yahoo.com  
 **Sentimento:** ⚪ NEUTRAL  
 **Relevancia:** 5.0/10  
 **Tags:** AI, Market
 
-# AI model picks top 6 stocks to own in 2027
-Investing. com -- Here are six 2027 candidates drawn from this month's analyst coverage, checked against live valuation data.  The candidates and the 2027 outlook come from recent articles.
+# Semis Should Drive “50% of the Earnings Growth” for the S&P 500 in 2027.  One Nvidia Miss Moves the Index
+## Key Takeaways
+- Chip stocks are expected to deliver 50% of the S&P 500's earnings growth in 2027, NewEdge Wealth's Cameron Dawson said on Bloomberg Surveillance. 
+- Nvidia is the biggest piece: analysts expect it to add roughly $170 billion of profit in the fiscal year that covers most of 2027, so even a 10% miss would show up in the index.
 
-[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/ai-model-picks-top-6-152932072.html)
+[Ler noticia completa](https://finance.yahoo.com/markets/stocks/articles/semis-drive-50-earnings-growth-062651648.html)
+
+---
+
+## 8. First Principles Tech Acquires PAIRIN, Strengthening Its AI-Native Workforce Development Offerings
+
+**Fonte:** finance.yahoo.com  
+**Sentimento:** ⚪ NEUTRAL  
+**Relevancia:** 5.0/10  
+**Tags:** AI, Market
+
+# First Principles Tech Acquires PAIRIN, Strengthening Its AI-Native Workforce Development Offerings
+The acquisition combines PAIRIN's established workforce development technology with First Principles Tech's AI-native products to help government agencies deliver personalized support that reflects the real lives of the people they serve. 
+
+POTOMAC, Md. , Dec.
+
+[Ler noticia completa](https://finance.yahoo.com/technology/ai/articles/first-principles-tech-acquires-pairin-134700423.html)
 
 ---

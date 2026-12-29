@@ -2,10 +2,122 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-29",
-    "total_noticias": 64,
-    "gerado_em": "2026-12-29T10:23:52.110492"
+    "total_noticias": 72,
+    "gerado_em": "2026-12-29T17:44:00.783322"
   },
   "noticias": [
+    {
+      "titulo": "Opinion: AI Stocks Have “a Slow Leak Out of the Balloon.” Nvidia’s Strong Earnings Won’t Patch It",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-ai-stocks-slow-leak-135056462.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-29",
+      "resumo": "# Opinion: AI Stocks Have “a Slow Leak Out of the Balloon. ” Nvidia’s Strong Earnings Won’t Patch It\n## Key Takeaways\n- Nvidia trades at 9. 8x forward earnings as of Dec.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia's biggest startup bets since 2023, from AI labs to robots | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "fonte": "techcrunch.com",
+      "data": "2026-12-29",
+      "resumo": "# The billion-dollar-round club\nHugging Face: Do acquisitions count.  We’d be remiss not to mention that Nvidia acquired the AI developer platform for $12. 93 billion in September 2026.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "3 long-term tech stocks to buy and hold through AI uncertainty",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-long-term-tech-stocks-120319385.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-29",
+      "resumo": "# 3 long-term tech stocks to buy and hold through AI uncertainty\n## Why these hold up when AI wobbles\n| Stock | P/E (LTM) | ROIC | 5Y Rev CAGR | Fair Value Upside | Debt/Equity |\n|---|---|---|---|---|---|\n| Microsoft (MSFT) | 24. 1x | 24. 9% | 14.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue? - Moderna (NASDAQ:MRN - Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64441829/dell-is-the-best-performing-tech-stock-in-sp-500-in-2026-will-the-rally-continue",
+      "fonte": "benzinga.com",
+      "data": "2026-12-26",
+      "resumo": "Dell Technologies (NYSE:DELL) has performed strongly this year, ranking as the best technology stock in the S&P 500 Index.  The stock has jumped by 187%, lifting the company’s market capitalisation to $230 billion and Michael Dell’s net worth to $216 billion.  Only Moderna (NASDAQ:MRNA) has performed better across the index.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-12-93-billion-001727836.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-28",
+      "resumo": "# Is Nvidia (NVDA) $12. 93 Billion AI Deal About To Redraw Open Source AI. \n- Nvidia (NasdaqGS:NVDA) agreed to acquire open source AI platform Hugging Face in a US$12.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "NTT DC REIT (NTDU.SI) stock price, news, quote and history - Yahoo Finance",
+      "url": "https://au.finance.yahoo.com/quote/NTDU.SI",
+      "fonte": "au.finance.yahoo.com",
+      "data": "2026-12-23",
+      "resumo": "# NTT DC REIT (NTDU. SI) stock price, news, quote and history - Yahoo Finance\n## Summary profile\nNTT DC REIT is a Singapore real estate investment trust established with the principal investment strategy of investing, directly or indirectly, in a diversified portfolio of stabilized income-producing real estate assets located globally that are used primarily for data center purposes, as well as assets necessary to support the digital economy.  NTT DC REIT's portfolio comprises six carrier neutral, Tier III-equivalent assets with stringent operational and technical specifications.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Semis Should Drive “50% of the Earnings Growth” for the S&P 500 in 2027. One Nvidia Miss Moves the Index",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/semis-drive-50-earnings-growth-062651648.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-29",
+      "resumo": "# Semis Should Drive “50% of the Earnings Growth” for the S&P 500 in 2027.  One Nvidia Miss Moves the Index\n## Key Takeaways\n- Chip stocks are expected to deliver 50% of the S&P 500's earnings growth in 2027, NewEdge Wealth's Cameron Dawson said on Bloomberg Surveillance. \n- Nvidia is the biggest piece: analysts expect it to add roughly $170 billion of profit in the fiscal year that covers most of 2027, so even a 10% miss would show up in the index.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "First Principles Tech Acquires PAIRIN, Strengthening Its AI-Native Workforce Development Offerings",
+      "url": "https://finance.yahoo.com/technology/ai/articles/first-principles-tech-acquires-pairin-134700423.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-23",
+      "resumo": "# First Principles Tech Acquires PAIRIN, Strengthening Its AI-Native Workforce Development Offerings\nThe acquisition combines PAIRIN's established workforce development technology with First Principles Tech's AI-native products to help government agencies deliver personalized support that reflects the real lives of the people they serve. \n\nPOTOMAC, Md. , Dec.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Forget NVIDIA: 5 Under-the-Radar AI Stocks",
       "url": "https://finance.yahoo.com/technology/ai/articles/forget-nvidia-5-under-radar-221041736.html",
