@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "versao": "1.0",
+    "data": "2026-12-29",
+    "total_noticias": 5,
+    "gerado_em": "2026-12-29T10:23:52.108591"
+  },
+  "noticias": [
+    {
+      "titulo": "Forget NVIDIA: 5 Under-the-Radar AI Stocks",
+      "url": "https://finance.yahoo.com/technology/ai/articles/forget-nvidia-5-under-radar-221041736.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-28",
+      "resumo": "# Forget NVIDIA: 5 Under-the-Radar AI Stocks\nThe worry extends well beyond one company.  Reports that OpenAI's annualized revenue has stalled near $50 billion, roughly 20% lower than internal estimates, hit chip, memory, and neocloud stocks on December 4, and the Philadelphia Semiconductor Index slumped 4. 7% on December 10 following the filing.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Cybersecurity leads 2027 M&A consolidation as tech deal volume hits $1.09T",
+      "url": "https://finance.yahoo.com/technology/articles/cybersecurity-leads-2027-m-consolidation-210712529.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-22",
+      "resumo": "# Cybersecurity leads 2027 M&A consolidation as tech deal volume hits $1. 09T\nInvesting. com -- Technology, and cybersecurity in particular, has the strongest case for leading consolidation in 2027.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "DLR Stock Price | Digital Realty Trust Inc. Stock Quote (U.S.: NYSE) | MarketWatch",
+      "url": "https://www.marketwatch.com/investing/stock/dlr",
+      "fonte": "marketwatch.com",
+      "data": "2026-12-24",
+      "resumo": "# Digital Realty Trust Inc. \n## News From Dow Jones\n### DLR Upgraded by Barclays, Price Target Raised to $199\nDLR Upgraded by Barclays, Price Target Raised to $199\n\n### Digital Realty Trust Inc's Dividend Analysis\n\nDigital Realty Trust Inc's Dividend Analysis\n\n### Positive Report for Digital Realty (DLR) from Barclays\n\n### Jefferies Remains a Buy on Digital Realty (DLR)\n\nDigital Realty Trust, Inc.  operates as a real estate investment trust, which engages in the provision of data center, colocation and interconnection solutions.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI Inc Earnings Dates & Report (4388) - Investing.com UK",
+      "url": "https://uk.investing.com/equities/ai-inc-earnings",
+      "fonte": "uk.investing.com",
+      "data": "2026-12-25",
+      "resumo": "Review key figures such as the 4388 share price, 4388 EPS (earnings per share), and revenue compared against their previously forecasted numbers.  To view advanced 4388 earnings and revenue information, sign up for your very own InvestingPro account .  Advanced Earnings Insights Latest Release 10/11/2026 EPS / Forecast 3.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "AI model picks top 6 stocks to own in 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-model-picks-top-6-152932072.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-28",
+      "resumo": "# AI model picks top 6 stocks to own in 2027\nInvesting. com -- Here are six 2027 candidates drawn from this month's analyst coverage, checked against live valuation data.  The candidates and the 2027 outlook come from recent articles.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    }
+  ]
+}
