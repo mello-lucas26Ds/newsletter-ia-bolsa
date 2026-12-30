@@ -1,68 +1,4 @@
 {
-  "https://finance.yahoo.com": {
-    "hash": "348fde79a73c35393dbe35a0d85e7d8c",
-    "visto_em": "2026-12-22"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/opinion-ai-revolutionary-users-benefit-164610809.html": {
-    "hash": "4c7944f93091f914513aa8a0a2e5ba42",
-    "visto_em": "2026-12-22"
-  },
-  "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html": {
-    "hash": "7bf1abb9a9cc6733799704acc8c2f549",
-    "visto_em": "2026-12-22"
-  },
-  "https://www.marketwatch.com/investing/stock/nvda": {
-    "hash": "6f46783273296226d4ea809985f9d80e",
-    "visto_em": "2026-12-22"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/openai-offers-partners-advanced-ai-235902522.html": {
-    "hash": "d47d10bbbf3e43e5c5e56449dbe1ec79",
-    "visto_em": "2026-12-22"
-  },
-  "https://www.wsj.com/finance/stocks/u-s-stocks-up-as-ai-rebound-resumes-74a41b7a": {
-    "hash": "0a4a54cd63233baaba74574da24fc5af",
-    "visto_em": "2026-12-22"
-  },
-  "https://seekingalpha.com/article/4979582-market-outlook-2027-the-economy-that-the-ai-rally-built": {
-    "hash": "28bf9e5de711fcef698b8c6fabb21dd5",
-    "visto_em": "2026-12-22"
-  },
-  "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html": {
-    "hash": "b429b87bb0eac45a18c58e3ee336672b",
-    "visto_em": "2026-12-22"
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade": {
-    "hash": "09aa9822934e1503444b2666a4e9df7f",
-    "visto_em": "2026-12-22"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/ai-sentiment-never-more-negative-150657510.html": {
-    "hash": "8d52573ac5be657d846ba20bb08d4b38",
-    "visto_em": "2026-12-22"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/3-artificial-intelligence-ai-stocks-101102077.html": {
-    "hash": "8bbdd92ece9637ed923fb0b969dfc6e3",
-    "visto_em": "2026-12-22"
-  },
-  "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515": {
-    "hash": "7bfc32234dc967bb1e5cb20a21b87224",
-    "visto_em": "2026-12-22"
-  },
-  "https://uk.finance.yahoo.com/quote/BOLSY": {
-    "hash": "a81366bf9447f9c4e230c23831eb9052",
-    "visto_em": "2026-12-22"
-  },
-  "https://es.finance.yahoo.com/quote/BOLSY": {
-    "hash": "419edeb4f70a4c5ef3e77f24a11b56bc",
-    "visto_em": "2026-12-22"
-  },
-  "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-141-5098937": {
-    "hash": "5f431389f669c46c54f7a3f450daffb7",
-    "visto_em": "2026-12-22"
-  },
-  "https://seekingalpha.com/article/4979559-cognizant-technology-stock-ai-transition-could-be-growth-opportunity": {
-    "hash": "1b5267863f2c280c0fd472a5d278cdb7",
-    "visto_em": "2026-12-22"
-  },
   "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html": {
     "hash": "b331177acc2d2699b2a4534c80ef5797",
     "visto_em": "2026-12-23"
@@ -454,5 +390,45 @@
   "https://finance.yahoo.com/technology/ai/articles/first-principles-tech-acquires-pairin-134700423.html": {
     "hash": "a1dbeef2f0ef552b13bc3d5fe8553911",
     "visto_em": "2026-12-29"
+  },
+  "https://www.benzinga.com/markets/tech/26/12/64444027/ai-stocks-drive-most-sp-earnings-growth-next-year-etfs-with-heavy-exposure": {
+    "hash": "96798875248a40fe4ae1ffab7d9a8f79",
+    "visto_em": "2026-12-30"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/tech-stock-raised-dividend-15-003003955.html": {
+    "hash": "9037c796f2149d63ee88a030e36e348b",
+    "visto_em": "2026-12-30"
+  },
+  "https://www.bloomberg.com/professional/insights/markets/five-charts-for-the-month-ahead-bitcoin-us-dollar-stock-market-concentration-and-more-2": {
+    "hash": "2b16c0b53aec7ccc3b96bf278295dc42",
+    "visto_em": "2026-12-30"
+  },
+  "https://markets.ft.com/data/equities/tearsheet/summary?s=ORC%3AHAM": {
+    "hash": "164de46bf01736ef8ce139c085f15b95",
+    "visto_em": "2026-12-30"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/10-tech-deals-unthinkable-2026-052838641.html": {
+    "hash": "d14d4ef55670f9496b9d3fa1363e152b",
+    "visto_em": "2026-12-30"
+  },
+  "https://ng.investing.com/equities/ntt-dc-reit-unt": {
+    "hash": "d67db0b965d42a5042768026fe848e6b",
+    "visto_em": "2026-12-30"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-25-2026-while-183523658.html": {
+    "hash": "ce63363763aa5f1766f5ddb3c72c7174",
+    "visto_em": "2026-12-30"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/ai-demand-fueled-earnings-impact-140926366.html": {
+    "hash": "51829d97f0916ed63ab263181ada040b",
+    "visto_em": "2026-12-30"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/wand-ai-acquires-quantillium-accelerate-143000639.html": {
+    "hash": "69e8b9aa470bc8f68abaa690574ff65a",
+    "visto_em": "2026-12-30"
+  },
+  "https://finance.yahoo.com/quote/AI/latest-news": {
+    "hash": "04865220c09000e8f6f8f109978544d8",
+    "visto_em": "2026-12-30"
   }
 }

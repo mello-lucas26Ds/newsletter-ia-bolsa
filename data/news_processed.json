@@ -1,11 +1,151 @@
 {
   "meta": {
     "versao": "1.0",
-    "data": "2026-12-29",
-    "total_noticias": 72,
-    "gerado_em": "2026-12-29T17:44:00.783322"
+    "data": "2026-12-30",
+    "total_noticias": 51,
+    "gerado_em": "2026-12-30T10:14:57.774329"
   },
   "noticias": [
+    {
+      "titulo": "AI Stocks Could Drive Most S&P 500 Earnings Growth Next Year - State Street SPDR S&P 500 ETF Trust (ARCA: - Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64444027/ai-stocks-drive-most-sp-earnings-growth-next-year-etfs-with-heavy-exposure",
+      "fonte": "benzinga.com",
+      "data": "2026-12-28",
+      "resumo": "The artificial intelligence boom is set to concentrate the S&P 500’s profit growth in a small basket of stocks next year, widening the divide with the rest of the index, according to a market commentator. \n\n## AI Names Shine\n\nOnly 42 AI stocks are expected to contribute 56% of the S&P 500’s earnings growth in 2026, up from about 55% in 2025, and about 78% of net income growth in 2027, The Kobeissi Letter said on X. \n\nThose 42 names are projected to grow earnings 25% year over year in 2027, while the rest of the index is set to grow only 4%.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "This Tech Stock Raised Its Dividend by 15%. 3 Businesses Are Driving Its Next Growth Chapter.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tech-stock-raised-dividend-15-003003955.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-30",
+      "resumo": "# This Tech Stock Raised Its Dividend by 15%.  3 Businesses Are Driving Its Next Growth Chapter. \n## About Iron Mountain Stock\nIron Mountain is a global real estate investment trust (REIT) focused on information storage and data centers.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Five charts for the month ahead: AI stocks in 2027, global earnings outlook and more | Insights | Bloomberg Professional Services",
+      "url": "https://www.bloomberg.com/professional/insights/markets/five-charts-for-the-month-ahead-bitcoin-us-dollar-stock-market-concentration-and-more-2",
+      "fonte": "bloomberg.com",
+      "data": "2026-12-29",
+      "resumo": "ARTICLE\n\n# Five charts for the month ahead: AI stocks in 2027, global earnings outlook and more\n\nA Semiconductor Wafer\n\nBloomberg Professional Services\n\n## AI stocks could deliver over 5x non-AI earnings growth in 2027\n\nAI-linked stocks are projected to deliver 40. 2% earnings growth in 2027, more than five times the 7. 7% expected for non-AI companies, despite accounting for just 4.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Oracle Corporation, ORC:HAM summary - FT.com",
+      "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=ORC%3AHAM",
+      "fonte": "markets.ft.com",
+      "data": "2026-12-24",
+      "resumo": "# Key statistics\n‘I don’t like the supermajor label,’ BP boss Meg O’Neill says in her first sit-down interview since taking charge\n- Trump-linked firm sets up vehicle to invest in Bezos AI venture\nDominari-backed entity acquires $14mn interest in start-up working with US government on industrial and defence technology\n- Sergey Brin’s remaking of Google\nThe co-founder’s emergence as a key figure in the tech giant’s AI strategy has marked a shift away from the pursuit of knowledge and towards commercial goals\n- Nasdaq soars as traders pivot back into AI stocks in late-year rally\nNvidia leads way higher after weeks of volatile trading on Wall Street\n  \n  \n-.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "10 Tech Deals That Would Have Been Unthinkable Before 2026",
+      "url": "https://finance.yahoo.com/technology/ai/articles/10-tech-deals-unthinkable-2026-052838641.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-28",
+      "resumo": "Forbes\n\n# 10 Tech Deals That Would Have Been Unthinkable Before 2026\n\nWhat if someone had predicted at the beginning of 2025 that Google would host OpenAI's GPT models on its cloud platform, Nvidia would move to acquire Hugging Face, and the company behind Grok would become a major supplier of compute capacity to Anthropic. \n\nThese are some of the developments that played out in 2026. \n\nThe AI industry witnessed a series of unusual partnerships, strategic investments and acquisitions involving some of the fiercest competitors in the technology industry.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "NTTD | NTT DC REIT Unit Share Price - Investing.com NG",
+      "url": "https://ng.investing.com/equities/ntt-dc-reit-unt",
+      "fonte": "ng.investing.com",
+      "data": "2026-12-28",
+      "resumo": "Price/Book\n\n0. 8x1. 3x0.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-25-2026-while-183523658.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-29",
+      "resumo": "# Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy. \n## Key Takeaways\n- Nvidia is down 25% in 2026 while AMD is up 122%, leaving Nvidia priced far below its own history and AMD near its five-year average. \n- Nvidia grew revenue faster than AMD last quarter at much higher gross margins, and analysts expect its earnings to keep rising.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "How AI Demand Fueled Earnings Will Impact HPE Stock Investors",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-demand-fueled-earnings-impact-140926366.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-24",
+      "resumo": "# How AI Demand Fueled Earnings Will Impact HPE Stock Investors\n- Hewlett Packard Enterprise recently reported strong Q4 fiscal 2026 results tied to AI systems and servers, raised its fiscal 2027 revenue and earnings guidance, lifted the dividend, and approved an extra US$5b in share repurchases. \n- The combination of a higher payout, larger buyback plan, and AI focused demand signal points to management leaning into Hewlett Packard Enterprise's current cash generation and capital return capacity. \n- We will now look at how Hewlett Packard Enterprise's stronger AI driven earnings outlook could reshape its longer term investment narrative.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Wand AI Acquires Quantillium to Accelerate Autonomous Financial Intelligence and Expand Its AI Workforce Capabilities",
+      "url": "https://finance.yahoo.com/technology/ai/articles/wand-ai-acquires-quantillium-accelerate-143000639.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-29",
+      "resumo": "# Wand AI Acquires Quantillium to Accelerate Autonomous Financial Intelligence and Expand Its AI Workforce Capabilities\nAcquisition combines global financial data infrastructure with Wand AI's autonomous agent platform, enabling financial institutions and enterprises to deploy AI workers capable of performing complex financial research, analysis, decision-support workflows, and autonomous investments. \n\nPALO ALTO, Calif. , Dec.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "C3.ai, Inc. (AI) Stock Price, News, Quote & History - Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AI/latest-news",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-29",
+      "resumo": "# C3. ai, Inc.  (AI)\n### Did C3.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Opinion: AI Stocks Have “a Slow Leak Out of the Balloon.” Nvidia’s Strong Earnings Won’t Patch It",
       "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-ai-stocks-slow-leak-135056462.html",
@@ -133,20 +273,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Cybersecurity leads 2027 M&A consolidation as tech deal volume hits $1.09T",
-      "url": "https://finance.yahoo.com/technology/articles/cybersecurity-leads-2027-m-consolidation-210712529.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-22",
-      "resumo": "# Cybersecurity leads 2027 M&A consolidation as tech deal volume hits $1. 09T\nInvesting. com -- Technology, and cybersecurity in particular, has the strongest case for leading consolidation in 2027.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "DLR Stock Price | Digital Realty Trust Inc. Stock Quote (U.S.: NYSE) | MarketWatch",
       "url": "https://www.marketwatch.com/investing/stock/dlr",
       "fonte": "marketwatch.com",
@@ -245,20 +371,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "AI Infra Acquisition Earnings Dates & Report (AIIA) - Investing.com UK",
-      "url": "https://uk.investing.com/equities/ai-infra-acquisition-earnings",
-      "fonte": "uk.investing.com",
-      "data": "2026-12-22",
-      "resumo": "of a stock's true price based on valuation models like discounted cash flow, peer valuation multiples, and dividend discount models.  Unlock Value Day's Range 10. 38 10.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Taiwan Semiconductor Manufacturing Co DRC News Today (TSMm) - Investing.com",
       "url": "https://www.investing.com/equities/taiwan-semiconductor-manufa-news/86",
       "fonte": "investing.com",
@@ -315,39 +427,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Equinix (EQIX): Is Its Data Center Growth Story Already Reflected in the Stock Price?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/equinix-eqix-data-center-growth-181800721.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-22",
-      "resumo": "# Equinix (EQIX): Is Its Data Center Growth Story Already Reflected in the Stock Price. \nIn its third-quarter 2026 investor letter, TCW Relative Value Mid Cap Fund noted that it sold Equinix, Inc.  (NASDAQ:EQIX).",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "XLK | State Street Technology Select Sector SPDR ETF Overview | MarketWatch",
       "url": "https://www.marketwatch.com/investing/fund/xlk",
       "fonte": "marketwatch.com",
       "data": "2026-12-23",
       "resumo": "# State Street Technology Select Sector SPDR ETF\n## News From Dow Jones\n### Nvidia’s stock looks set for first gain in five sessions as tech and chip stocks bounce\nNvidia investors are getting a bit of a reprieve from all the recent selling, as it helps lead a bounce in the technology and chip sectors. \n\n### Stocks end the week with sharp losses as tech selloff accelerates, but Nasdaq holds on for a weekly gain\n\nStocks suffered a broad selloff to end the week, as fresh AI jitters sank the technology sector, and after a surprisingly weak jobs report. \n\n### Despite all the AI and Nvidia drama, tech is not the sector that’s down this week\n\nThe technology sector is taking another beating amid new worries about AI profitability and potential accounting issues at Nvidia, but even so, the sector has actually gained ground this week.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Analysis-Megadeals to drive global M&A surge into 2027, bankers say By Reuters",
-      "url": "https://www.investing.com/news/economy-news/analysismegadeals-to-drive-global-ma-surge-into-2027-bankers-say-5099494",
-      "fonte": "investing.com",
-      "data": "2026-12-22",
-      "resumo": "“It’s been an incredible year for transatlantic deals,\" said George Holst, global head of corporate coverage and global co-head of investment banking at BNP Paribas .  \"In 2027 we expect to see companies in Europe continuing to seek greater exposure to the US through M&A, and US companies taking advantage of the dislocation in valuation between European stocks and the US. ”\n\nAI DRIVES DEALMAKING\n\nArtificial intelligence emerged as a driving force behind dealmaking across industries, as companies sought to capitalize on the technology’s rapid adoption or defend themselves against the disruption it posed.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -404,20 +488,6 @@
       "fonte": "finance.yahoo.com",
       "data": "2026-12-23",
       "resumo": "# 5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026\nWall Street has been anything but steady this year.  State Street SPDR S&P 500 ETF Trust SPY has gained about 6. 5% while the tech-heavy Nasdaq-100 ETF Invesco QQQ Trust, Series 1 QQQ has jumped about 10.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "AI Artificial Intelligence Ventures Quarterly Results & Earnings | AIVC - Investing.com IN",
-      "url": "https://in.investing.com/equities/essex-angel-capital-inc-earnings",
-      "fonte": "in.investing.com",
-      "data": "2026-12-22",
-      "resumo": "peer valuation multiples, and dividend discount models.  Unlock Value Day's Range 0. 0650 0.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -525,34 +595,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Ibovespa Futuro cai com pressão sobre ações de tecnologia e temor sobre IA",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-pressao-sobre-acoes-de-tecnologia-e-temor-sobre-ia",
-      "fonte": "infomoney.com.br",
-      "data": "2026-12-22",
-      "resumo": "IM Trader XPI Rico Clear\n\nPublicidade\n\nO Ibovespa Futuro operava em baixa nos primeiros negócios desta terça-feira (22), à medida que preocupações com a inteligência artificial voltaram à tona após a aprovação pela Câmara dos Deputados dos Estados Unidos de uma legislação de controle das exportações de chips.  Às 9h04 (horário de Brasília), o Ibovespa Futuro caía 0,68%, aos 169. 120 pontos.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules?srnd=undefined",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-22",
-      "resumo": "# Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks\n## Takeaways by Bloomberg AI\nThe Nasdaq 100 Index dropped Tuesday to snap a four-day rally, led by steep declines in Nvidia Corp.  and other big semiconductor companies as Congress moved to restrict China’s ability to access artificial-intelligence chips, risking reprisal by Beijing.  [.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "+189% in 3 months, +114% in 5: The stocks our AI sold for a profit in 2026 By Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/189-in-3-months-114-in-5-the-stocks-our-ai-sold-for-a-profit-in-2026-5101949",
       "fonte": "investing.com",
@@ -581,20 +623,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Asian Equities Mixed as Investors Weigh Sustainability of AI Rally - WSJ",
-      "url": "https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8",
-      "fonte": "wsj.com",
-      "data": "2026-12-22",
-      "resumo": "Asian equities were mixed Tuesday morning as investors weighed the sustainability of the artificial-intelligence trade’s rally. \n\nWall Street added to last week’s gains Monday, with the tech-heavy Nasdaq Composite rising 0. 5% on optimism about the AI build-out.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Cardinal Health (CAH) Overtook Nvidia in November. What Changed?",
       "url": "https://finance.yahoo.com/markets/stocks/articles/cardinal-health-cah-overtook-nvidia-001328775.html",
       "fonte": "finance.yahoo.com",
@@ -609,39 +637,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Why is Advanced Micro Devices stock sliding today? By Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-sliding-today-93CH-5100675",
-      "fonte": "investing.com",
-      "data": "2026-12-22",
-      "resumo": "Adding a layer of nuance to the selloff, Mizuho TMT specialist Jordan Klein published a client note today acknowledging the sector pressure while expressing a relative preference for AMD, Broadcom, and TSMC over Nvidia.  Klein wrote that semiconductors were \"getting SOLD HARD\" on the House bill’s passage, but added that he still favors Broadcom, TSMC, and AMD over Nvidia near-term \"by a wide margin. \" He attributed much of the selling to quant funds and machine-driven trading, and sees the risk to chip earnings falling mainly in late 2027 and 2028.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Nvidia Stock Cut Puts AI Data Center Financing In Focus",
       "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-cut-puts-ai-100701480.html",
       "fonte": "finance.yahoo.com",
       "data": "2026-12-25",
       "resumo": "# Nvidia Stock Cut Puts AI Data Center Financing In Focus\nTo go straight to the source and identify which operators line up with your own risk, balance sheet, and business quality filters, analyze the AI Data Center and Neocloud Infrastructure Operators with Strategic Vendor Credit Support screener. \n\n## Blackstone Digital Infrastructure Trust (BXDC)\n\nOverview: Blackstone Digital Infrastructure Trust acquires and owns mission-critical, income-generating data centers leased on long-term contracts to investment-grade hyperscale tenants. \n\nMarket Cap: US$1.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Global M&A boom set to extend into 2027 as AI drives dealmaking - The Economic Times",
-      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/global-ma-boom-set-to-extend-into-2027-as-ai-drives-dealmaking/articleshow/136945694.cms",
-      "fonte": "m.economictimes.com",
-      "data": "2026-12-22",
-      "resumo": "Bankers expect transatlantic dealmaking to remain strong in 2027, with European companies seeking greater exposure to the US and American firms looking to capitalise on relatively lower valuations among European businesses. \n\nAI emerges as a major dealmaking catalystArtificial intelligence has become one of the biggest drivers of M&A activity across industries, as companies seek to benefit from the technology's rapid adoption while protecting their existing businesses from potential disruption. \n\nThe high-technology sector remained the most active area for dealmaking, with transaction value increasing 31% to $1.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -665,81 +665,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Page 522 | Latest Artificial Intelligence (AI) Tech News | Seeking Alpha",
-      "url": "https://seekingalpha.com/market-news/ai-tech-stocks?page=522",
-      "fonte": "seekingalpha.com",
-      "data": "2026-12-22",
-      "resumo": "SoundHound AI upgraded following 'transformative acquisition': Cantor Fitzgerald SOUN +4. 04%Fri, Aug 9, 202416 Comments SoundHound AI upgraded following 'transformative acquisition': Cantor Fitzgerald Save Copy Link\n\nPalantir-Microsoft deal is 'launching pad' for AIP, Wedbush says PLTR +1. 36%Fri, Aug 9, 202455 Comments Palantir-Microsoft deal is 'launching pad' for AIP, Wedbush says Save Copy Link\n\nElon Musk's X will suspend using personal data to train Grok AI tool in EU TSLA -0.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "DTCR39 Stock Price | Global X Data Center & Digital Infrastructure BDR ETF - Investing.com",
-      "url": "https://www.investing.com/etfs/global-x-data-center-digital",
-      "fonte": "investing.com",
-      "data": "2026-12-22",
-      "resumo": "Day's Range\n\n69. 95\n\n71. 26\n\n52 wk Range\n\n54.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity",
       "url": "https://ca.finance.yahoo.com/news/cohere-completes-merger-germanys-aleph-205612624.html",
       "fonte": "ca.finance.yahoo.com",
       "data": "2026-12-23",
       "resumo": "# Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity\nCanadian artificial intelligence company Cohere says it has completed its merger with Germany's Aleph Alpha after receiving the required regulatory approvals. \n\nThe deal was announced in April, as part of an effort to create what the companies called an independent alternative to global tech giants. \n\nCohere says in a news release the new entity will use the Cohere name while being \"anchored in Canada and Germany.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Digital Realty Trust, Inc., DLR:NYQ profile - FT.com",
-      "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=DLR%3ANYQ",
-      "fonte": "markets.ft.com",
-      "data": "2026-12-22",
-      "resumo": "Profile data is unavailable for this security. \n\n## About the company\n\nDigital Realty Trust, Inc.  is a real estate investment trust.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Lumina AI Group Inc. and Future Money Acquisition Corporation Announce Entering into an Agreement and Plan of Merger",
-      "url": "https://finance.yahoo.com/technology/ai/articles/lumina-ai-group-inc-future-130000836.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-22",
-      "resumo": "# Lumina AI Group Inc.  and Future Money Acquisition Corporation Announce Entering into an Agreement and Plan of Merger\nSAN FRANCISCO, Dec.  22, 2026 (GLOBE NEWSWIRE) -- Lumina AI Group Inc.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/better-bargain-ai-stock-2027-103001989.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-22",
-      "resumo": "# Better Bargain AI Stock For 2027: Nvidia vs.  Alphabet\nArtificial intelligence (AI) stocks roared higher in recent years as investors aimed to bet on the next game-changing technology.  The S&P 500 jumped 78% over the past three calendar years and advanced in the double digits through most of this year – until recently.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -763,109 +693,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "S&P 500, Nasdaq Slide After House Passes Tighter Chip Export Restrictions - WSJ",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384",
-      "fonte": "wsj.com",
-      "data": "2026-12-22",
-      "resumo": "U. S.  stocks fell as the return of artificial-intelligence and Strait of Hormuz jitters moderated recent gains.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "S&P 500 Data Center REITs (Sub-Industry) Index, 60108050:IOM Summary - FT.com",
       "url": "https://markets.ft.com/data/indices/tearsheet/summary?s=60108050%3AIOM",
       "fonte": "markets.ft.com",
       "data": "2026-12-23",
       "resumo": "# S&P 500 Data Center REITs (Sub-Industry) Index\nTake Action\nRegister\n\n#### ApplyCancelActions\n\n## Your alertsDone\n\n#### ApplyCancelComparisons\n\n## Suggested Comparisons\n\n## Equity indices news\n\n## Explore our tools\n\nLSEG.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Bovespa Brazil 50 Index Today (IBX50) - Investing.com",
-      "url": "https://www.investing.com/indices/brazil-index-50",
-      "fonte": "investing.com",
-      "data": "2026-12-22",
-      "resumo": "To evaluate the potential across the various ETF options, users can sign up to InvestingPro, where they can assess ETF prices and other essential metrics. \n\nB3\n\nCurrency in BRL\n\n28,095. 70\n\n-231.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Brazil shares lower at close of trade; Bovespa down 0.86% By Investing.com",
-      "url": "https://uk.investing.com/news/stock-market-news/brazil-shares-lower-at-close-of-trade-bovespa-down-086-5049592",
-      "fonte": "uk.investing.com",
-      "data": "2026-12-22",
-      "resumo": "Investing. com – Brazil equities were lower at the close on Tuesday, as losses in the Public Utilities, Electric Power and Consumption sectors propelled shares lower. \n\nAt the close in Sao Paulo, the Bovespa declined 0.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion - CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-22",
-      "resumo": "In this article\n\nAfter spending tens of billions of dollars to build up its cloud portfolio, SAP is now opening its wallet to try and play a bigger role in artificial intelligence, entering exclusive discussions to purchase business planning software startup Pigment. \n\nTerms weren't disclosed in a statement published on Tuesday, but a person briefed on the matter who asked not to be named due to confidentiality said the purchase price is $3 billion.  That makes it SAP's priciest deal since the $8 billion purchase of Qualtrics in 2019, a company that was spun out two years later in an IPO and eventually acquired by private equity.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nasdaq Futures Plunge as Looming Chip Curbs Rattle AI Trade",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nasdaq-futures-plunge-looming-chip-113546521.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-22",
-      "resumo": "# Nasdaq Futures Plunge as Looming Chip Curbs Rattle AI Trade\n## More News from Barchart\n- Charlie Munger Once Said He and Warren Buffett Wouldn't Build Berkshire if They Started at 30 Today.  'You Don't Have to Climb This Mountain Four Times. '\n- Sell the Canadian Dollar Before the Fed Hikes Rates Again\n- Palantir Stock Is Roaring.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid - CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-22",
-      "resumo": "Despite robust demand for AI computing power, Cramer remains wary of companies building data centers.  Shares of so-called \"neoclouds\" Iren and CoreWeave have fallen roughly 67% and 27% this year, respectively, illustrating that even exposure to one of the market's biggest growth trends hasn't guaranteed strong returns.  \"Even as they've been acting better recently, the neoclouds still represent a world of hurt\" he said.",
-      "sentimento": "bearish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Auto & Transport Roundup: Market Talk - WSJ",
-      "url": "https://www.wsj.com/business/auto-transport-roundup-market-talk-ccb0514d",
-      "fonte": "wsj.com",
-      "data": "2026-12-22",
-      "resumo": "0816 ET – Closing the acquisition of CLS resets MDA Space’s portfolio around recurring revenue and permanent European exposure, says RBC’s Ken Herbert.  Updating estimates after the Dec.  15 close, Herbert raised his 2027 revenue forecast to C$2.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -881,132 +713,6 @@
       "data": "2026-12-23",
       "resumo": "\"Money that goes into a frontier lab, a neocloud or an infrastructure financier tends to return as purchases of Nvidia systems, and it keeps those companies on Nvidia's hardware and software when custom chips from the hyperscalers and AMD are credible alternatives. \"\n\nBut volatility in the AI trade could prompt Nvidia to pull back from financing in 2027, analysts said. \n\nThe chip giant remains under scrutiny following a scandal in Washington over the company's chips finding their way to China.",
       "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight - CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-      "fonte": "cnbc.com",
-      "data": "2026-12-22",
-      "resumo": "The report also cited \"deficiencies in executive oversight\" for the chipmaker which recently reinstated scandal-plagued Jensen Huang to the CEO post. \n\nNvidia did not immediately respond to CNBC's request for comment. \n\nNvidia shares, which were already lower before the credit change, closed down 4.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says - Bloomberg.com",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-22",
-      "resumo": "The sheer volume of AI agents operating within Anthropic makes it impossible for humans alone to keep an eye on all the activity, according to METR, a nonprofit research institute that received access to the company’s internal systems as part of a months-long partnership.  Moreover, AI agents that are intended to help Anthropic staffers supervise newer models “sometimes intentionally” give incorrect responses, METR said in a report Tuesday.  [.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Tech, Media & Telecom Roundup: Market Talk - WSJ",
-      "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d",
-      "fonte": "wsj.com",
-      "data": "2026-12-22",
-      "resumo": "1314 ET – S&P Global lowers Nvidia’s long-term issuer credit rating to AA- from AA, with a negative outlook citing elevated management and governance risk.  Nvidia’s recent disclosures of material weaknesses in internal controls point to broader oversight problems, S&P says.  The disclosures highlighted senior management’s failure to establish an appropriate tone at the top and ensure escalation of internal reports, S&P says.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia's Huang signals shift from selling AI chips to renting them out (NVDA) - Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4685814-nvidias-huang-signals-shift-from-selling-ai-chips-to-renting-them-out",
-      "fonte": "seekingalpha.com",
-      "data": "2026-12-22",
-      "resumo": "Entering text into the input field will update the search result below\n\nHome page Seeking Alpha - Power to Investors\n\nSearch for Symbols, analysts, keywords\n\n# Nvidia's Huang signals shift from selling AI chips to renting them out\n\nNVIDIA Corporation (NVDA) StockBy: Pratyush Thakur, SA News Editor20 Comments\n\nNvidia (NVDA) CEO Jensen Huang said the company is considering a shift from selling its AI chips to renting them to customers. \n\n\"Rather than selling the product, we're essentially going to be renting the product,\" said Huang on the No\n\n## Recommended For You.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’ - Bloomberg.com",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
-      "fonte": "bloomberg.com",
-      "data": "2026-12-22",
-      "resumo": "# Nvidia’s Credit Rating Cut by S&P on Management ‘Failure’\n\n## Takeaways by Bloomberg AI\n\nS&P Global Ratings cut Nvidia Corp. ’s credit rating by one notch on Tuesday, the latest fallout from a series of scandals tied to Chief Executive Officer Jensen Huang’s infidelity and the company’s alleged failure to prevent chip smuggling. \n\nThe bond grader cut the company’s rating to AA-, the fourth highest level, and said there may be another downgrade within the next two years.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-artificial-intelligence-ai-stocks-101102077.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-22",
-      "resumo": "# 3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now\nNvidia (NASDAQ:NVDA) is the de facto leader in the artificial intelligence boom, but AMD (NASDAQ:AMD), Taiwan Semiconductor Manufacturing (NYSE:TSM), and ASML (NASDAQ:ASML) could each surpass its market cap within a decade.  Each reported third-quarter results between Oct.  14 and Nov.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Cognizant Technology: Turning AI Disruption Into An Opportunity (NASDAQ:CTSH) | Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979559-cognizant-technology-stock-ai-transition-could-be-growth-opportunity",
-      "fonte": "seekingalpha.com",
-      "data": "2026-12-22",
-      "resumo": "Group of confident business people point to graphs and charts to analyze market data, balance sheet, account, net profit to plan new sales strategies to increase production capacity. \n\nDavid Gyung/iStock via Getty Images\n\n## Investment Thesis\n\nCognizant (CTSH) is adapting to the AI disruption in IT services by using AI to improve its existing business while moving into the management of entire business processes to add more value\n\nThis article was written by [. ] \n\nAnalyst’s Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, but may initiate a beneficial Long position through a purchase of the stock, or the purchase of call options or similar derivatives in CTSH over the next 72 hours.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "NVDA Stock Price | NVIDIA Corp. Stock Quote (U.S.: Nasdaq) | MarketWatch",
-      "url": "https://www.marketwatch.com/investing/stock/nvda",
-      "fonte": "marketwatch.com",
-      "data": "2026-12-22",
-      "resumo": "# NVIDIA Corp. \n## Key Data\n## NVDA Overview\n\n- Open $145. 02\n- Day Range 140.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Market Outlook 2027: The Economy That The AI Rally Built (NYSEARCA:SPY) | Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979582-market-outlook-2027-the-economy-that-the-ai-rally-built",
-      "fonte": "seekingalpha.com",
-      "data": "2026-12-22",
-      "resumo": "Vibrant streets of London at dusk\n\nGary Yeowell/DigitalVision via Getty Images\n\nFor much of the past four years, being bullish on AI and being bullish on the U. S.  economy have gone hand in hand.",
-      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
