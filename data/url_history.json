@@ -430,5 +430,21 @@
   "https://finance.yahoo.com/quote/AI/latest-news": {
     "hash": "04865220c09000e8f6f8f109978544d8",
     "visto_em": "2026-12-30"
+  },
+  "https://seekingalpha.com/symbol/TSM": {
+    "hash": "7f4c15d64af7c8f8262fd112a4321a46",
+    "visto_em": "2026-12-30"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/three-growth-stocks-watch-2027-132706610.html": {
+    "hash": "254913765da0337f63011719fcd47ffd",
+    "visto_em": "2026-12-30"
+  },
+  "https://www.wsj.com/finance/stocks?page=1": {
+    "hash": "89ce1c34a48bd740a77063dc6d45f2de",
+    "visto_em": "2026-12-30"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/two-stocks-nasdaqs-142-rally-171125256.html": {
+    "hash": "84098dd156b21fcb6b3a8b969ca33f6c",
+    "visto_em": "2026-12-30"
   }
 }
