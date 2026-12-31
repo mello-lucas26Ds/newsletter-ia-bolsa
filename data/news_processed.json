@@ -2,10 +2,80 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-31",
-    "total_noticias": 42,
-    "gerado_em": "2026-12-31T10:07:59.438691"
+    "total_noticias": 47,
+    "gerado_em": "2026-12-31T17:42:57.488472"
   },
   "noticias": [
+    {
+      "titulo": "NVIDIA (NVDA) Stock Price, Quote, News & History | Benzinga",
+      "url": "https://www.benzinga.com/quote/NVDA",
+      "fonte": "benzinga.com",
+      "data": "2026-12-28",
+      "resumo": "Other companies in NVIDIA’s space includes: Broadcom Inc (NASDAQ:AVGO), Taiwan Semiconductor Manufacturing Co Ltd (NYSE:TSM), SK hynix Inc (NASDAQ:SKHY), Micron Technology Inc (NASDAQ:MU) and Advanced Micro Devices Inc (NASDAQ:AMD). \n\nNVIDIA has a consensus price target of $228. 49.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Ardent Health News Today (ARDT) - Investing.com",
+      "url": "https://www.investing.com/equities/ardent-health-partners-llc-news/5",
+      "fonte": "investing.com",
+      "data": "2026-12-24",
+      "resumo": "+57%, +46%, +35% upside: Our AI’s top 5 tech picks to ride Wall Street’s reboundInvesting. com — Tech stocks are roaring back to life this morning with Nasdaq 100 futures jumping over 3%, as buyers rush to scoop. ByInvesting.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "2 AI Stocks Crushing the S&P 500 in 2026 With Massive Upside Ahead",
+      "url": "https://au.finance.yahoo.com/news/2-ai-stocks-crushing-p-190000803.html",
+      "fonte": "au.finance.yahoo.com",
+      "data": "2026-12-30",
+      "resumo": "# 2 AI Stocks Crushing the S&P 500 in 2026 With Massive Upside Ahead\nThis has been a positive year for U. S.  equities, with the broader S&P 500 up about 8% so far.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Ouch: Nvidia Dead Money “for the Next Two Quarters,” per Bryn Talkington. Cheaper Entry Point Incoming?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ouch-nvidia-dead-money-next-110828103.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-31",
+      "resumo": "# Ouch: Nvidia Dead Money “for the Next Two Quarters,” per Bryn Talkington.  Cheaper Entry Point Incoming. \n## Key Takeaways\n- Nvidia (NVDA) closed at $136.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Should You Invest in the iShares U.S. Digital Infrastructure and Real Estate ETF (IDGT)?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/invest-ishares-u-digital-infrastructure-102002307.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-31",
+      "resumo": "# Should You Invest in the iShares U. S.  Digital Infrastructure and Real Estate ETF (IDGT).",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",

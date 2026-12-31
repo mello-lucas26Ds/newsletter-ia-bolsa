@@ -2,16 +2,30 @@
   "meta": {
     "versao": "1.0",
     "data": "2026-12-31",
-    "total_noticias": 8,
-    "gerado_em": "2026-12-31T10:07:59.437484"
+    "total_noticias": 5,
+    "gerado_em": "2026-12-31T17:42:57.487288"
   },
   "noticias": [
     {
-      "titulo": "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
-      "fonte": "finance.yahoo.com",
+      "titulo": "NVIDIA (NVDA) Stock Price, Quote, News & History | Benzinga",
+      "url": "https://www.benzinga.com/quote/NVDA",
+      "fonte": "benzinga.com",
+      "data": "2026-12-28",
+      "resumo": "Other companies in NVIDIA’s space includes: Broadcom Inc (NASDAQ:AVGO), Taiwan Semiconductor Manufacturing Co Ltd (NYSE:TSM), SK hynix Inc (NASDAQ:SKHY), Micron Technology Inc (NASDAQ:MU) and Advanced Micro Devices Inc (NASDAQ:AMD). \n\nNVIDIA has a consensus price target of $228. 49.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Ardent Health News Today (ARDT) - Investing.com",
+      "url": "https://www.investing.com/equities/ardent-health-partners-llc-news/5",
+      "fonte": "investing.com",
       "data": "2026-12-24",
-      "resumo": "## Trump reportedly will sign sweeping AI chips export bill\n  \n  President Trump signaled Thursday that he would sign, rather than veto, legislation tightening export controls on advanced AI chips, following bipartisan scrutiny of how the administration handled allegations that Nvidia's (\n  \n  NVDA) technology has been illegally diverted to China. \n  \n  \"I think it's a bill that can cause lots of problems but I'm going to sign it,\" Trump said to\n  \n  NBC News in a phone interview.  \"I'm not going to do a veto.",
+      "resumo": "+57%, +46%, +35% upside: Our AI’s top 5 tech picks to ride Wall Street’s reboundInvesting. com — Tech stocks are roaring back to life this morning with Nasdaq 100 futures jumping over 3%, as buyers rush to scoop. ByInvesting.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -21,12 +35,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "AI Inc Earnings - Investing.com NG",
-      "url": "https://ng.investing.com/equities/ai-inc-earnings",
-      "fonte": "ng.investing.com",
-      "data": "2026-12-25",
-      "resumo": "Fair Value An estimate of a AI Inc's true price based on valuation models like discounted cash flow, peer valuation multiples, and dividend discount models.  Unlock Value Day's Range 247. 0 255.",
-      "sentimento": "neutral",
+      "titulo": "2 AI Stocks Crushing the S&P 500 in 2026 With Massive Upside Ahead",
+      "url": "https://au.finance.yahoo.com/news/2-ai-stocks-crushing-p-190000803.html",
+      "fonte": "au.finance.yahoo.com",
+      "data": "2026-12-30",
+      "resumo": "# 2 AI Stocks Crushing the S&P 500 in 2026 With Massive Upside Ahead\nThis has been a positive year for U. S.  equities, with the broader S&P 500 up about 8% so far.",
+      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
@@ -35,53 +49,11 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook - WSJ",
-      "url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108",
-      "fonte": "wsj.com",
+      "titulo": "Ouch: Nvidia Dead Money “for the Next Two Quarters,” per Bryn Talkington. Cheaper Entry Point Incoming?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ouch-nvidia-dead-money-next-110828103.html",
+      "fonte": "finance.yahoo.com",
       "data": "2026-12-31",
-      "resumo": "The market’s roaring artificial-intelligence boom started to sputter in 2026.  Wall Street is betting that stocks can pick up speed in the new year. \n\nThe AI trade had long been volatile, but this past year marked a turning point.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Analysis-AI trade faces tougher test as investors seek winners beyond tech in 2027 By Reuters",
-      "url": "https://www.investing.com/news/stock-market-news/analysisai-trade-faces-tougher-test-as-investors-seek-winners-beyond-tech-in-2027-5105855",
-      "fonte": "investing.com",
-      "data": "2026-12-29",
-      "resumo": "Technology exchange-traded funds attracted $91 billion in net inflows during 2026, more than double the previous year’s total, reflecting continued investor appetite for AI-related investments, according to a report from BlackRock earlier this month. \n\nWhile AI is beginning to deliver some productivity gains beyond the tech sector, evidence that those gains are boosting corporate profits remains limited.  Roughly two-thirds of S&P 500 companies discussed AI on earnings calls, but only 2% quantified its impact during the second-quarter earnings season, J.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "NASDAQ Composite News (IXIC) - Investing.com",
-      "url": "https://www.investing.com/indices/nasdaq-composite-news/106",
-      "fonte": "investing.com",
-      "data": "2026-12-29",
-      "resumo": "+80%, +55%: Earnings beats, upgrades keep these AI-picked mid-cap stocks climbingInvesting. com — November delivered a sobering reality check for markets, as a mid-month tech rout left the Nasdaq down -3. 8%, the.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Opinion: “The Easy Money in AI Has Been Made,” per Steve Eisman. Nvidia Holders Need a Second Act",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-easy-money-ai-made-105113472.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-29",
-      "resumo": "# Opinion: “The Easy Money in AI Has Been Made,” per Steve Eisman.  Nvidia Holders Need a Second Act\n## Key Takeaways\n- Nvidia (NVDA) faces slowing expected earnings growth as investor Steve Eisman warns that the first phase of the AI investment boom is over. \n- One Big Tech customer expects quarterly capital expenditures to exceed $50 billion, while another reported negative third-quarter free cash flow.",
+      "resumo": "# Ouch: Nvidia Dead Money “for the Next Two Quarters,” per Bryn Talkington.  Cheaper Entry Point Incoming. \n## Key Takeaways\n- Nvidia (NVDA) closed at $136.",
       "sentimento": "neutral",
       "tags": [
         "AI",
@@ -91,26 +63,12 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "Ibovespa deve fechar ano no azul, mas distante dos 200 mil pontos e com desafios em 2027 Por Reuters",
-      "url": "https://br.investing.com/news/stock-market-news/ibovespa-deve-fechar-ano-no-azul-mas-distante-dos-200-mil-pontos-e-com-desafios-em-2027-2162216",
-      "fonte": "br.investing.com",
-      "data": "2026-12-29",
-      "resumo": "Para o executivo, as ações brasileiras estão bastante baratas, mas não sem razão.  \"Se você não tiver o suporte do cenário macroeconômico, é mais difícil para as empresas desempenharem bem. \"\n\nO ano de 2026 foi marcado por forte volatilidade na B3, com nova guerra no Oriente Médio, avanços e preocupações na área de inteligência artificial e eleições no Brasil entre os principais focos de atenções.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia Is “a True Show Me Story.” Its Low Multiple Won’t Lift Until Next Year’s Estimates Show Up in Earnings",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-true-show-story-low-213806214.html",
+      "titulo": "Should You Invest in the iShares U.S. Digital Infrastructure and Real Estate ETF (IDGT)?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/invest-ishares-u-digital-infrastructure-102002307.html",
       "fonte": "finance.yahoo.com",
-      "data": "2026-12-29",
-      "resumo": "# Nvidia Is “a True Show Me Story. ” Its Low Multiple Won’t Lift Until Next Year’s Estimates Show Up in Earnings\n## Key Takeaways\n- Nvidia trades at 9. 8x forward earnings.",
-      "sentimento": "neutral",
+      "data": "2026-12-31",
+      "resumo": "# Should You Invest in the iShares U. S.  Digital Infrastructure and Real Estate ETF (IDGT).",
+      "sentimento": "bullish",
       "tags": [
         "AI",
         "Market"
