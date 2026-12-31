@@ -1,84 +1,4 @@
 {
-  "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html": {
-    "hash": "b331177acc2d2699b2a4534c80ef5797",
-    "visto_em": "2026-12-23"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/nasdaq-futures-plunge-looming-chip-113546521.html": {
-    "hash": "fb35be94549be4be4e19babc3321ec0b",
-    "visto_em": "2026-12-23"
-  },
-  "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html": {
-    "hash": "96fda861a65bb0a29209afdcae0afb67",
-    "visto_em": "2026-12-23"
-  },
-  "https://www.wsj.com/business/auto-transport-roundup-market-talk-ccb0514d": {
-    "hash": "1b11adc557a7f9eff7d778e2eed53e02",
-    "visto_em": "2026-12-23"
-  },
-  "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html": {
-    "hash": "f0accb48896ea96f0a91f9f9451066cd",
-    "visto_em": "2026-12-23"
-  },
-  "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html": {
-    "hash": "6ee3cc25d7592cf2e32c7d142c85bd19",
-    "visto_em": "2026-12-23"
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns": {
-    "hash": "eed2987f3f3d9002868b01f340722fd8",
-    "visto_em": "2026-12-23"
-  },
-  "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d": {
-    "hash": "c4c9650f4b867e59b14820d8dc0d55f5",
-    "visto_em": "2026-12-23"
-  },
-  "https://seekingalpha.com/news/4685814-nvidias-huang-signals-shift-from-selling-ai-chips-to-renting-them-out": {
-    "hash": "1f47b0d0770b453fdbd3d14b21147f8c",
-    "visto_em": "2026-12-23"
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure": {
-    "hash": "d05c745bd92a6870a348a1f1a7ea028e",
-    "visto_em": "2026-12-23"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/lumina-ai-group-inc-future-130000836.html": {
-    "hash": "3054378f8751846ec3b8e03e0706141a",
-    "visto_em": "2026-12-23"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/better-bargain-ai-stock-2027-103001989.html": {
-    "hash": "bd8d7a76d8521f766f5c565d5fca1a6a",
-    "visto_em": "2026-12-23"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/5-best-ai-stocks-buy-003937841.html": {
-    "hash": "b1ddfc997095a1242222f669b01bd2a6",
-    "visto_em": "2026-12-23"
-  },
-  "https://markets.ft.com/data/etfs/tearsheet/summary?s=DTCR%3ANMQ%3AUSD": {
-    "hash": "2ba9d6ee7a0350aae6ad66a443dedafd",
-    "visto_em": "2026-12-23"
-  },
-  "https://finance.yahoo.com/real-estate/articles/3-data-center-reits-watch-171200511.html?fr=sycsrp_catchall": {
-    "hash": "9a563103d4d59fd129518bfce118e0bb",
-    "visto_em": "2026-12-23"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-data-150829418.html?fr=sycsrp_catchall": {
-    "hash": "83af39c5710bc28b8d0c6919f5a495eb",
-    "visto_em": "2026-12-23"
-  },
-  "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384": {
-    "hash": "c87c7bf814189c6958398a07984364f5",
-    "visto_em": "2026-12-23"
-  },
-  "https://markets.ft.com/data/indices/tearsheet/summary?s=60108050%3AIOM": {
-    "hash": "2afcc44dceb0b555e76cedf23268416e",
-    "visto_em": "2026-12-23"
-  },
-  "https://www.investing.com/indices/brazil-index-50": {
-    "hash": "4957d83a363b835c463000d54b0a1d44",
-    "visto_em": "2026-12-23"
-  },
-  "https://uk.investing.com/news/stock-market-news/brazil-shares-lower-at-close-of-trade-bovespa-down-086-5049592": {
-    "hash": "1e07cad643b5d2a9153e09ee22138686",
-    "visto_em": "2026-12-23"
-  },
   "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main&eafs_enabled=false": {
     "hash": "ccba9382b0b5dd380d6a93b4acae9ebb",
     "visto_em": "2026-12-24"
@@ -446,5 +366,37 @@
   "https://finance.yahoo.com/markets/stocks/articles/two-stocks-nasdaqs-142-rally-171125256.html": {
     "hash": "84098dd156b21fcb6b3a8b969ca33f6c",
     "visto_em": "2026-12-30"
+  },
+  "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html": {
+    "hash": "63f7d1fa636342d89e166f36e20650f8",
+    "visto_em": "2026-12-31"
+  },
+  "https://ng.investing.com/equities/ai-inc-earnings": {
+    "hash": "61c56d39be0eccbdbc5156beaa85db86",
+    "visto_em": "2026-12-31"
+  },
+  "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108": {
+    "hash": "6ec73bdf38dd1e600ce4166352252ad8",
+    "visto_em": "2026-12-31"
+  },
+  "https://www.investing.com/news/stock-market-news/analysisai-trade-faces-tougher-test-as-investors-seek-winners-beyond-tech-in-2027-5105855": {
+    "hash": "8942ecd79234373b79448cfc41a2c529",
+    "visto_em": "2026-12-31"
+  },
+  "https://www.investing.com/indices/nasdaq-composite-news/106": {
+    "hash": "106cd5baa96605d21082971e655423ce",
+    "visto_em": "2026-12-31"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/opinion-easy-money-ai-made-105113472.html": {
+    "hash": "f3d5abb17515e158dce2fa5d05093953",
+    "visto_em": "2026-12-31"
+  },
+  "https://br.investing.com/news/stock-market-news/ibovespa-deve-fechar-ano-no-azul-mas-distante-dos-200-mil-pontos-e-com-desafios-em-2027-2162216": {
+    "hash": "17db82f29764b839681a3f85be65cf43",
+    "visto_em": "2026-12-31"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/nvidia-true-show-story-low-213806214.html": {
+    "hash": "44829565c5efc6b7b2749e5cfbf15ee6",
+    "visto_em": "2026-12-31"
   }
 }
