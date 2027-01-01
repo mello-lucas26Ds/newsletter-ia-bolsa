@@ -2,10 +2,66 @@
   "meta": {
     "versao": "1.0",
     "data": "2027-01-01",
-    "total_noticias": 42,
-    "gerado_em": "2027-01-01T10:38:59.116384"
+    "total_noticias": 46,
+    "gerado_em": "2027-01-01T17:56:56.183275"
   },
   "noticias": [
+    {
+      "titulo": "AI-driven megadeals push global M&A above $5tn<br>2026年全球并购突破5万亿美元，AI革命带热巨额交易 - FT中文网",
+      "url": "https://cn.ft.com/interactive/42597b8f-3f5a-413d-ab12-3b95c2cda3ad/ce",
+      "fonte": "cn.ft.com",
+      "data": "2026-12-29",
+      "resumo": "Dealmaking topped $5. 1tn in 2026 for the second time on record, as corporate America seized on the AI revolution and a favourable antitrust regime in Washington to push through a succession of bumper transactions. \n\n2026年，全球并购交易总额超过5.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "3 UK AI Stocks Retail Investors Are Watching For Earnings Growth",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3-uk-ai-stocks-retail-120905339.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-30",
+      "resumo": "Simply Wall St. \n\n# 3 UK AI Stocks Retail Investors Are Watching For Earnings Growth\n\nThe UK is being pulled in two directions at once, with an AI investment boom helping power growth while households wrestle with higher energy bills and stubbornly weak real wages.  That mix is reshaping which stocks feel the tailwind and which carry more risk.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "The AI graveyard: a running list of projects and startups that didn't make it | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "fonte": "techcrunch.com",
+      "data": "2026-12-31",
+      "resumo": "# Character. ai\nBut it wasn’t enough.  The company filed for bankruptcy in early October, citing legal, regulatory, and operational headwinds.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "TSMC Lost 23% in 3 Months. Its January 14 Report Has to Show AI Orders Still Hold",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-lost-23-3-months-102447507.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-29",
+      "resumo": "# TSMC Lost 23% in 3 Months.  Its January 14 Report Has to Show AI Orders Still Hold\n## Key Takeaways\n- TSMC stock fell 22. 8% over three months, even as November revenue rose 63.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "AI投資迎來獲利驗證年，2027年資金尋覓科技股以外新贏家",
       "url": "https://tw.stock.yahoo.com/news/ai%E6%8A%95%E8%B3%87%E8%BF%8E%E4%BE%86%E7%8D%B2%E5%88%A9%E9%A9%97%E8%AD%89%E5%B9%B4-2027%E5%B9%B4%E8%B3%87%E9%87%91%E5%B0%8B%E8%A6%93%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%A5%E5%A4%96%E6%96%B0%E8%B4%8F%E5%AE%B6-010010615.html",
