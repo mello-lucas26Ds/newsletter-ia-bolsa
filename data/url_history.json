@@ -1,76 +1,4 @@
 {
-  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main&eafs_enabled=false": {
-    "hash": "ccba9382b0b5dd380d6a93b4acae9ebb",
-    "visto_em": "2026-12-24"
-  },
-  "https://www.wsj.com/podcasts/minute-briefing/tech-shares-drive-broad-stock-rally/77ad8814-c5bd-4d14-b837-e79a0824b965": {
-    "hash": "d08d3dced1f86b09001f04d0ef688588",
-    "visto_em": "2026-12-24"
-  },
-  "https://finance.yahoo.com/markets/stocks/articles/ai-capex-half-p-earnings-155208851.html": {
-    "hash": "d48de59dd9d0076754ae559c0459740f",
-    "visto_em": "2026-12-24"
-  },
-  "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce?eafs_enabled=false": {
-    "hash": "a29beaf3601a145c9f3d7498806376b3",
-    "visto_em": "2026-12-24"
-  },
-  "https://www.investing.com/equities/essex-angel-capital-inc-earnings": {
-    "hash": "c68cf6fb72d756c0d995208cfffe976c",
-    "visto_em": "2026-12-24"
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum?srnd=phx-india": {
-    "hash": "b9c4400d1e17aa61d4ed38c7efac015b",
-    "visto_em": "2026-12-24"
-  },
-  "https://www.investing.com/equities/potentially-ai-earnings": {
-    "hash": "8849d87e7c896522e22ed372f76e6e0a",
-    "visto_em": "2026-12-24"
-  },
-  "https://sg.finance.yahoo.com/news/tech-firms-resume-gains-fresh-024656678.html": {
-    "hash": "9dce70d73aa7d00b67dc17995d72bc9a",
-    "visto_em": "2026-12-24"
-  },
-  "https://uk.investing.com/equities/digico-infrastructure-reit": {
-    "hash": "98249ca6ff1dab890f4707b94387f7b5",
-    "visto_em": "2026-12-24"
-  },
-  "https://markets.ft.com/data/equities/tearsheet/profile?s=DLR%3ANYQ": {
-    "hash": "0e40cb69f94a59b42995eec51c8eeccd",
-    "visto_em": "2026-12-24"
-  },
-  "https://www.investing.com/etfs/global-x-data-center-digital": {
-    "hash": "42db79c14737c62647a590190eecb504",
-    "visto_em": "2026-12-24"
-  },
-  "https://ca.finance.yahoo.com/news/cohere-completes-merger-germanys-aleph-205612624.html": {
-    "hash": "5b7a3590430b595901cd4e2a0442bb2f",
-    "visto_em": "2026-12-24"
-  },
-  "https://www.investing.com/equities/ai-infra-acquisition-earnings": {
-    "hash": "3d5863c4a62008e91ef19820d4dcff91",
-    "visto_em": "2026-12-24"
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-touts-13-billion-hugging-face-deal-amid-huang-scrutiny?srnd=phx-finance-corporate-finance": {
-    "hash": "2a20185f406724bde5050a3d04aa104a",
-    "visto_em": "2026-12-24"
-  },
-  "https://www.bloomberg.com/quote/EQIX:US": {
-    "hash": "304a1ca559f4224d112c355ff27defff",
-    "visto_em": "2026-12-24"
-  },
-  "https://www.investing.com/equities/taiwan-semicond.manufacturing-co-earnings": {
-    "hash": "339f9101688b75e41c0a2dcbbc9943e0",
-    "visto_em": "2026-12-24"
-  },
-  "https://ft.com/content/c089cba1-d02f-4198-b13a-80534995808b": {
-    "hash": "4071cd21efcc6a955ee6c798c223abc4",
-    "visto_em": "2026-12-24"
-  },
-  "https://in.investing.com/equities/taiwan-semicond.manufacturing-co-earnings": {
-    "hash": "a8b7a2981bc5ce08e7a17b3d90f9c851",
-    "visto_em": "2026-12-24"
-  },
   "https://m.economictimes.com/markets/us-stocks/wall-street-guide/global-ma-boom-set-to-extend-into-2027-as-ai-drives-dealmaking/articleshow/136945694.cms": {
     "hash": "38c0b097a918516af2323edc11a2e4f4",
     "visto_em": "2026-12-25"
@@ -418,5 +346,29 @@
   "https://finance.yahoo.com/markets/stocks/articles/invest-ishares-u-digital-infrastructure-102002307.html": {
     "hash": "5a55a7521643f783473e691f3fe8fbae",
     "visto_em": "2026-12-31"
+  },
+  "https://tw.stock.yahoo.com/news/ai%E6%8A%95%E8%B3%87%E8%BF%8E%E4%BE%86%E7%8D%B2%E5%88%A9%E9%A9%97%E8%AD%89%E5%B9%B4-2027%E5%B9%B4%E8%B3%87%E9%87%91%E5%B0%8B%E8%A6%93%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%A5%E5%A4%96%E6%96%B0%E8%B4%8F%E5%AE%B6-010010615.html": {
+    "hash": "e225d7f7e3ac12898aa700436ba3174f",
+    "visto_em": "2027-01-01"
+  },
+  "https://cn.ft.com/interactive/b191d745-e4f1-404d-aa0c-24ed6b479927/en": {
+    "hash": "3e7e25606affdb72ad2f8aa3f040cd96",
+    "visto_em": "2027-01-01"
+  },
+  "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html": {
+    "hash": "4aa3e0c4030961d861025bf2e2c5d74e",
+    "visto_em": "2027-01-01"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/opinion-nvidia-already-know-guide-153748410.html": {
+    "hash": "14a614dc19869db0f6240a99f1ae3593",
+    "visto_em": "2027-01-01"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/top-4-ai-stocks-buy-092202628.html": {
+    "hash": "b3d166bf0bc84f112c7c16175976110b",
+    "visto_em": "2027-01-01"
+  },
+  "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html": {
+    "hash": "92d70ba84fec85a867063693c7a52137",
+    "visto_em": "2027-01-01"
   }
 }
