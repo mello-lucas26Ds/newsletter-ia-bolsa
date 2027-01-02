@@ -1,52 +1,4 @@
 {
-  "https://m.economictimes.com/markets/us-stocks/wall-street-guide/global-ma-boom-set-to-extend-into-2027-as-ai-drives-dealmaking/articleshow/136945694.cms": {
-    "hash": "38c0b097a918516af2323edc11a2e4f4",
-    "visto_em": "2026-12-25"
-  },
-  "https://finance.yahoo.com/real-estate/articles/blackstone-digital-infrastructure-trust-completes-120000802.html": {
-    "hash": "a7426450919a1a18fd07277e5ab8ed4c",
-    "visto_em": "2026-12-25"
-  },
-  "https://www.benzinga.com/markets/equities/26/12/64326143/anthropic-stock-surges-ahead-of-nasdaq-100-inclusion-but-history-urges-caution": {
-    "hash": "692cae911790602251c0fa60e17c4d10",
-    "visto_em": "2026-12-25"
-  },
-  "https://sg.finance.yahoo.com/news/asian-stock-markets-head-weekend-024227165.html": {
-    "hash": "4dc1d8ad887e36401882c800c5d4e3e7",
-    "visto_em": "2026-12-25"
-  },
-  "https://www.wsj.com/market-data/stock/ai/financials": {
-    "hash": "f6612e5f0eadaf40a9ff3872bd6490b0",
-    "visto_em": "2026-12-25"
-  },
-  "https://www.investing.com/equities/china-southern-wanguo-data-center": {
-    "hash": "63a1ea7a166b5c98873f7286ec44b0aa",
-    "visto_em": "2026-12-25"
-  },
-  "https://www.investing.com/indices/us-spx-500-news/422": {
-    "hash": "274572fcc7dcc901d6b11f2c5f8b4abe",
-    "visto_em": "2026-12-25"
-  },
-  "https://seekingalpha.com/market-news/ai-tech-stocks?page=522": {
-    "hash": "818555ee6efc125fd7752b35d9733840",
-    "visto_em": "2026-12-25"
-  },
-  "https://ca.investing.com/equities/taiwan-semicond.manufacturing-co-earnings": {
-    "hash": "c9cd6bc38a9e10d29ebddd56bc485d05",
-    "visto_em": "2026-12-25"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-cut-puts-ai-100701480.html": {
-    "hash": "1d9f22f7c20099cfd6ecb83581ce3d9d",
-    "visto_em": "2026-12-25"
-  },
-  "https://seekingalpha.com/market-news/ai-tech-stocks": {
-    "hash": "016f2a16d238035f0c7061eb8d6660f8",
-    "visto_em": "2026-12-25"
-  },
-  "https://finance.yahoo.com/technology/ai/articles/nextech3d-ai-completes-acquisition-arway-184500546.html?guccounter=1": {
-    "hash": "9fad10a55354d08b9b08af14ae5222ba",
-    "visto_em": "2026-12-25"
-  },
   "https://finance.yahoo.com/real-estate/articles/zacks-analyst-blog-highlights-equinix-093900544.html": {
     "hash": "bad2c79aa78bedb92a67a129745ca04a",
     "visto_em": "2026-12-26"
@@ -386,5 +338,29 @@
   "https://finance.yahoo.com/markets/stocks/articles/tsmc-lost-23-3-months-102447507.html": {
     "hash": "47b296c01297abed6912063383ed63d3",
     "visto_em": "2027-01-01"
+  },
+  "https://www.benzinga.com/markets/private-markets/26/12/64515650/2026-is-set-to-be-one-of-mas-biggest-years-ever-as-companies-bet-big-on-growth": {
+    "hash": "561ac0d2eebccca9c0568c06b2d659b0",
+    "visto_em": "2027-01-02"
+  },
+  "https://seekingalpha.com/symbol/DTCR": {
+    "hash": "d3b4727706081857af784680f6e2ef4f",
+    "visto_em": "2027-01-02"
+  },
+  "https://m.economictimes.com/news/company/corporate-trends/india-ma-deals-2026-68-billion-sun-pharma-organon-tata-motors-iveco-adani-ports-evos-rbl-bank-bajaj-insurance-idbi-bank-coforge-rcb/articleshow/137104433.cms": {
+    "hash": "0fea29dd5bcfd12e80209c5647c95705",
+    "visto_em": "2027-01-02"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/nasdaqs-record-15-streak-faces-154220269.html": {
+    "hash": "a981475d9d76ebb4d96f5e00266dbee9",
+    "visto_em": "2027-01-02"
+  },
+  "https://finance.yahoo.com/technology/ai/articles/top-3-under-radar-ai-162102018.html": {
+    "hash": "4e47905146417bd107d4c6c7c3c32738",
+    "visto_em": "2027-01-02"
+  },
+  "https://finance.yahoo.com/markets/stocks/articles/warren-buffetts-playbook-stock-market-165001023.html": {
+    "hash": "5985d1cd6ec2df36aaa3b32d4181784d",
+    "visto_em": "2027-01-02"
   }
 }

@@ -1,11 +1,95 @@
 {
   "meta": {
     "versao": "1.0",
-    "data": "2027-01-01",
-    "total_noticias": 46,
-    "gerado_em": "2027-01-01T17:56:56.183275"
+    "data": "2027-01-02",
+    "total_noticias": 45,
+    "gerado_em": "2027-01-02T09:52:04.368830"
   },
   "noticias": [
+    {
+      "titulo": "M&A Is Heading for One of Its Biggest Years Ever as Companies Bet Big on Growth - Benzinga",
+      "url": "https://www.benzinga.com/markets/private-markets/26/12/64515650/2026-is-set-to-be-one-of-mas-biggest-years-ever-as-companies-bet-big-on-growth",
+      "fonte": "benzinga.com",
+      "data": "2026-12-30",
+      "resumo": "Global M&A activity surged in 2026 as companies pursued acquisitions to expand into new markets, secure technology capabilities and position themselves for an AI-driven economy. \n\nWorldwide deal value increased 16% year over year through Nov.  15 and is on track to reach $5.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Global X Data Center & Digital Infrastructure ETF (DTCR) Price, Quote, News & Analysis | Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/DTCR",
+      "fonte": "seekingalpha.com",
+      "data": "2026-12-28",
+      "resumo": "# DTCR - Global X Data Center & Digital Infrastructure ETF ETF Price & Overview\n## DTCR Fund Profile\nGlobal X Funds - Global X Data Center & Digital Infrastructure ETF is an exchange traded fund launched and managed by Global X Management Company LLC.  It invests in the public equity markets of global region.  The fund invests in stocks of companies operating across data center REITs and digital infrastructure companies including companies in the fields of data centers, cellular towers, and/or digital infrastructure hardware, information technology, software and services, IT services, internet services and infrastructure, co-location/data centers sectors.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "India's $68 billion deal party has a few big spenders doing most of the heavy lifting - The Economic Times",
+      "url": "https://m.economictimes.com/news/company/corporate-trends/india-ma-deals-2026-68-billion-sun-pharma-organon-tata-motors-iveco-adani-ports-evos-rbl-bank-bajaj-insurance-idbi-bank-coforge-rcb/articleshow/137104433.cms",
+      "fonte": "m.economictimes.com",
+      "data": "2026-12-28",
+      "resumo": "# Deals at home build scale and capabilities\nAcquisition activity also picked up in healthcare and technology, where companies sought to expand their reach and add new capabilities. Aster DM Healthcarecompleted its merger with Blackstone-backed Quality Care India, bringing the two hospital businesses together on a platform with more than 10,000 beds.  The combined network gives the companies greater scale as hospital operators look to add capacity and build a stronger presence across India.",
+      "sentimento": "neutral",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Nasdaq's Record 15-Year Streak Faces a Major Test",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaqs-record-15-streak-faces-154220269.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-30",
+      "resumo": "# Nasdaq's Record 15-Year Streak Faces a Major Test\nAccording to DataTrek Research, the current streak is the longest recorded in market data stretching back to 1974.  The Nasdaq's latest three-year return stands at 69. 8%, equivalent to annualized gains of approximately 19.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "My Top 3 Under-the-Radar AI Stocks for 2027",
+      "url": "https://finance.yahoo.com/technology/ai/articles/top-3-under-radar-ai-162102018.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-31",
+      "resumo": "# My Top 3 Under-the-Radar AI Stocks for 2027\nAI stocks had an up-and-down year in 2026, but look poised to rally in 2027.  While names like Nvidia (NASDAQ:NVDA) and Anthropic (NASDAQ:ANT) get a lot of attention, I wanted to look at three under-the-radar stocks that could deliver big 2027 performances.  Investors can also check out The Motley Fool Stock Advisor's recently published \"Top Stocks for 2027 and Beyond\" for more under-the-radar ideas.",
+      "sentimento": "bullish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
+    {
+      "titulo": "Warren Buffett's Playbook for Stock Market Crashes: How to Apply It to AI Stocks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffetts-playbook-stock-market-165001023.html",
+      "fonte": "finance.yahoo.com",
+      "data": "2026-12-28",
+      "resumo": "# Warren Buffett's Playbook for Stock Market Crashes: How to Apply It to AI Stocks\nAnalysts expect the S&P 500 earnings to grow by 16. 4% in 2027.  However, excluding artificial intelligence (AI) chipmakers Nvidia (NASDAQ:NVDA) and Micron Technology (NASDAQ:MU), the projected earnings growth rate drops to 9.",
+      "sentimento": "bearish",
+      "tags": [
+        "AI",
+        "Market"
+      ],
+      "score_relevancia": 5.0,
+      "tokens_usados": 0
+    },
     {
       "titulo": "AI-driven megadeals push global M&A above $5tn<br>2026年全球并购突破5万亿美元，AI革命带热巨额交易 - FT中文网",
       "url": "https://cn.ft.com/interactive/42597b8f-3f5a-413d-ab12-3b95c2cda3ad/ce",
@@ -203,20 +287,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "AI Inc Earnings - Investing.com NG",
-      "url": "https://ng.investing.com/equities/ai-inc-earnings",
-      "fonte": "ng.investing.com",
-      "data": "2026-12-25",
-      "resumo": "Fair Value An estimate of a AI Inc's true price based on valuation models like discounted cash flow, peer valuation multiples, and dividend discount models.  Unlock Value Day's Range 247. 0 255.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook - WSJ",
       "url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108",
       "fonte": "wsj.com",
@@ -320,20 +390,6 @@
       "fonte": "finance.yahoo.com",
       "data": "2026-12-30",
       "resumo": "# Three growth stocks to watch in 2027\nInvesting. com -- Screening U. S.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Stocks and Investing - The Latest Stocks and Market Data. Get Updates on U.S. Markets, World Markets, Stock Prices, Crypto and Currencies",
-      "url": "https://www.wsj.com/finance/stocks?page=1",
-      "fonte": "wsj.com",
-      "data": "2026-12-25",
-      "resumo": "By\n\nPlus, the Santa Claus Rally came early\n\nBy\n\nSpencer Jakab\n\nU. S.  stocks ended the week on a positive note, rallying on better consumer sentiment and renewed optimism around artificial intelligence.",
       "sentimento": "bullish",
       "tags": [
         "AI",
@@ -553,20 +609,6 @@
       "tokens_usados": 0
     },
     {
-      "titulo": "AI Inc Earnings Dates & Report (4388) - Investing.com UK",
-      "url": "https://uk.investing.com/equities/ai-inc-earnings",
-      "fonte": "uk.investing.com",
-      "data": "2026-12-25",
-      "resumo": "Review key figures such as the 4388 share price, 4388 EPS (earnings per share), and revenue compared against their previously forecasted numbers.  To view advanced 4388 earnings and revenue information, sign up for your very own InvestingPro account .  Advanced Earnings Insights Latest Release 10/11/2026 EPS / Forecast 3.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
       "titulo": "AI model picks top 6 stocks to own in 2027",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ai-model-picks-top-6-152932072.html",
       "fonte": "finance.yahoo.com",
@@ -586,62 +628,6 @@
       "fonte": "cnbc.com",
       "data": "2026-12-27",
       "resumo": "Santa Claus rally hopes collide with chip export concerns.  How we're positioning our portfolio Published Sun, Dec 27 20269:17 AM EST Alexa LoMonaco @in/alexa-lomonaco/ Stocks moved higher during the holiday-shortened trading week as easing U. S.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "AI Inc Earnings Date (4388) - Investing.com Canada",
-      "url": "https://ca.investing.com/equities/ai-inc-earnings",
-      "fonte": "ca.investing.com",
-      "data": "2026-12-25",
-      "resumo": "peer valuation multiples, and dividend discount models.  Unlock Value Day's Range 248. 0 255.",
-      "sentimento": "neutral",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "SpaceX in 2026: From a Record IPO to a Historic Starship Catch, Elon Musk’s SpaceX Had a Year to Remember - Benzinga",
-      "url": "https://www.benzinga.com/markets/tech/26/12/64440887/spacex-in-2026-from-a-record-ipo-to-a-historic-starship-catch-elon-musks-spacex-had-a-year-to-remember",
-      "fonte": "benzinga.com",
-      "data": "2026-12-25",
-      "resumo": "# SpaceX’s Acquisitions\nIn February, SpaceX acquired Musk-backed artificial intelligence startup xAI in an all-stock deal that made the combined SpaceX-xAI entity worth $1. 25 trillion.  Following the acquisition, SpaceX also acquired xAI’s Grok AI model.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Ai Inside Earnings Date (4488) - Investing.com Canada",
-      "url": "https://ca.investing.com/equities/ai-inside-inc-earnings",
-      "fonte": "ca.investing.com",
-      "data": "2026-12-25",
-      "resumo": "peer valuation multiples, and dividend discount models.  Unlock Value Day's Range 1,660. 0 1,709.",
-      "sentimento": "bullish",
-      "tags": [
-        "AI",
-        "Market"
-      ],
-      "score_relevancia": 5.0,
-      "tokens_usados": 0
-    },
-    {
-      "titulo": "Nvidia Stock Cut Puts AI Data Center Financing In Focus",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-cut-puts-ai-100701480.html",
-      "fonte": "finance.yahoo.com",
-      "data": "2026-12-25",
-      "resumo": "# Nvidia Stock Cut Puts AI Data Center Financing In Focus\nTo go straight to the source and identify which operators line up with your own risk, balance sheet, and business quality filters, analyze the AI Data Center and Neocloud Infrastructure Operators with Strategic Vendor Credit Support screener. \n\n## Blackstone Digital Infrastructure Trust (BXDC)\n\nOverview: Blackstone Digital Infrastructure Trust acquires and owns mission-critical, income-generating data centers leased on long-term contracts to investment-grade hyperscale tenants. \n\nMarket Cap: US$1.",
       "sentimento": "bullish",
       "tags": [
         "AI",
